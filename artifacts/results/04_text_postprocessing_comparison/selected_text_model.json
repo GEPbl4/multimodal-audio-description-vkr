@@ -1,0 +1,16 @@
+{
+  "Model": "FLAN-T5-base",
+  "ModelID": "google/flan-t5-base",
+  "BLEU": 0.18251708039880038,
+  "METEOR": 0.39677207770591,
+  "CIDEr": 0.638906628900751,
+  "AvgTextTimeSec": 0.17417016066656893,
+  "AvgWords": 12.326666666666666,
+  "OCRCoverage": 0.5208719391322919,
+  "Samples": 300,
+  "BLEU_norm": 1.0,
+  "METEOR_norm": 1.0,
+  "CIDEr_norm": 1.0,
+  "OCRCoverage_norm": 1.0,
+  "selection_score": 1.0
+}

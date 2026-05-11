@@ -1,0 +1,1527 @@
+[
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00001437.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A plush purple toy football depicting a picture of an alligator on it",
+      "A purple plush football with an alligator logo on it",
+      "An alligator logo is printed on a toy football",
+      "An image of the cross section of a baseball"
+    ],
+    "vision_caption":"A blue hat with an alligator logo on it",
+    "vision_latency_sec":0.5698330333
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00005303.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A bottle of a product that is an alternative to cream",
+      "A bottle of elmle that says its an alternative to cream",
+      "A white bottle with a blue label of non-dairy cream",
+      "A white plastic cup container of whipped cream alternative",
+      "The bottle is white in color and has the brand name along the size"
+    ],
+    "vision_caption":"A blue and white container of some kind of cream",
+    "vision_latency_sec":0.5698330333
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00002658.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A computer monitor displaying a white window with some text",
+      "Close up of a computer monitor which is displaying a mostly blank white page"
+    ],
+    "vision_caption":"A computer monitor with a blank screen and the words \"New Topic\" at the top of the screen",
+    "vision_latency_sec":0.5698330333
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00005380.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A brown curtain with a vertical striped pattern",
+      "A set of floor to ceiling striped curtains",
+      "Light tan curtains or drapes that are bunched up",
+      "The curtains are a light tan in color and have a vertical striped pattern"
+    ],
+    "vision_caption":"A curtain that is striped in brown and white",
+    "vision_latency_sec":0.5698330333
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00000426.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A black HP computer screen showing recovery management",
+      "A black color hp laptop computer with a black color background screen",
+      "A computer laptop with a recovery manager help screen",
+      "A computer screen with a windows recovery manager",
+      "A laptop screen has a help screen for hp"
+    ],
+    "vision_caption":"A black HP computer monitor with a black screen",
+    "vision_latency_sec":0.5698330333
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000271471.jpg",
+    "source":"COCO",
+    "references":[
+      "A bunch of bananas is displayed on a counter top",
+      "A bunch of bananas on a plate on a counter",
+      "A bunch of bananas on a plate with a sign on it",
+      "Bananas are piled on a white circular plate",
+      "Bananas on a plate being served as drinks"
+    ],
+    "vision_caption":"A plate of bananas with a sign that says \"bananas for drink\"",
+    "vision_latency_sec":0.5698330333
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000079229.jpg",
+    "source":"COCO",
+    "references":[
+      "A dog following a man on his horse in a field",
+      "A dog follows closely behind a man on a horse",
+      "A man rides a horse and his dog follows",
+      "A man rides his horse while a dog follows behind",
+      "A man riding a horse followed by a dog"
+    ],
+    "vision_caption":"A man riding a horse with a dog in the grass",
+    "vision_latency_sec":0.3254321167
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00004110.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A ash and white color sachet placed on a dark surface",
+      "Plastic snack bag with nutrition and ingredients on back",
+      "Silver package of food item with nutrition facts printed along with ingredients",
+      "The back of a bag that looks like it may be some kind of chips",
+      "The back of a silver package of food, displaying the nutritional facts"
+    ],
+    "vision_caption":"The nutrition facts on the back of a bag of chips",
+    "vision_latency_sec":0.3254321167
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00004675.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A can of what appears to be tomato sauce on a table",
+      "A grey can containing tomato juice on a table",
+      "A wooden table that has some tomato sauce on it",
+      "An over the top side view of a can of tomato sauce being held by someone hand over a brown wood table with someone blue jeans barely visible under the table",
+      "Person holding can of tomato sauce with side showing"
+    ],
+    "vision_caption":"A can of tomato sauce is on a wooden table",
+    "vision_latency_sec":0.3254321167
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/5482d668eb955708.jpg",
+    "source":"TextCaps",
+    "references":[
+      "A sign for the Sahara Apartments is shown against a clear blue sky",
+      "A street sign for the apartments at the sahara at 919 n. stone",
+      "An old fashioned sign spells Sahara vertically on separate panels above a regular sign that says apartments",
+      "Large sign that is saying Sahara 919 N. Stone Apartments",
+      "The outside of a building with a sign that says 'sahara 919 n. stone' on it"
+    ],
+    "vision_caption":"A sign for an apartment building with the number 919 on it",
+    "vision_latency_sec":0.3254321167
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00000502.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A TV monitor on a stand displaying an options menu",
+      "A computer screen with text on the screen that cannot be read",
+      "A digital touch screen computer monitor with a blue website open",
+      "A persons TV screen with a box popped up",
+      "Rectangle shaped object that can project moving pictures, text, and sound to a viewer"
+    ],
+    "vision_caption":"A computer monitor with a blue screen on it",
+    "vision_latency_sec":0.3254321167
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000374545.jpg",
+    "source":"COCO",
+    "references":[
+      "A flag is flying in a green grassy area",
+      "A flag pole with a large bird flying over it in a park",
+      "A grassy field with pink flowers and a flag in the middle",
+      "A park setting on a sunny day with an American flag",
+      "A raised United States of America flag on a pole"
+    ],
+    "vision_caption":"A flag flying on top of a flagpole in a park",
+    "vision_latency_sec":0.3254321167
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00001377.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A set of blinds are halfway closed on a window",
+      "A window that in its view has a house and fence outside",
+      "The photo is taken at the window with the blinds slightly up to the adjacent home\/ building",
+      "View looking out of a window, a house in the background"
+    ],
+    "vision_caption":"Looking out of a window at a building with a fence in front of it",
+    "vision_latency_sec":0.4377272833
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00001943.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A white bag of potato chips has black writing on it",
+      "Side of a white back of chips that has some text on it in a different language",
+      "The back of what looks like a bag of potato chips",
+      "The plastic wrap shows a partial picture of potato chips with some of the writing in a language that is not English"
+    ],
+    "vision_caption":"A white bag of potato chips with a picture of a potato on it",
+    "vision_latency_sec":0.4377272833
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000274066.jpg",
+    "source":"COCO",
+    "references":[
+      "A group of people swimming in the ocean with a surfboard",
+      "A woman and children surfing in the ocean",
+      "An instructor is teaching the little girl how to surf",
+      "Children are riding surfboards close to the shore",
+      "People inside the water at the beach with their surf boards"
+    ],
+    "vision_caption":"A group of people riding surfboards on top of a wave",
+    "vision_latency_sec":0.4377272833
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000262440.jpg",
+    "source":"COCO",
+    "references":[
+      "A bath room with a bath tub a toilet and a sink",
+      "A bathroom with a toilet, sink, bath tub, and a small cabinet",
+      "A bathroom with lighting and a toilet and other things",
+      "A large whirlpool tub in the corner of a tiled bathroom",
+      "A white bathroom with all of the necessities"
+    ],
+    "vision_caption":"A bathroom with a tub, toilet and sink",
+    "vision_latency_sec":0.4377272833
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/247a4afb4f0dcb95.jpg",
+    "source":"TextCaps",
+    "references":[
+      "A Toshiba brand TV showing three men on an athletic field",
+      "A flat screen tv showing the back of player porter number 12",
+      "On a television made by tosiba a soccer match is being played",
+      "Television screen that says \"Choose Audio\" in yellow",
+      "The number 12 that is on a jersey"
+    ],
+    "vision_caption":"A TV screen shows a soccer game and the referee is holding up a red card and the player with the number 1",
+    "vision_latency_sec":0.4377272833
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00003343.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A big plastic container with some plastic materials in it",
+      "A clear plastic container is on a table behind a white pill bottle",
+      "A container with several things inside it as well as a pen and other items are on top of table",
+      "A small white color bottle for keeping drugs",
+      "I see a bowl of tops on the table"
+    ],
+    "vision_caption":"A clear plastic container with blue and green lids on top of a wooden table",
+    "vision_latency_sec":0.4377272833
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000180188.jpg",
+    "source":"COCO",
+    "references":[
+      "A brown freightiliner train parked on the tracks",
+      "A long black train sitting on top of railroad tracks",
+      "A spray painted freight train is parked in a dirty rail yard",
+      "An old train with graffiti on the tracks",
+      "The freightliner sits on the tracks with graffiti spray-painted on the side"
+    ],
+    "vision_caption":"A train with graffiti on the side of it",
+    "vision_latency_sec":0.3515578833
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/01824d2e57c99aad.jpg",
+    "source":"TextCaps",
+    "references":[
+      "A blue panel that says Core1 and other core numbers sits under a computer monitor",
+      "A computer keyboard sits in front of two small blue screens, one says Core1, Core2, Core3, Core4 and the other says GPU and more",
+      "A digital screen on the left has core one through four listed on it",
+      "The letters GPU which can be found on a blue background",
+      "White keyboard near a tiny screen that says \"GPU\" on it"
+    ],
+    "vision_caption":"A computer monitor with a keyboard in front of it",
+    "vision_latency_sec":0.3515578833
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000496722.jpg",
+    "source":"COCO",
+    "references":[
+      "A mail box standing in the street outside apartment buildings",
+      "A post office box is on the side of a busy street",
+      "A postbox sitting on the side of a street",
+      "Some big red metal boxes near a road",
+      "Two red mail boxes along a city street"
+    ],
+    "vision_caption":"A red mailbox on the side of a street",
+    "vision_latency_sec":0.3515578833
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00004501.jpg",
+    "source":"VizWiz",
+    "references":[
+      "Cuticle scissors and other cosmetic items are hanging on hooks in a store display",
+      "In a market there are hanging packages of products with price tags",
+      "Store shelf stocked with many different products with yellow price tags",
+      "The photo is of beauty tools at a drug store",
+      "Well packed scissors and there is price list on them"
+    ],
+    "vision_caption":"A display of cell phone cases for sale in a store",
+    "vision_latency_sec":0.3515578833
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00004946.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A black and silver purse has a pronounced zipper",
+      "A black purse with gold accents and zipper",
+      "A zippered black travel toiletries bag on a tan background",
+      "The top of a black bag with a steel zipper that is zipped shut"
+    ],
+    "vision_caption":"A black purse with a silver zipper on it",
+    "vision_latency_sec":0.3515578833
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000325838.jpg",
+    "source":"COCO",
+    "references":[
+      "A very busy woman working on her computer",
+      "A woman props her laptop computer up on other green laptop computers",
+      "A woman works at a computer workstation in an office",
+      "The woman is using a laptop that sits on a stack of other laptops",
+      "This woman is at a desk using a computer"
+    ],
+    "vision_caption":"A woman sitting at a desk with two laptops",
+    "vision_latency_sec":0.3515578833
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00003497.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A closeup of a nutritional label on a package with surge protector in the background",
+      "A purple can sitting next to a surge protector",
+      "An electrical outlet strip on the floor with one plug plugged in, there is a can of orange crush in the background and a purple bag obscuring part of the strip"
+    ],
+    "vision_caption":"A can of soda is on top of a counter",
+    "vision_latency_sec":0.3176915667
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00001068.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A small white plastic container with a text insert on the inside",
+      "A white handheld device with a black cord",
+      "Some type of remote is resting on a man's knee",
+      "The back of a white rectangular device with a battery door visible",
+      "Too blurry to tell, but looks like a controller to something"
+    ],
+    "vision_caption":"The back of a white electronic device with a black cord plugged into it",
+    "vision_latency_sec":0.3176915667
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00001827.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A white cloth with a shadow on its lower left corner",
+      "A white fabric either cloth or paper made of very coarse material",
+      "A white fabric that has a slight stain on it in the middle",
+      "A white piece of material with a darker brown spot in the corner"
+    ],
+    "vision_caption":"A close up of a white piece of fabric",
+    "vision_latency_sec":0.3176915667
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/60d6741e7b7819e9.jpg",
+    "source":"TextCaps",
+    "references":[
+      "A banner on a light pole says Life is sweeter in Elmira",
+      "A red life is sweeter in Elmira banner beside a light post",
+      "A street banner claims that Life is Sweeter in Elmira",
+      "Lightpole with red banner showing life is sweeter in elmira",
+      "The phrase life is sweeter in elmira can be found on the flag"
+    ],
+    "vision_caption":"A red banner that says Life is Sweeter on it",
+    "vision_latency_sec":0.3176915667
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000474095.jpg",
+    "source":"COCO",
+    "references":[
+      "A man on the toilet drinking a beer and smoking a cigarette",
+      "A man sits on the toilet while smoking",
+      "A man sitting on a toilet with a cigarette and beer can in hand",
+      "A man that is nealed down in a bathroom",
+      "Guy sitting on toilet smoking a cigarette"
+    ],
+    "vision_caption":"A man sitting on a toilet with a cigarette in his hand",
+    "vision_latency_sec":0.3176915667
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/c70c3610354a5e79.jpg",
+    "source":"TextCaps",
+    "references":[
+      "A brocure for The Art Of Architecture is shown in oriental writing",
+      "An advertisement for an architecture conference written in both English and an Asian language",
+      "An informational form card for The Art of Architecture, Foster + Partners",
+      "The Art of Architecture was presented by Foster + Partners in April, 2015",
+      "Yellow poster that says \"The art of architecture\" on the top"
+    ],
+    "vision_caption":"A poster for The Art of Architecture Foster Partners",
+    "vision_latency_sec":0.3176915667
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00002254.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A Dirt Devil branded pink and black vacuum cleaner is on the carpet",
+      "A Dirt Devil vacuum cleaner set against a wall",
+      "A red and black Dirt Devil vacuum cleaner",
+      "Red upright Dirt Devil corded vacuum cleaner on a beige rug",
+      "Red vacuum cleaner on beige carpet and light peach walls"
+    ],
+    "vision_caption":"A red and black hoover with a cord on the floor",
+    "vision_latency_sec":0.3443412
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000191580.jpg",
+    "source":"COCO",
+    "references":[
+      "A plate of a prepared meal is lying on a table mat",
+      "A plate with broccoli and cheese bread on a bamboo mat",
+      "Fish and broccoli plated neatly on a dish sitting on a table",
+      "Some food is laying on a white plate",
+      "The meal of fish has a side of broccoli"
+    ],
+    "vision_caption":"A plate of food on a table with a fork and knife",
+    "vision_latency_sec":0.3443412
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00006235.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A book that is being read by someone upside down",
+      "A white piece of paper with black font lettering on top of it",
+      "Booklet with black times roman text talking about story or something like that",
+      "Image shown a book page open about a certain topic",
+      "Two pages taken from a textbook that are spread open"
+    ],
+    "vision_caption":"A close up of a page of a book",
+    "vision_latency_sec":0.3443412
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/f13f10a79762cc5e.jpg",
+    "source":"TextCaps",
+    "references":[
+      "A man holds up a iriver display in his hand",
+      "A person holds a mini iriver monitor with an antenna",
+      "A small hand held device is called iriver and says Virgin Xtreme with a concert being shown on the screen",
+      "Person holding a screen that says \"Virgin Xtreme\" on it",
+      "The word virgin that is on a device"
+    ],
+    "vision_caption":"A hand holding a small electronic device with a screen that says VIRUS ATTACKS",
+    "vision_latency_sec":0.3443412
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00006212.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A couple of shirts hang from a stand up coat rack across the room",
+      "A towel and a blue shirt, hanging on a pod between a bed and a brown closet",
+      "Clothes on a coat tree with a bed on one side and tall cabinets on the other",
+      "On the left is the edge of the bed and next to that is a coat rack with a few items of clothing hanging from it",
+      "Two shirts are on a coat rack inside a hotel"
+    ],
+    "vision_caption":"A white robe and a striped tie hanging on a wall next to a bed",
+    "vision_latency_sec":0.3443412
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/323b9351f4ac782d.jpg",
+    "source":"TextCaps",
+    "references":[
+      "2 men holding a plaque and standing in front of american flag and a usa space& missile defense flag",
+      "Two men are holding an award up standing in front of a flag that with an eagle on it and says USA space missile defense",
+      "Two men pose for a photo in front of a USA Space & Missile Defense flag",
+      "Two men stand in front of 3 flags, one which has the words USA Space & Missile Defense on it",
+      "Two men stand in front of flags, one of which has USA Space written on it"
+    ],
+    "vision_caption":"Two men in suits holding a certificate in front of flags",
+    "vision_latency_sec":0.3443412
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00004673.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A hand holding a bottle of Colgin hickory liquid smoke",
+      "A hand holding a bottle of barbecue sauce",
+      "A hand holding a glass bottle of barbecue sauce",
+      "A hand is holding barbecue sauce above a checkerboard rug in a living room",
+      "Someone is holding a glass bottle of liquid smoke that is mostly empty"
+    ],
+    "vision_caption":"A person is holding a bottle of colgin hickory liquid smoke",
+    "vision_latency_sec":0.3408095333
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00003481.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A man is sitting in a chair next to a table",
+      "A man with an elbow on a counter top",
+      "A person sitting on a tan chair with jeans and a long sleeved shirt",
+      "An image of a person is being captured on a eye of the camera",
+      "The body of a person sitting down shown from the chest down and without the left arm showing, wearing a blue shirt and dark blue jeans"
+    ],
+    "vision_caption":"A person wearing a blue shirt and jeans sitting on a wooden chair",
+    "vision_latency_sec":0.3408095333
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/52c8f56ad2ec6168.jpg",
+    "source":"TextCaps",
+    "references":[
+      "A web forum named Slashdot is open on the computer",
+      "A website that is called slashdot is on the computer",
+      "Computer screens with slashdot open on the left one",
+      "Monitor with slashdot website displaying next to a laptop displaying several columns of data",
+      "Two computers by one another including one whose screen says Slashdot"
+    ],
+    "vision_caption":"A desktop computer and a laptop on a desk",
+    "vision_latency_sec":0.3408095333
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00001663.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A CD case of JAZZ collection of Grand Reunion etc",
+      "A music case of JAZZ collections with the description saying Grand reunion the Earl Hines Trio recorded live at the Village Vanguard with Roy Eldridge and Coleman Hawkins",
+      "An unopened black and white jazz CD with red lettering",
+      "For someone who wants to explore jazz, this CD has a collection of music by different artists",
+      "JAZZ collection that has been sealed as music packaging"
+    ],
+    "vision_caption":"A CD case with a jazz collection on top of a person's lap",
+    "vision_latency_sec":0.3408095333
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00004382.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A section of light grey fabric with a grid type pattern covering it",
+      "A tan pillow cover with little squares embroidered in",
+      "A white blanket that is just sitting there",
+      "An image, that is too vague to exactly identify, of a white cloth with repeating squares"
+    ],
+    "vision_caption":"A close up of a white piece of fabric",
+    "vision_latency_sec":0.3408095333
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00001227.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A wall in a residential apartment with a window unit air conditioner",
+      "An air conditioner unit that is in the wall on the top",
+      "An electronic device is mounted at the top of a wall",
+      "The wall is light yellow and has an air conditioning unit built into it near the ceiling",
+      "Ventilation is good in this room because of the unit on the wall by the ceiling"
+    ],
+    "vision_caption":"An air conditioner is mounted on the wall above a door",
+    "vision_latency_sec":0.3408095333
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000376112.jpg",
+    "source":"COCO",
+    "references":[
+      "A large group of people skiing along a snowy ridge",
+      "A large group of skiers gather at the top of a hill",
+      "A mob of skier skiing down a snow covered mountain side",
+      "Lots of people standing on skis at the top of a hill",
+      "The skiers stood on top of the mountain"
+    ],
+    "vision_caption":"A large group of people skiing down a mountain",
+    "vision_latency_sec":0.3574387833
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00000110.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A bottle of medicine of some sorts for when one gets sick",
+      "A bottle with a white lid and white label held in someone's hand",
+      "You are holding a bottle of unknown liquid"
+    ],
+    "vision_caption":"A person is holding a bottle of something in their hand",
+    "vision_latency_sec":0.3574387833
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/3ad13328fbbd63be.jpg",
+    "source":"TextCaps",
+    "references":[
+      "A Stevie Ray Vaughan poster is framed and hanging on a wall",
+      "A poster of Stevie Ray Vaughan and Double Trouble",
+      "Posters on a wall with one saying \"Stevie Ray vaughan\" on it",
+      "Two posters from concerts hang on a white wall",
+      "Yellow poster on a wall that says Double Trouble"
+    ],
+    "vision_caption":"Two framed posters, one for Steve Ray Vaughan and the other for Syrie Mosque",
+    "vision_latency_sec":0.3574387833
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000280930.jpg",
+    "source":"COCO",
+    "references":[
+      "A girl holding a tray of food by an oven ready to put it in",
+      "A little girl smiling as she is about to put something in the oven",
+      "Little girl holding up a sheet of uncooked rolls by oven",
+      "Little girl laughing and holding a pan of food",
+      "There is a young girl putting food in to a oven"
+    ],
+    "vision_caption":"A little girl holding a tray of food in a kitchen",
+    "vision_latency_sec":0.3574387833
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00004715.jpg",
+    "source":"VizWiz",
+    "references":[
+      "Cluttered wooden counter top in the distance with various items"
+    ],
+    "vision_caption":"A dark room with a few items on a table",
+    "vision_latency_sec":0.3574387833
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000166166.jpg",
+    "source":"COCO",
+    "references":[
+      "A TV sitting in a living room on a hard wood floor",
+      "A small vase of flowers sit on a wooden table near magazines",
+      "A television in a living room with magazines on the coffee table",
+      "A vase with flowers sitting on a table near a television",
+      "A wooden table with a vase of flowers and a television"
+    ],
+    "vision_caption":"A vase of flowers on a coffee table in a living room",
+    "vision_latency_sec":0.3574387833
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000014380.jpg",
+    "source":"COCO",
+    "references":[
+      "A car bridge going over a commuter train",
+      "A long bridge with cars has a train going underneath",
+      "A steel truss bridge carries a roadway over a rail yard",
+      "A very large bridge over lots of train tracks",
+      "The white bridge stretches out over the horizon as the transport train travels below it"
+    ],
+    "vision_caption":"A bridge over a train station with a train on the tracks",
+    "vision_latency_sec":0.3421439333
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00002945.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A container of chicken dijon single serving food",
+      "A package of a chicken dijon ready to eat dinner",
+      "A premade frozen boxed dinner of chicken dijon",
+      "Package of a microwavable dinner consisting of chicken dijon and rice",
+      "The front of a box of frozen chicken dijon"
+    ],
+    "vision_caption":"A frozen dinner of chicken dijon with rice and vegetables",
+    "vision_latency_sec":0.3421439333
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00000000.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A computer screen shows a repair prompt on the screen",
+      "A computer screen with a repair automatically pop up",
+      "Part of a computer monitor showing a computer repair message",
+      "Partial computer screen showing the need of repairs",
+      "The top of a laptop with a blue background and dark blue text"
+    ],
+    "vision_caption":"A computer screen with a blue background and white text",
+    "vision_latency_sec":0.3421439333
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00000603.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A blurry image of a computer screen is being depicted",
+      "A close up of a Windows computer screen showing the desktop",
+      "A video screen showing various icons including a clock and a calendar",
+      "Blue computer screen with app selections on it"
+    ],
+    "vision_caption":"A computer screen with a bunch of icons on it",
+    "vision_latency_sec":0.3421439333
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00002337.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A black cord running across light brown wooden surface with a wrapped yellow square item near the bottom",
+      "A lemon starburst candy is sitting on the desk",
+      "A piece of candy that is yellow is on the table",
+      "A single starburst on a wood surface with a black cable"
+    ],
+    "vision_caption":"A yellow square cracker on a wooden surface with a black cord running across it",
+    "vision_latency_sec":0.3421439333
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000017182.jpg",
+    "source":"COCO",
+    "references":[
+      "A brown desk with a wooden chair in a classroom",
+      "A classroom with a chalkboard, desk, and books",
+      "A desk in a classroom with a blackboard behind it",
+      "A dusty old chalkboard fills the background of this image, which features a wooden teacher's desk that has blue books, a red apple, and a bell placed on top",
+      "A wooden teacher's desk with books stacked on it and a blackboard in the background"
+    ],
+    "vision_caption":"A wooden desk with books and a chalkboard behind it",
+    "vision_latency_sec":0.3421439333
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00007579.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A person is touching a blue and green object",
+      "A person's hands are in the way of an item"
+    ],
+    "vision_caption":"A person's foot is shown in the image",
+    "vision_latency_sec":0.3714303
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/0328a24cc3047ec8.jpg",
+    "source":"TextCaps",
+    "references":[
+      "Digital screen advertising star wars rebels on Disney XD",
+      "Disney XD is advertising a new series that will be on Monday nights",
+      "The outside of a building with a digital banner that says 'xD new series' on it",
+      "The word series is on the screen above the ground",
+      "The words new series that are on a large screen"
+    ],
+    "vision_caption":"A sign that says 'new series' at the top of it",
+    "vision_latency_sec":0.3714303
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00000469.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A card is lying on top of a table",
+      "Some sort of book that someone is reading right now"
+    ],
+    "vision_caption":"The back of a package of food with a phone number on it",
+    "vision_latency_sec":0.3714303
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00007504.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A book bag with a Qwiki device sitting on top",
+      "A laptop placed above a bag and some clothes and some keys on the floor",
+      "A laptop with a sticker quote on the top, some chapstick, a pair of keys, a backpack, and a coat",
+      "A silver laptop with a black sticker on it on a backpack",
+      "Laptop with decals on top of a bag along with a battery and keys"
+    ],
+    "vision_caption":"A silver laptop with a sticker that says \"Do you like to watch TV?\"",
+    "vision_latency_sec":0.3714303
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000108244.jpg",
+    "source":"COCO",
+    "references":[
+      "A black cat in a box wearing a pirate hat",
+      "A black cat with a hat on the ground",
+      "A black cay laying on top of a white box",
+      "A cat curled up in a box with a Pirates Hat on",
+      "A cat sits inside a box wearing a pirate hat"
+    ],
+    "vision_caption":"A black and white cat wearing a pirate hat",
+    "vision_latency_sec":0.3714303
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000384666.jpg",
+    "source":"COCO",
+    "references":[
+      "A bunch of children skiing down a slope",
+      "A group of young children riding skis down a snow covered mountain",
+      "A number of people skiing down ski slopes",
+      "A picture of skiers skiing on the snow",
+      "There are some skiers heading down a slope"
+    ],
+    "vision_caption":"A group of people riding skis down a snow covered slope",
+    "vision_latency_sec":0.3714303
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000025394.jpg",
+    "source":"COCO",
+    "references":[
+      "A bartender opening a bottle with a rag",
+      "A bartender opens a wine bottle with a towel",
+      "A young man serving wine at a bar",
+      "Bartender opening a bottle of wine while patron waits patiently",
+      "Hey man that is opening up a bottle of wine"
+    ],
+    "vision_caption":"A man cleaning a bottle with a cloth at a bar",
+    "vision_latency_sec":0.34221475
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00007728.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A document showing the House of France historical lineage",
+      "A paper with the house of France on it",
+      "On the paper is a timeline with the title, House of France at the top of the page",
+      "Text about House of France which appears to be a family tree",
+      "White paper with schematic diagram hold by a person"
+    ],
+    "vision_caption":"A white piece of paper with black writing on it",
+    "vision_latency_sec":0.34221475
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00005919.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A couch has a brown and black pillow on it",
+      "A pillow on a sofa beside another pillow in the living area",
+      "A sofa has a woven pillow on top of it",
+      "A textured sofa back with a puffy pillow in front of it",
+      "Couch with woven grey and white material with grey and white v-pattern pillow"
+    ],
+    "vision_caption":"A couch with a pillow on it in a living room",
+    "vision_latency_sec":0.34221475
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000375278.jpg",
+    "source":"COCO",
+    "references":[
+      "A black puppy playing with a hand as it stands in a black suitcase",
+      "A man pets a cat over a bag",
+      "A person's hand is wrapped around the head of a puppy",
+      "An hand pets a cat in a suitcase",
+      "The person has a bag and some magazines laying on the table"
+    ],
+    "vision_caption":"A person holding a black cat in a suitcase",
+    "vision_latency_sec":0.34221475
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/9d3ec86554e13e4c.jpg",
+    "source":"TextCaps",
+    "references":[
+      "A GPU Interface Demo is shown upside down",
+      "An upside down GPU interface demo is displayed",
+      "An upside down image of a monitor that says GPU Interface Demo",
+      "The heading CPU Interface Demo is shown on a screen",
+      "Upside down Television Screen of CPU Interface Demo"
+    ],
+    "vision_caption":"A Philips TV screen shows a scoreboard and the words \"get in there demo\"",
+    "vision_latency_sec":0.34221475
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00003680.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A music sheet for piano and voice, and arranged by Douglas Beam, is displayed",
+      "A musical notepad with a bunch of notes on it",
+      "A page of music from a music book",
+      "A piece of sheet music titled I let her go",
+      "A white sheet of paper with musical notes"
+    ],
+    "vision_caption":"A piece of sheet music with the words \"I let her go\" on it",
+    "vision_latency_sec":0.34221475
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00002017.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A carpet has many toys laying on the floor",
+      "A room with toys littered across the floor",
+      "A very messy living room with toys all over the beige carpet",
+      "Carpeted floor with various kids toys all over the place",
+      "Children's toys, including a rocking horse, a dump truck, and some books, on a carpeted floor"
+    ],
+    "vision_caption":"A room with a lot of toys on the floor",
+    "vision_latency_sec":0.4294930333
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000344621.jpg",
+    "source":"COCO",
+    "references":[
+      "A living room filled with furniture and set of glass doors",
+      "A living room with a couch, chair and a coffee table",
+      "An outdated plaid blue couch sits in the living room",
+      "Magenta and plaid furniture sit in a brightly lit living room",
+      "The living room is clean and is ready to be used"
+    ],
+    "vision_caption":"A living room filled with furniture and a chess table",
+    "vision_latency_sec":0.4294930333
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00000095.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A close up shot of a computer monitor with a dialog window open",
+      "A computer monitor displays messages about a Messenger profile",
+      "A computer screen with a pop up asking \"Are you sure you want to cancel?",
+      "A computer screen with a warning window saying are you sure you want to cancel",
+      "A flat screen PC monitor running Windows is stuck at a user prompt"
+    ],
+    "vision_caption":"A computer screen with a pop-up window that says \"Are you sure you want to close this application?\"",
+    "vision_latency_sec":0.4294930333
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00006888.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A hand holding up a bottle with a heart on it next to the side of a bed",
+      "A small plush object with the words You are loved and a big heart symbol in between them",
+      "A stone keepsake with a heart in front of a bed",
+      "A tan object with a white heart that reads \"you are loved.\"",
+      "A woman holding a small carved stone with a translucent heart shaped object embedded in its center, along with a loving message"
+    ],
+    "vision_caption":"A person is holding a rock with a heart on it that says \"you are loved\"",
+    "vision_latency_sec":0.4294930333
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00000767.jpg",
+    "source":"VizWiz",
+    "references":[
+      "Nutrition facts sit at the top of a label on the back of food package",
+      "Nutritional information and cooking instructions for packaged food",
+      "Product information and instructions for a food item"
+    ],
+    "vision_caption":"The back of a box of food showing nutritional information",
+    "vision_latency_sec":0.4294930333
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/3758b119662e0fb9.jpg",
+    "source":"TextCaps",
+    "references":[
+      "A Casio watch on the ground with the time 13:55",
+      "A digital Casio watch is on the ground outside",
+      "A water resistant Casio watch shows the time as 13:55 and is laying grass and leaves",
+      "Small watch on the grass which says the time is 13:55",
+      "The time on this Casio watch reads 13:55:46"
+    ],
+    "vision_caption":"A watch with the time of 11:15 on it",
+    "vision_latency_sec":0.4294930333
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00003949.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A button up baseball jersey with green writing",
+      "A striped shirt with green writing on it",
+      "IMAGE IS CLEAR AND IT CONTAINS A WORD",
+      "Some sort of jersey with green text on it"
+    ],
+    "vision_caption":"A person is wearing a white and black striped jersey with green letters on the front",
+    "vision_latency_sec":0.4102204167
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000534394.jpg",
+    "source":"COCO",
+    "references":[
+      "A herd of sheep moving up over a wall to a field from a sidewalk",
+      "A herd of sheep walking along a road",
+      "A large number of sheep walking on a sidewalk",
+      "Group of sheep crossing over a street onto an open field",
+      "The sheep follow each other over the short block wall"
+    ],
+    "vision_caption":"A herd of sheep walking down a sidewalk next to a tree",
+    "vision_latency_sec":0.4102204167
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/e5ee236cb7116964.jpg",
+    "source":"TextCaps",
+    "references":[
+      "A flag on an item that has the word Europe on it",
+      "A woman holds a cellphone and a sign that says Europe",
+      "A woman holds up a sign that says Europe and also holds up a phone",
+      "Two women hold up LG phones and a sign that says Europe",
+      "Two women holding cell phones and a sign that says LG Optimus"
+    ],
+    "vision_caption":"Two women hold up cell phones and a flag with the word Europe on it",
+    "vision_latency_sec":0.4102204167
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000464476.jpg",
+    "source":"COCO",
+    "references":[
+      "A building has two macintosh computers at the workstations",
+      "A dark room with an open laptop and a computer monitor behind it",
+      "A laptop computer sitting on top of a table",
+      "A man is seen walking out of a building",
+      "A person is near a glass door in a room with a computer"
+    ],
+    "vision_caption":"A man walking out of a building with a truck in the background",
+    "vision_latency_sec":0.4102204167
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00003071.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A bottle of Ovation brand Advanced Color Therapy shampoo",
+      "A hand with palms open is holding a blue bottle of shampoo with copper colored text",
+      "A photo of someone's hand holding a bottle of Advanced Color Therapy Shampoo",
+      "An image showing a person holding a container of shampoo for hair",
+      "Ovation color therapy shampoo bottle held in a hand"
+    ],
+    "vision_caption":"A person is holding a bottle of shampoo",
+    "vision_latency_sec":0.4102204167
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00000137.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A newspaper advertisement listing various sporting goods items",
+      "A page of a sportsman uncatalogued showing rangefinders, bows, camo, and broadheads",
+      "A white label with cloth and electronics and their prices",
+      "It appears to be a sale paper ad",
+      "The coupon page has different coats and other items that are on sale"
+    ],
+    "vision_caption":"A flyer for a sporting goods store advertises items for sale",
+    "vision_latency_sec":0.4102204167
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000575081.jpg",
+    "source":"COCO",
+    "references":[
+      "A boy holding a game controller and playing a video game",
+      "A kid holding his arm up as he plays a video game in the living room",
+      "A small child that is playing a game on a video game console",
+      "A young boy in his pajamas is playing a video game",
+      "A young child standing in front of a TV holding a Wii controller"
+    ],
+    "vision_caption":"A young boy playing a video game in his living room",
+    "vision_latency_sec":0.3152654833
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00002547.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A hand holding a round green labeled can of sauerkraut near a round black table",
+      "An upside down can of some sort of vegetable being held above a tray containing a phone and a remote with a dog lying on the floor"
+    ],
+    "vision_caption":"A hand holding a green can of food",
+    "vision_latency_sec":0.3152654833
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000316054.jpg",
+    "source":"COCO",
+    "references":[
+      "A train billowing smoke going down a track",
+      "A train blowing smoke is coming down the tracks",
+      "A train traveling through a rural country side covered in grass",
+      "A white and black train on rusty train tracks",
+      "Steam rising from a train moving along tracks"
+    ],
+    "vision_caption":"A train traveling down train tracks next to a field",
+    "vision_latency_sec":0.3152654833
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000261888.jpg",
+    "source":"COCO",
+    "references":[
+      "A bicyclist rests on a bike on an empty highway with two horses walking alone up the street",
+      "A bicyclist waiting in the roadway until two horses pass",
+      "A bike with horses in background of the rider",
+      "A biker stands on a path as horses follow",
+      "A couple of people that are biking down a road"
+    ],
+    "vision_caption":"A person riding a bike down a road",
+    "vision_latency_sec":0.3152654833
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/515bbfe54e9176d6.jpg",
+    "source":"TextCaps",
+    "references":[
+      "A street sign seen from below which reads END and HOFF",
+      "A street sign that says End HOFF on it",
+      "A street sign with the words END HOFF on it",
+      "A white sign reads \"End Hoff\" in black text",
+      "White sing on a black pole which says \"End Hoff\" on it"
+    ],
+    "vision_caption":"A street sign that says \"End Hoff\" on it",
+    "vision_latency_sec":0.3152654833
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000477689.jpg",
+    "source":"COCO",
+    "references":[
+      "A photo of a women smiling posing for a picture",
+      "A woman in a white shirt standing in front of a fence smiling",
+      "A woman smiling and posing for a picture",
+      "A woman wearing a white top smiles at the camera",
+      "A young woman with a beaded necklace and white shirt"
+    ],
+    "vision_caption":"A woman wearing a white shirt and a necklace",
+    "vision_latency_sec":0.3152654833
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000131431.jpg",
+    "source":"COCO",
+    "references":[
+      "A clock on a building with sky background",
+      "A large building with a clock on the front of it",
+      "A tall clock tower with a large clock on it's face",
+      "An clock is encased in the wall of an older building",
+      "An image of a clock on a building"
+    ],
+    "vision_caption":"A large clock on the side of a building",
+    "vision_latency_sec":0.3410737833
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00003978.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A TV screen showing Roku channel and asking for update",
+      "A TV screen with a prompt associated with a roku device",
+      "A room with a TV in it showing software update required on its screen",
+      "A screen with a blue banner on top with \"ROKU\" written and other text and a window in the background with white see through curtains",
+      "TV screen in front of a window, showing a menu"
+    ],
+    "vision_caption":"A computer screen with a loading bar on it and the word Roku at the top",
+    "vision_latency_sec":0.3410737833
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000535608.jpg",
+    "source":"COCO",
+    "references":[
+      "A sandy beach topped with lots of lawn chairs and people",
+      "People lying in the sun on the beach",
+      "Several people who are laying out on a beach",
+      "Some people sitting and standing on the beach",
+      "THERE IS A PERSON ON THE BEACH"
+    ],
+    "vision_caption":"A group of people relaxing on a sandy beach",
+    "vision_latency_sec":0.3410737833
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00000336.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A blue background with a white page open with black text",
+      "A computer screen shows that the computer will have to be restarted several times",
+      "A computer screen with a window on it and a red x where you can close it out",
+      "A pop up window on a computer screen that informs the computer will take action",
+      "Monitor for a computer showing an update installing"
+    ],
+    "vision_caption":"A computer screen with a message that the computer will restart seven times",
+    "vision_latency_sec":0.3410737833
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/8ed1bb755e9a3f8b.jpg",
+    "source":"TextCaps",
+    "references":[
+      "A box leaning against a cabinet has a fragile, keep frozen warning on the side",
+      "A flattened Macfries box leans against the cabinets",
+      "A folded cardboard box that says keep frozen is leaning against a counter",
+      "A fragile keep frozen box sitting next to a ladder",
+      "A room has a blue bin in the corner that says Russell and enjoy on it"
+    ],
+    "vision_caption":"A cluttered kitchen counter with a cardboard box on the floor",
+    "vision_latency_sec":0.3410737833
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00000425.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A computer screen is opened up to a folder of files",
+      "A computer screen with a lot of different pages showing",
+      "A photo of a computer screen showing documents on the computer",
+      "A white color background screen of a computer device",
+      "Screen of a monitor with several icons in blue and white"
+    ],
+    "vision_caption":"A computer screen with a bunch of files on it",
+    "vision_latency_sec":0.3410737833
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000032941.jpg",
+    "source":"COCO",
+    "references":[
+      "A street that has all the traffic stopped at a traffic light",
+      "A tilted traffic pole on the island of the street with broken concrete",
+      "A yellow oblong upside down triangular street sign stands in the middle of the street",
+      "A yellow sign sitting in the middle of a road",
+      "Cars, truck and a bus stopped at a red light"
+    ],
+    "vision_caption":"A traffic light on a pole on a city street",
+    "vision_latency_sec":0.3262294667
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00005394.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A blue grey and black striped bed sheet or shirt",
+      "A gray, blue, white and black striped button up shirt with khaki suspenders",
+      "A person's button up shirt with different color vertical lines",
+      "Here is a picture of a comforter set",
+      "IS blue black-and-white striped fabric lying on a bed"
+    ],
+    "vision_caption":"A striped piece of fabric with a button on it",
+    "vision_latency_sec":0.3262294667
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/48f54514302d1298.jpg",
+    "source":"TextCaps",
+    "references":[
+      "A freeway with a sign pointing that South Ogden is to the right",
+      "Cars driving on the highway going North on 15",
+      "Cars on a highway with a sign above that says 15 North Ogden",
+      "Green highway sign pointing to the right saying South Ogden",
+      "The driver is headed on Highway 15 to Ogden Utah"
+    ],
+    "vision_caption":"A highway with cars on it and a sign that says South Ogden",
+    "vision_latency_sec":0.3262294667
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000101780.jpg",
+    "source":"COCO",
+    "references":[
+      "A giraffe eating some leaves from a tree at the zoo",
+      "A giraffe reaching for a tree branch on a sandy zoo lot",
+      "A giraffe standing under a large tree in an enclosed area",
+      "A group of animals that are by a tree",
+      "A zoo giraffe enjoys a treat from a hanging basket"
+    ],
+    "vision_caption":"A group of giraffes standing next to a pile of rocks",
+    "vision_latency_sec":0.3262294667
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000370813.jpg",
+    "source":"COCO",
+    "references":[
+      "A man does a trick on his skate board",
+      "A person jumping a skate board in the air",
+      "A person that is standing on a skateboard",
+      "A skateboarder's airborne feet and skateboard near a curb",
+      "Skateboard in middle of maneuver in the air with rider"
+    ],
+    "vision_caption":"A person doing a trick on a skateboard",
+    "vision_latency_sec":0.3262294667
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/5a8c9df785b74297.jpg",
+    "source":"TextCaps",
+    "references":[
+      "A man is wearing a pair of Under Armour shorts",
+      "A person plays baseball, in the lower right is the today show logo",
+      "Man wearing a pair of shorts with a letter H throwing a ball",
+      "The Columbia baseball team goes through a line giving high fives",
+      "The word media is on the text under the player"
+    ],
+    "vision_caption":"A man standing on a baseball field with a glove",
+    "vision_latency_sec":0.3262294667
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00001141.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A blue computer screen with options to boot the device displayed on the screen and a set of Venetian blinds in the background",
+      "A computer screen asking to select a boot device",
+      "A computer screen that is asking what program to use to boot the device",
+      "A computer screen with a blue screen sits in front of vertical blinds",
+      "Part of a computer screen with the boot screen"
+    ],
+    "vision_caption":"A computer screen with a blue background and white text that reads \"Please select boot device\"",
+    "vision_latency_sec":0.3790036
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00002961.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A package of Epson printer ink in a black and yellow box",
+      "A person holding a object with epson written in white",
+      "An image of an object with the Epson brand",
+      "Someone is holding a box of epson product"
+    ],
+    "vision_caption":"A black and yellow package of Epson brand ink",
+    "vision_latency_sec":0.3790036
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/f0823cbf952b7547.jpg",
+    "source":"TextCaps",
+    "references":[
+      "A male at a white board demonstrating pulse wide modulation",
+      "A man is drawing on a whiteboard that says Pulse Width Modulation",
+      "Man pointing on a board that says \"PWM\"",
+      "Teacher teaching what PWM means on a white board",
+      "The letters pwm that are on a board"
+    ],
+    "vision_caption":"A man writes on a white board with the word modulation on it",
+    "vision_latency_sec":0.3790036
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00003051.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A white and tan button up shirt with black buttons",
+      "A white button up clothing item, with white stripes and black buttons",
+      "A white, striped, silky blouse with black buttons",
+      "Half of a white shirt with black bottoms holding",
+      "Light pale brown color silk shirt with buttons and threaded stripes vertically"
+    ],
+    "vision_caption":"A piece of white fabric with black buttons on it",
+    "vision_latency_sec":0.3790036
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00001857.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A box of rigatoni laying on a place mat on a table",
+      "A container \/ package that contains various goods \/ edible \/ liquid items",
+      "A single frozen microwaveable dinner that contains rigatoni",
+      "Food with brown background and white letters yellow on side",
+      "On the wooden table a keypad mobile phone and a pasta packet is kept on a mat"
+    ],
+    "vision_caption":"A package of frozen rigatoni is on a table next to a cell phone",
+    "vision_latency_sec":0.3790036
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00004149.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A machine used to help visually-impaired people sits on a fancy counter-top",
+      "A small electronic device called refreshabraille 18",
+      "An keyboard player with buttons of brain labeled Refreshabraille 18",
+      "Some sort of electronic braille machine in a black case",
+      "This object is a black braille reading machine"
+    ],
+    "vision_caption":"A braille display for the visually impaired",
+    "vision_latency_sec":0.3790036
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00001170.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A silver tray with some tasty treats and a stack of cookies in the back",
+      "Puff pastry's sprinkled with powdered sugar sitting on parchment that's sitting on a silver platter",
+      "Six small pastries with powdered sugar and filling",
+      "The pastries on the tray are full of dough and are covered with powdered sugar"
+    ],
+    "vision_caption":"A tray of pastries on a table with other trays of pastries in the background",
+    "vision_latency_sec":0.3665872833
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00001388.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A brown metal can of baked beans laying on a blue place mat",
+      "A can of Bush's baked beans sitting on a table",
+      "A can of Bush's best secret family recipe baked beans",
+      "A can of food by Bush's best with a note about the product's high quality on the label",
+      "A tin can of Bush's Best brand baked beans"
+    ],
+    "vision_caption":"The back of a can of Bush's baked beans",
+    "vision_latency_sec":0.3665872833
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/361d2922d59fc58c.jpg",
+    "source":"TextCaps",
+    "references":[
+      "A bike frame from the brand Rubber Soul",
+      "A bike frame has Rubber Soul in black text on a bar",
+      "A bike frame is in a grass yard and it says Rubber Soul",
+      "A bike frame that says Rubber Soul on it",
+      "A yellow bike frame on a lawn with the writing Rubber Soul"
+    ],
+    "vision_caption":"A yellow and white bicycle frame with the words \"Rubber Soul\" on it",
+    "vision_latency_sec":0.3665872833
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/dd80a9fadce5a8a5.jpg",
+    "source":"TextCaps",
+    "references":[
+      "A series of lunchboxes on a displaying rack with one saying \"Galactica\" on it",
+      "Four shelves of metal lunchboxes with Superman being the first one on the bottom shelf",
+      "Lunch boxes on a shelf including one from GALACTICA",
+      "On the second highest shelf the leftmost box is labeled Galactica",
+      "Toys on a shelf with one that says Glactica"
+    ],
+    "vision_caption":"A collection of tin lunch boxes, including one that says 'boretti' on it",
+    "vision_latency_sec":0.3665872833
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000007816.jpg",
+    "source":"COCO",
+    "references":[
+      "A guy on a motorcycle with some people watching",
+      "A person on a motor bike on a road",
+      "A person on a motor bike travels around a sharp corner",
+      "A person on a motorcycles driving past a group of people behind a fence",
+      "A rider dressed in white riding a matching white motorcycle"
+    ],
+    "vision_caption":"A man riding a motorcycle down a road next to a field",
+    "vision_latency_sec":0.3665872833
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/cfce13331e46860e.jpg",
+    "source":"TextCaps",
+    "references":[
+      "Bottles of Absynthe lie under a ticket that says The Authentic Absynthe and details their size and alcoholic content",
+      "Glass bottles of Absinthe with a label showing the brand King of Absinthe",
+      "Three bottles of Absinthe are lined up in a row",
+      "Three bottles of The Authentic Absinthe,with a sign that says the authentic absinthe",
+      "Three bottles of absinthe branded alcohol are arranged with a yellow paper calling it athe authentic absinthe"
+    ],
+    "vision_caption":"Several bottles of The Authentic Absinthe sit on a shelf",
+    "vision_latency_sec":0.3665872833
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000214869.jpg",
+    "source":"COCO",
+    "references":[
+      "A close shot of someone pointing to their cased Alltel phone",
+      "A person has their cell phone clipped to their belt",
+      "A woman sitting down with a large cell phone holder on her pants",
+      "Someone pointing at their cell phone in a case on their hip",
+      "The woman is pointing to a phone in a cover"
+    ],
+    "vision_caption":"A woman with a cell phone in a case on her hip",
+    "vision_latency_sec":0.3632052833
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000227511.jpg",
+    "source":"COCO",
+    "references":[
+      "Cars parked on the side of a street",
+      "Rows of cars parked on the side of a city street going uphill",
+      "Several cars parked along a no parking area",
+      "Several cars parked along the side of a street next to a street sign",
+      "There are plenty of cars parked on the side of the street"
+    ],
+    "vision_caption":"A couple of cars parked on the side of a street",
+    "vision_latency_sec":0.3632052833
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000558114.jpg",
+    "source":"COCO",
+    "references":[
+      "A basketball couch walking with his team on a court",
+      "A group of basketball players walking on the court",
+      "Basketball players walking across a court with their coach",
+      "Basketball players walking on court with coach in wearing dark suit",
+      "THERE IS A GAME A BASKETBALL GAME GOING ON"
+    ],
+    "vision_caption":"A basketball player with the number 25 on his jersey is walking on the court",
+    "vision_latency_sec":0.3632052833
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/d73eff1103e8c43e.jpg",
+    "source":"TextCaps",
+    "references":[
+      "A book cover shows a wrench with the IDEAL ve IDEOLJI as the title and written by Remzi Oauz Arik",
+      "A foreign written book cover on the idea of Ideology is being displayed",
+      "The book shown here is written by Remzi Oguz Arik",
+      "The cover of a book which has Ideal Ve Ideoloji written on it",
+      "The word ideal is on the red book"
+    ],
+    "vision_caption":"A book cover with the number 1000 on it",
+    "vision_latency_sec":0.3632052833
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00001640.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A computer screen is displaying a window with a message",
+      "A computer screen shows a warning about the computer",
+      "A windows Microsoft screen with a prompt to restore the computer",
+      "An error saying your computer was unable to start and a window asking if you want to restore your computer",
+      "Computer monitor displaying repair pop-up messages asking the user to restore the computer"
+    ],
+    "vision_caption":"A computer screen with a message that the computer was unable to start",
+    "vision_latency_sec":0.3632052833
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000389315.jpg",
+    "source":"COCO",
+    "references":[
+      "A briefcase full of old used books on sale",
+      "A luggage bag filled entirely with reading books",
+      "Altered photograph of a case full of paperback novels",
+      "Books are piled up in an open suitcase",
+      "There is a suitcase that is full of books"
+    ],
+    "vision_caption":"A suitcase is full of books including Alaska by James Michener",
+    "vision_latency_sec":0.3632052833
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000170099.jpg",
+    "source":"COCO",
+    "references":[
+      "A man in shirt and tie standing by a photograph",
+      "A man is standing talking in front of a picture",
+      "A man talking in front of a photo of an orange sofa with black and white fence behind it",
+      "A man wearing a red tie with his long sleeve shirt and pants",
+      "A person wearing a suit and tie next to a couch"
+    ],
+    "vision_caption":"A man in a tie standing in front of a couch",
+    "vision_latency_sec":0.431018
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/e8a58d6a31e12445.jpg",
+    "source":"TextCaps",
+    "references":[
+      "A box for the Yale company claims it is the world's favourite lock",
+      "A yellow box advertising Yale with the words The World's Favorite Locks",
+      "A yellow box shows a lock on it and says Yale The World's favourite lock",
+      "The letters ydr are on a big yellow box",
+      "Yellow box that says Convenience on the top"
+    ],
+    "vision_caption":"The back of a cardboard box containing a Yale brand electronic lock",
+    "vision_latency_sec":0.431018
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00000812.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A hand with only the middle finger raised, a common gesture used to offend someone or express a negative response",
+      "A person with red nail polish is giving the middle finger",
+      "A woman with pink fingernail polish flipping the bird",
+      "An image of a person with dark pink nail polish holding up their middle finger"
+    ],
+    "vision_caption":"A woman's hand with red nail polish on her fingers",
+    "vision_latency_sec":0.431018
+  },
+  {
+    "image_path":"data\/coco\/val2017\/000000314709.jpg",
+    "source":"COCO",
+    "references":[
+      "A guy is having fun skiing down the slope of the hill",
+      "A man riding skis down a snow covered slope",
+      "A person riding skis on a snowy slope",
+      "A woman is skiing down a snowy hill",
+      "An individual is in the open view in the picture"
+    ],
+    "vision_caption":"A person skiing down a snow covered slope",
+    "vision_latency_sec":0.431018
+  },
+  {
+    "image_path":"data\/wizwiz\/val\/VizWiz_val_00000237.jpg",
+    "source":"VizWiz",
+    "references":[
+      "A TV screen which appears to be showing the setup window",
+      "A Vizio television monitor which has the settings menu on it",
+      "Part of the display of a vizio monitor with set up instructions shown on it",
+      "Television screen showing a box of text and a blue screen",
+      "Visio brand television screen with window with a black background and white text on it"
+    ],
+    "vision_caption":"A computer screen with a blue background and black text",
+    "vision_latency_sec":0.431018
+  },
+  {
+    "image_path":"data\/processed\/textcaps_images\/val\/00c701c3a7421bd9.jpg",
+    "source":"TextCaps",
+    "references":[
+      "A U.S. Census 2010 van sits outside a building",
+      "A blue van is for the Census 2010",
+      "A blue van with the words, \"United States Census 2010\" written across the side of it",
+      "Blue van that says Census 2010 in front of a building",
+      "The year 20120 can be found on a blue car"
+    ],
+    "vision_caption":"A blue van and a blue trailer that says Capitol Tour are parked in front of the California State Capitol building",
+    "vision_latency_sec":0.431018
+  }
+]

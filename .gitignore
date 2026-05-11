@@ -1,0 +1,44 @@
+# Local environments
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Python and notebook cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# Datasets are documented, but not stored in Git.
+data/*
+!data/README.md
+
+# Model checkpoints are too large for the repository.
+checkpoints/*
+!checkpoints/README.md
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Large intermediate dataset formats
+*.arrow
+*.parquet
+
+# Local thesis documents and temporary office files
+*.docx
+*.pptx
+*.pdf
+~$*
+~WRL*.tmp
+*.tmp
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

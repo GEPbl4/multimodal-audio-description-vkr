@@ -1,0 +1,29 @@
+# Core notebooks
+jupyter
+ipykernel
+numpy
+pandas
+matplotlib
+seaborn
+tqdm
+pillow
+scikit-learn
+
+# Datasets and metrics
+datasets
+evaluate
+nltk
+pycocoevalcap
+
+# Deep learning and multimodal models
+torch
+torchvision
+transformers
+accelerate
+peft
+bitsandbytes
+sentencepiece
+
+# OCR and audio
+easyocr
+soundfile

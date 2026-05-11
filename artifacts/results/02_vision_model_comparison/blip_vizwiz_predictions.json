@@ -1,0 +1,4358 @@
+[
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002097.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A blue crafting yarn with 3,000 free patterns",
+      "A bundle of navy blue acrylic yarn that has three thousand patterns inside of it",
+      "A new science of 100% acrylique navy blue yarn is draped with a white cord",
+      "One skein of yarn that is multi colored blue and black",
+      "The threaded material used to create a scarf"
+    ],
+    "prediction": "This is a close up of a ball of yarn with a label on it",
+    "latency_sec": 0.14280617499980508
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007349.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A Healthy Choice branded ready to cook meal is on the edge of a table",
+      "A Healthy Choice frozen microwaveable dinner with meat and vegetables",
+      "A box of Healthy Choice frozen dinner laying on a wood table",
+      "A healthy choice TV dinner with vegetables and meat on counter",
+      "A picture of food is on the packaging"
+    ],
+    "prediction": "This is a picture of a person standing in front of a box of food",
+    "latency_sec": 0.14280617499980508
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006247.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A computer screen with a table describing certain apps",
+      "A computer screen with a word document file containing a rubric for an app review",
+      "A graph with directions for using different apps is displayed on a screen",
+      "A screenshot of a dell monitor with text on it"
+    ],
+    "prediction": "This is an image of a computer screen with a list of tasks on it",
+    "latency_sec": 0.14280617499980508
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003579.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A box of new Peanut Butter Toast Crunch cereal",
+      "A box of peanut butter toast crunch cereal",
+      "A brown colored box of cereal with multicolored lettering",
+      "In this picture is a image of a cereal box",
+      "Top right corner of the front label of a cereal box"
+    ],
+    "prediction": "There is a box of peanut butter toast crunch cereal on a table",
+    "latency_sec": 0.14280617499980508
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006220.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A white iPad mini electronic device being held in a hand",
+      "A white iPad tablet with the screen off in a person's hand",
+      "A white tablet being held up at an angle with the screen facing upwards in front of a patterned couch",
+      "An Apple brand iPad tablet computer is held in someone's hand",
+      "IPad tablet in front of a couch - not turned on"
+    ],
+    "prediction": "This is an image of a person holding a tablet computer in their hand",
+    "latency_sec": 0.14280617499980508
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000618.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A fresh and nature Progresso soup vegetable classics contain for garden vegetable pack is here",
+      "A hand is holding a can of vegetables, with a mac, keyboard, and other electronics in the background",
+      "A one pound can of progresso garden vegetable soup",
+      "Can of Progresso Vegetable Classics Garden Vegetable soup"
+    ],
+    "prediction": "There is a person holding a can of vegetables in front of a computer",
+    "latency_sec": 0.14280617499980508
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007484.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bright orange bottle in front of a desk with a blue radio and a white coffee mug",
+      "A computer with black keyboard next to storage bins",
+      "A picture of a cluttered room of multiple objects in it",
+      "The plastic storage containers are in the corner by the shelf"
+    ],
+    "prediction": "There is a person holding a bottle of beer in their hand",
+    "latency_sec": 0.14280617499980508
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006731.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A close view of a blue fabric with felted texture",
+      "A piece of blue fabric is in the picture",
+      "I see a denim blue fabric that takes up the whole picture",
+      "Some shiny blue fabric with a couple wrinkles in it"
+    ],
+    "prediction": "This is an image of a close up of a bed with a blue comforter",
+    "latency_sec": 0.14280617499980508
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005851.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A close up of a container of jalapeno peppers",
+      "A glass jar of Louisiana whole jalapeno peppers",
+      "A jar of jalapeno peppers is on top of a table",
+      "A jar of jalapeno peppers with colors yellow, red, and yellow",
+      "Here is a picture of some jalapeno peppers"
+    ],
+    "prediction": "This is a close up of a jar of pickled jalapeno peppers",
+    "latency_sec": 0.1508739500000047
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003018.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A baby onesie is on a table and says mommy's big guy",
+      "A small infants onesie that says mommy's big guy on it",
+      "A sweater cloth of MOMMY'S BIG GUY on a wooden surface",
+      "An infant's onesie is light grey and says \"Mommy's Big Guy\"",
+      "Baby's onesie outfit, white with brown lettering reading Mommy's Big Guy"
+    ],
+    "prediction": "There is a white shirt with the words mommy ' s big guy on it",
+    "latency_sec": 0.1508739500000047
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005390.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A laptop computer is open and power is on",
+      "A laptop computer keyboard with black keys and a tan case",
+      "A laptop has black keys and it is lit in the background",
+      "Part of a yellow laptop with black keys is shown",
+      "Silver laptop with black keys and light underneath keys"
+    ],
+    "prediction": "There is a close up of a laptop computer with a keyboard on it",
+    "latency_sec": 0.1508739500000047
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002863.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A person holding a piece of paper with lots of text on it",
+      "A person is holding a packaged box of food",
+      "Some kind of food package that list the description of the food",
+      "Someone holding a book the wrong way its sideways and blurred"
+    ],
+    "prediction": "There is a person holding a piece of paper in front of their face",
+    "latency_sec": 0.1508739500000047
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003010.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A blue armrest of a chair with a black jacket over it",
+      "A coat is on top of the couch",
+      "A leg and some brown rug and a wood table leg",
+      "A purse of bookbag laying across lap of a person wearing jeans",
+      "A room with a brown rug and a person sitting down"
+    ],
+    "prediction": "There is a cat that is sitting on the floor next to a person ' s legs",
+    "latency_sec": 0.1508739500000047
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001153.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black laptop with a windows setup page loaded",
+      "A dusty computer screen to set up Windows 8",
+      "ASUS laptop with a blue screen with white text on the screen",
+      "Language and time zone preference screen from Windows 8",
+      "Login screen from a Windows 8 setup page on a computer"
+    ],
+    "prediction": "There is a close up of a computer screen with a sun shining on it",
+    "latency_sec": 0.1508739500000047
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001270.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A silver keyboard with white keys on a wood desk",
+      "A view of the middle keys in a black and gray computer keyboard",
+      "An Apple branded keyboard with white keys and a metallic base plate",
+      "The center keys of a standard keyboard including numbers and function keys"
+    ],
+    "prediction": "There is a close up of a computer keyboard on a desk",
+    "latency_sec": 0.1508739500000047
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000523.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A tablet computer showing the desktop screen with application icons",
+      "A tablet is turned on and is on the home screen",
+      "IMAGE WAS CLEAR BUT IT WAS NOT ITEM"
+    ],
+    "prediction": "This is an image of a computer screen with various apps on it",
+    "latency_sec": 0.1508739500000047
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006089.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A box of Lemonades Girl Scout cookies can be seen in the foreground sitting on a brown table top, and behind it there is a pink cell phone, various clutter, a white plastic bag, a wooden hutch, and white blinds in the background",
+      "A box of girl scouts lemonade cookies on a table",
+      "A box of lemonade girl scout cookies is sitting on a wood table",
+      "A yellow box of Lemonades girl scout cookies",
+      "Cardboard box on top of a wooden table"
+    ],
+    "prediction": "There is a box of lemonade sitting on a table in front of a window",
+    "latency_sec": 0.14717054999982793
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001497.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A close up of a polished stainless steel butter knife sitting on a wooden table",
+      "A silver butter knife on a wooden table top",
+      "A table with a single metal butter knife on it",
+      "Butter knife on wooden table facing to the left",
+      "Table for dining put things in the table"
+    ],
+    "prediction": "There is a knife that is sitting on top of a wooden table",
+    "latency_sec": 0.14717054999982793
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003867.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A blind walking cane is on a desk by a keyboard",
+      "A cane disassembled on a desk next to a keyboard",
+      "A folded walking stick sitting on a speckled gray desk top along side a keyboard",
+      "Collapsible walking stick colored red and silver on a desk",
+      "Several bundled pens are laying on a desk next to a keyboard"
+    ],
+    "prediction": "This is an image of a pen and a keyboard on a desk",
+    "latency_sec": 0.14717054999982793
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000521.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A computer monitor is turned on and a prompt is on the screen saying that it is attempting repairs",
+      "A computer screen shows \"Attempting repairs\", with a startup repair screen showing that states \" Startup Repair is checking your system for problems\", typed across the top",
+      "A computer screen that says the computer was unable to start",
+      "An error message on a computer screen is shown with a progress bar",
+      "Image of a computer screen with a window/screen that says Startup repair that appears to be loading"
+    ],
+    "prediction": "This is an image of a computer screen with a message on it",
+    "latency_sec": 0.14717054999982793
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003300.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A clear plastic bag of harvest sensations red beets",
+      "A package of Harvest Sensations Red Beets with tomatoes to the top left and a can of Hunt's pasta sauce to the top right",
+      "A package of harvest sensation diced fresh red beets",
+      "A unopened can of hunts pasta sauce and a unopened bag of red beets and what looks like three onions sitting on a table",
+      "Three fresh tomatoes, a bag of chopped meat, and can of tomatoes on a white surface"
+    ],
+    "prediction": "There is a bag of meat sitting on a counter next to some tomatoes",
+    "latency_sec": 0.14717054999982793
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006027.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A table and a person are next to a wall",
+      "Some type of table with an electrical cord coming down from it with a person sitting at it"
+    ],
+    "prediction": "This is a close up of a person ' s feet with a computer mouse on a desk",
+    "latency_sec": 0.14717054999982793
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001459.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A person wearing jeans and a red shirt",
+      "A pink shirt and jeans worn by the picture taker",
+      "A pink shirt with lace at the bottom and wearing jeans",
+      "A red shirt and black pants on a person",
+      "Looks like it's an accidental photo that captures a person's partial torso and legs"
+    ],
+    "prediction": "There is a cat that is laying down on a person ' s lap",
+    "latency_sec": 0.14717054999982793
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007176.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A microwavable cup of soup is on the kitchen counter",
+      "A red and yellow sealed container with white and black writings on them",
+      "A warning label on the back of a package of food",
+      "The red and yellow labeling on a package of chocolate"
+    ],
+    "prediction": "This is a close up of a jar of chocolate covered donuts",
+    "latency_sec": 0.14717054999982793
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000011.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A baby diaper keep in the table shown by the image",
+      "A opened up Diaper laying on a wooden surface",
+      "A white object with elastic sides sitting on a wooden surface",
+      "Clean maxi Pad over a dark wooden surface"
+    ],
+    "prediction": "This is a close up of a person ' s foot with a diaper on a table",
+    "latency_sec": 0.14184565000005023
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007072.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A close up of a page that appears to be a receipt or invoice",
+      "A paper indicating the date \"22/05/2013\" and the time under the title Aogolter",
+      "A receipt on white paper has black text",
+      "A white piece of letterhead has a date and time at the top left"
+    ],
+    "prediction": "This is a picture of a close up of a receipt on a table",
+    "latency_sec": 0.14184565000005023
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005097.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A holiday decorations like candles ribbons fake plants and fruits etc",
+      "A table containing candles and other autumn like decorations",
+      "A table has decorations and three purple candles",
+      "A thanksgiving table centerpiece with fake leaves and 3 red candles",
+      "Three purple holiday candles setting the mood for Thanksgiving alongside harvest colors"
+    ],
+    "prediction": "There is a table that has a bunch of candles and flowers on it",
+    "latency_sec": 0.14184565000005023
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000503.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A computer screen with a congratulations message from SwagBucks on it as well as other search results",
+      "A computer screen with several tabs open on it",
+      "A congratulations screen from swagbucks for winning 11 swagbucks",
+      "A swagbucks captcha is J E K that must be typed in the captcha box to obtain 11 swag bucks",
+      "Some sort of monitor that u can use to view stuff"
+    ],
+    "prediction": "This is an image of a computer screen with a news page on it",
+    "latency_sec": 0.14184565000005023
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002750.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bottle of spice is laying on a green material",
+      "A container of Marshalls Creek spices onion and sea salt spice",
+      "A filled bottle of onion and sea salt spice",
+      "A small square package of a food product",
+      "SNAPSHOT OF A FOOD SEASONING LABEL, VIEWED UP CLOSE"
+    ],
+    "prediction": "There is a bottle of salt sitting on a table with a barcode on it",
+    "latency_sec": 0.14184565000005023
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000478.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A close of a date with the text \"05/18\" on a piece of paper",
+      "In this image the date 05/18 is showing",
+      "Month date may 18 white background and blue letters"
+    ],
+    "prediction": "This is a picture of a close up of a person ' s name on a computer screen",
+    "latency_sec": 0.14184565000005023
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002275.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A package of yogurt is on top of a table",
+      "A white and blue color circular object with Chobani Greek yogurt",
+      "A yoghurt container that is blueberry nonfat Greek",
+      "Chobani Greek yogurt which is blueberry non-fat flavor",
+      "Cup of Chobani that is on top of a counter"
+    ],
+    "prediction": "There is a close up of a yogurt sitting on a table",
+    "latency_sec": 0.14184565000005023
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004338.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A clear box with objects in it on a table with a living room and a fireplace in the background",
+      "A container with sticks and leaves is shown on a dining room table, with a living room sofa and other furniture in the background",
+      "A green toy sitting inside of a white translucent box, on top of a wooden table",
+      "A room with a wooden table and centerpiece in the front, and a couch and television in the background"
+    ],
+    "prediction": "There is a small white box on a wooden table in a living room",
+    "latency_sec": 0.14184565000005023
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006721.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A computer mouse with silver sides and a glossy black top that is wireless",
+      "A shiny computer mouse is on the pink carpet",
+      "A shiny computer mouse on a pink surface",
+      "A shiny, black, and white mouse that reflects the room and the camera",
+      "The computer mouse is chrome colored and is sitting on a pink surface"
+    ],
+    "prediction": "There is a reflection of a person in a mirror on a computer mouse",
+    "latency_sec": 0.15614558749985008
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001781.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A can of soda displaying the nutrition information on the back",
+      "Brightness in the picture it very great soul",
+      "Close up of the back of a soda can",
+      "The back of a silver beverage can, showing its nutritional label",
+      "The nutrition label for a drink in an aluminum can"
+    ],
+    "prediction": "There is a can of soda sitting on a table in the dark",
+    "latency_sec": 0.15614558749985008
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000550.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A picture of a printed circuit board with chips on it",
+      "A piece of computer hardware that is still labeled",
+      "A stick of RAM for a computer is sitting on the table",
+      "Electronic part with green background, black rectangles, and a white label on it",
+      "Stick of 256 mb ram for a desktop computer"
+    ],
+    "prediction": "There is a close up of a memory chip on a wooden table",
+    "latency_sec": 0.15614558749985008
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001191.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A container of Chobani Greek yogurt that is orange flavored",
+      "Package of Greek yogurt, Chobani brand, with white and pinkish coloring",
+      "The top of a package of Chobani Greek yogurt",
+      "Top of a Chobani Greek yogurt, blood orange flavor",
+      "Top of a Chobani yogurt container with dark background"
+    ],
+    "prediction": "There is a close up of a container of orange juice on a table",
+    "latency_sec": 0.15614558749985008
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003512.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A container of fluff being held by a human hand",
+      "A container of marshmallow creme brand Kraft and 7 oz",
+      "A jar of marshmallow creme is being held up by someone",
+      "A small jar of jet puffed marshmallow creme with bubbly letters and a colorful background",
+      "Small plastic container of marshmallow creme held in somebody's hand"
+    ],
+    "prediction": "There is a hand holding a jar of jet - diped marshmallow cream",
+    "latency_sec": 0.15614558749985008
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007161.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black and white book titled \"Notes on Broadway.\"",
+      "A book about broadway with a black piano on the cover",
+      "A book titled notes on broadway by Al Kasha",
+      "The cover of a book featuring text stating notes on broadway",
+      "The cover of a white book with the title Notes on Broadway and a picture of a black grand piano on it"
+    ],
+    "prediction": "There is a book with a picture of a grand piano on top of it",
+    "latency_sec": 0.15614558749985008
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001945.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A person wearing socks and jeans standing on a tile floor",
+      "A person's feet in white socks standing on a tiled floor",
+      "A person's sock-clad feet standing on a tiled bathroom floor",
+      "A tile ground with a person's feet in socks",
+      "Two feet in socks standing on a tile floor"
+    ],
+    "prediction": "There is a person standing in a bathroom with their feet on the floor",
+    "latency_sec": 0.15614558749985008
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003144.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A computer monitor screen with a message box in the center of the screen and green lights of some of the monitor's functions lit up beneath the screen",
+      "A computer screen with a gray window open",
+      "A computer screen with multiple grey tabs open",
+      "Computer monitor that has windows for the login data"
+    ],
+    "prediction": "This is an image of a computer screen with a green dot in the middle of the screen",
+    "latency_sec": 0.15614558749985008
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000807.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black background with a open blue webcam",
+      "A computer is displaying information on it's screen",
+      "A computer screen or computer monitor for a laptop of some sort",
+      "Upper left corner of computer desktop screen with Youcam window showing",
+      "Windows for a webcam are being displayed on this computer screen"
+    ],
+    "prediction": "This is an image of a computer screen with a webcam on it",
+    "latency_sec": 0.14714450000019497
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002515.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A can of Hunt's 100 percent natural tomato sauce in front of a bottle of Kroger 70 percent isopropyl alcohol",
+      "A can of Hunt's tomato sauce is on a kitchen counter",
+      "A can of tomatoes, a bottle of alcohol, jar of peanut butter, empty package with crumbs all sitting on a counter as well as a plant",
+      "An unopened can of Hunt's natural tomato sauce",
+      "I see a tomato sauce can, a bottle of rubbing alcohol and a plant"
+    ],
+    "prediction": "There is a can of hummus sauce sitting on a counter next to a potted plant",
+    "latency_sec": 0.14714450000019497
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002593.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A oven has a black knob and is turned to 400 degrees",
+      "Black background with different oven temperatures set to 400 degrees",
+      "Black with white text oven temperature handle is set to 400 degrees F and the writing is slightly faded in places",
+      "The knob on the oven is pointing to four hundred degrees"
+    ],
+    "prediction": "There is a close up of a black oven with a timer on it",
+    "latency_sec": 0.14714450000019497
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002704.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black piece of fabric with brown corner couch and carpet in the back",
+      "A close up of a pair of legging and a couch in the background",
+      "Gray t-shirt material and with a brown item in the background",
+      "The gray arm of a sofa mostly obscures a brown leather looking sofa and some beige carpet"
+    ],
+    "prediction": "There is a cat that is laying on the floor next to a person ' s leg",
+    "latency_sec": 0.14714450000019497
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002473.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A package of ready to eat snack crackers is held by someone",
+      "A red and yellow box containing some sort of crackers",
+      "The bottom half of some sort of packaging for crackers",
+      "The top side of a crackers box that's red and has colors"
+    ],
+    "prediction": "There is a person holding a box of food in their hand",
+    "latency_sec": 0.14714450000019497
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003791.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A red ring and a pink ring are next to each other",
+      "Two class rings, one with a pink stone and one with a red stone",
+      "Two gold class rings laying on a white surface",
+      "Two pieces of pairing rings with the same golden body color",
+      "Two rings are sitting on the table here"
+    ],
+    "prediction": "There are two rings that are sitting on top of a table",
+    "latency_sec": 0.14714450000019497
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005310.jpg",
+    "source": "VizWiz",
+    "references": [
+      "Image is very close up and blurry but appears to be the skin of a human"
+    ],
+    "prediction": "There is a blurry image of a person using a cell phone",
+    "latency_sec": 0.14714450000019497
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006345.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bottle of CVS brand multivitamin for women",
+      "A generic bottle of Women's daily multivitamin with iron from CVS",
+      "A white pill bottle with women's daily multivitamins",
+      "An orange bottle of multivitamins for women from CVS pharmacy",
+      "Container with vitamin supplements that has 60 tables for women"
+    ],
+    "prediction": "There is a bottle of daily multiple for women sitting on a table next to a packet of pills",
+    "latency_sec": 0.14714450000019497
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001647.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A blue couch against a white wall, with a couple of pictures hanging above it",
+      "A blue sofa is hugging the tall white wall",
+      "A blue sofa with pillows and a white room and wall",
+      "A room with a blue couch and 2 pictures on the wall",
+      "Sofa with pillow is in hall and is color by blue"
+    ],
+    "prediction": "This is an image of a blue couch in a living room",
+    "latency_sec": 0.15260886249961914
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002679.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A red background with squares on it and a blur of white on the bottom",
+      "A red piece of cloth is displayed with some white on it",
+      "A red surface which seem to have square boxes is somehow bright",
+      "Close up of something that is red and white"
+    ],
+    "prediction": "This is a close up of a red wall with a piece of paper in front of it",
+    "latency_sec": 0.15260886249961914
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002202.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A metal can with a red label showing nutrition facts on a counter top",
+      "A red and blue aluminum can containing a consumable good",
+      "A red and blue colored tin food can with various words on its label",
+      "The backside of a can of soup with the nutritional label showing",
+      "The packaging for the product has the ingredients on the back"
+    ],
+    "prediction": "There is a can of canned food sitting on a counter in a kitchen",
+    "latency_sec": 0.15260886249961914
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006033.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A container of cookies are visible on a countertop",
+      "A corner of a transparent plastic cookie box on a white countertop",
+      "A nutritional label on a container of food",
+      "A plastic container of cookies with English and Hebrew text",
+      "Appears to be a picture of a container of cookies"
+    ],
+    "prediction": "There is a package of cookies in a plastic container on a table",
+    "latency_sec": 0.15260886249961914
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000778.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A Sony smart TV with a attention ad on the screen",
+      "A TV with a bunch of stuff on top of it",
+      "A black Sony monitor with a message from Video On Demand telling the user to check back often for existing content",
+      "A computer is pictured, with \"Video On Demand\" information on the screen, along with remote controls and a phone",
+      "An advertising message appears on a computer screen"
+    ],
+    "prediction": "This is an image of a computer screen with a message on it",
+    "latency_sec": 0.15260886249961914
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000889.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A PARTIAL PICTURE OF A DESKTOP MAC COMPUTER WITH A EMPTY WATER BOTTLE IN FRONT OF THE SCREEN",
+      "A bottle of water is sitting next to a computer monitor and keyboard",
+      "A computer monitor and keyboard with a Crystal bottled water",
+      "A single bottle of water is sat on a desk in front of a computer monitor",
+      "An Apple PC on a desk has a water bottle in front of it"
+    ],
+    "prediction": "There is a bottle of water sitting on a desk next to a computer",
+    "latency_sec": 0.15260886249961914
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000084.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A blue computer screen with the Microsoft windows logo",
+      "A blue window screen with a black background",
+      "A computer monitor showing the Windows startup logo",
+      "A computer monitor with the windows logo on the screen",
+      "A windows computer is lighting a room with its blue screen"
+    ],
+    "prediction": "This is an image of a computer screen with the windows logo on it",
+    "latency_sec": 0.15260886249961914
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007180.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black bottle is right on top of the table",
+      "A dark bottle of a shoe care product has a blue and white label on the back",
+      "Black container of liquid used to care for leather showing directions",
+      "The back of a cosmetic product containing directions for its application"
+    ],
+    "prediction": "There is a close up of a bottle of liquid on a table",
+    "latency_sec": 0.15260886249961914
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004634.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A 1 ounce orange bag of tortilla chips by Vinnie",
+      "A close up of part of a bag of tortilla chips",
+      "A orange and red bag of tortilla chips"
+    ],
+    "prediction": "There is a person holding a bag of chips in their hand",
+    "latency_sec": 0.1460514250002234
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005870.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black keypad with black buttons and white lettering",
+      "A computer keyboard that is black with white letters",
+      "A few buttons of the function keys (F11 and F12) on a computer keyboard",
+      "Only a three keys of a computer keyboard are visible",
+      "Showing part of a black keyboard showing the F11 and F12 keys"
+    ],
+    "prediction": "This is an image of a close up of a laptop keyboard",
+    "latency_sec": 0.1460514250002234
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000928.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A screenshot of a Yahoo! login page showing a CAPTCHA",
+      "A web page asking for a yahoo id and a captcha needed to log in",
+      "An image of a computer screen with large black words and a white background",
+      "Captcha code and entry box for a Yahoo sign in containing the first part of the captcha code but missing the back end",
+      "Some sort of captcha that is on a white screen"
+    ],
+    "prediction": "This is an image of a computer screen with a wgpv logo on it",
+    "latency_sec": 0.1460514250002234
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002441.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A beverage cup is sitting on a laptop computer keyboard",
+      "A bright blue cup with a varied dark blue circular pattern on it sits atop a keyboard in front of a computer screen",
+      "A close up picture of a blue cup sitting on a black keyboard",
+      "Blue plastic cup with polka dots says 68 on top of a computer keyboard",
+      "The laptop is black and has a blue screen pulled up"
+    ],
+    "prediction": "There is a blue cup sitting on top of a laptop keyboard",
+    "latency_sec": 0.1460514250002234
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004933.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A coffee table with a glass and zip top bags, sunscreen and other items on it",
+      "A wooden coffee table is magazines and glasses on it in the middle of a living room",
+      "A wooden table with a blue zip lock container on top",
+      "I see a table with a box and book on it",
+      "Pictured is a coffee table in a house with a box of ziploc bags in the frame"
+    ],
+    "prediction": "There is a person holding a wine glass in front of a coffee table",
+    "latency_sec": 0.1460514250002234
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002788.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bag of frozen steam and serve vegetables in the flavor of Wisconsin Country Blend",
+      "A blue bag of steam-able vegetables sitting on a counter top",
+      "A light blue package with a picture of a white bowl with corn, green beans, and carrots",
+      "A variety of vegetables packed together in a packet which is to be steamed before eating",
+      "Photo shown a food packet of vegetable content"
+    ],
+    "prediction": "There is a bag of frozen corn and vegetables sitting on a counter",
+    "latency_sec": 0.1460514250002234
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005150.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bottle of face lotion on a table",
+      "A bottle of neutrogena men brand face lotion",
+      "A tube of Men's Neutrogena Face Lotion that helps heal razor irritation and come against signs of aging is lying on a dark wood grained surface",
+      "Black colored tube containing Neutrogena men's face lotion",
+      "Plastic tube of hair product on top of a wooden table"
+    ],
+    "prediction": "This is an image of a cell phone sitting on a wooden table",
+    "latency_sec": 0.1460514250002234
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000861.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A ReCAPTCHA box is displayed on a computer screen",
+      "A computer screen asking for an address in the blank spaces",
+      "A computer screen is open to a personal information page to key in your information",
+      "A computer screen showing address and captcha to be typed in",
+      "Laptop screen showing a email submit form and a captcha code"
+    ],
+    "prediction": "This is an image of a computer screen with a picture of a person on it",
+    "latency_sec": 0.1460514250002234
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006170.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bottle of Aloe Instant Hand Sanitizer that is half full sitting on a brown table",
+      "A bottle of Aloe Vera Instant hand sanitizer",
+      "A bottle of hand sanitizer on an office desk",
+      "Pump bottle of Aloe Instant Hand Sanitizer on a desk",
+      "Safeway brand aloe instant hand sanitizer in a plastic pump bottle"
+    ],
+    "prediction": "There is a bottle of aloe instant hand sanitizer sitting on a desk",
+    "latency_sec": 0.15281688750019384
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001406.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A computer mouse on a brown desk and it focuses on the mouse's button",
+      "A computer mouse on a wooden table or surface",
+      "A computer mouse that's black with a gray clicker on a brown wooden surface",
+      "Black wireless mouse with scroll wheel on a wooden desk",
+      "One gray computer mouse sitting on a wood surface"
+    ],
+    "prediction": "There is a computer mouse sitting on top of a wooden table",
+    "latency_sec": 0.15281688750019384
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006300.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A clear plastic bottle of sun ripened strawberry shampoo",
+      "A person hand holding a pink color bottle of sun ripened strawberry",
+      "A person is holding a bottle of sun ripened shampoo",
+      "In the hand is a bottle of strawberry shampoo",
+      "Right hand holding a pink plastic bottle of strawberry shampoo in front of a wooden floor with a white cord plugged into the wall"
+    ],
+    "prediction": "There is a person holding a bottle of shampoo with strawberries on it",
+    "latency_sec": 0.15281688750019384
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007730.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A green box of Green Mountain coffee talking about where it comes from",
+      "A green package box of GREEN MOUNTAIN COFFEE",
+      "A picture of the food is on the packaging",
+      "Side of a box of Green Mountain Coffee brand Keurig cups",
+      "The front of a package of Green Mountain Coffee K-Cups"
+    ],
+    "prediction": "There is a green brochure with pictures of people on it",
+    "latency_sec": 0.15281688750019384
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005990.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A page from a book in black text on a wooden table",
+      "A page of text in a book, from a chapter titled \"Chapter 11: Culture as cognition, culture as categorization\"",
+      "A white book has some black text on it",
+      "IMAGE IS CLEAR BUT NEED TO ROTATE AND ITS A BOOK",
+      "Pictured is a book laying upside down on a table"
+    ],
+    "prediction": "Someone is reading a book on a wooden table with a cup of coffee in front of it",
+    "latency_sec": 0.15281688750019384
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005246.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A book about type two diabetes and guidelines for good health written by Elaine Magee",
+      "A part of a book about type 2 diabetes",
+      "A yellow and green book about type 2 diabetes",
+      "Here is a book on foods you can eat when you have Type II Diabetes",
+      "This looks like a health book about type 2 diabetes"
+    ],
+    "prediction": "There is a book that is sitting on a table with a plate of food in front of it",
+    "latency_sec": 0.15281688750019384
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001294.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A Christmas magazine with a joke on the cover in a different language",
+      "A children's drawing book with a Christmas theme",
+      "A comic book in a foreign language with a Santa and two women on the cover",
+      "A merry Christmas children's art or coloring book",
+      "An adult Christmas-themed comic book with Santa and two women on the cover"
+    ],
+    "prediction": "There is a cartoon book with a picture of santa and a woman in front of a christmas tree",
+    "latency_sec": 0.15281688750019384
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002019.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A blank black and white paper worksheet titled \"college requirement\"",
+      "A paper containing information relating to college sits on a table",
+      "A sheet of paper with questions that need answers",
+      "College form asking for the courses that meet the requirements for graduation with specific degrees"
+    ],
+    "prediction": "There is a close up of a sheet of paper on a table",
+    "latency_sec": 0.15281688750019384
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006687.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A box of 24 color catcher laundry sheets",
+      "A cardboard package containing a catheter displaying the front label",
+      "A red colored paper labelled with color catcher",
+      "Dylon brand Color catcher dye remover for use in the washing machine",
+      "Here is a picture of a color catcher in a pack"
+    ],
+    "prediction": "There is a packet of candy sitting on the floor on the floor",
+    "latency_sec": 0.14890255000000252
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005969.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A brass colored Seattle coin on a fabric surface",
+      "A bronze medallion with Seattle, USA and a image of the Space Needle imprinted on it",
+      "A close up of a tarnished gold coin with the picture of a tower on it",
+      "A dull coin with the Seattle Space Needle on it",
+      "A large round gold coil on a white background"
+    ],
+    "prediction": "There is a gold coin with a picture of the eiffel tower on it",
+    "latency_sec": 0.14890255000000252
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003731.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A plastic container of extra large disinfecting towelettes",
+      "A white package of CaviWipes in a cylindrical container with a pink, white, and black label on a wooden table",
+      "Canister of disinfecting wipes sitting on a table",
+      "Extra large disinfecting towelettes called CaviWipes by Metrex"
+    ],
+    "prediction": "There is a white container sitting on top of a table next to a piece of paper",
+    "latency_sec": 0.14890255000000252
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002039.jpg",
+    "source": "VizWiz",
+    "references": [
+      "Unable to view picture as only a green corner available"
+    ],
+    "prediction": "There is a man that is flying a kite in the sky",
+    "latency_sec": 0.14890255000000252
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006103.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bottle of purple fruit drink placed on a table",
+      "A side view of a glass bottle containing a red beverage",
+      "Full tasty of product of a Apple-Purple fruit bottle shown here",
+      "I see a red wine bottle with writing on it",
+      "Pictured is a bottle of soda in front of a toaster"
+    ],
+    "prediction": "There is a bottle of beer sitting on a counter next to a toaster",
+    "latency_sec": 0.14890255000000252
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002011.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A spindle of blank, Maxwell DVD's sitting on top of a brown surface",
+      "A writable DVD sits on a brown couch",
+      "An unlabeled DVD-R on a beige microfiber couch",
+      "Spindle of blank cd's on a brown surface"
+    ],
+    "prediction": "This is a picture of a cd sitting on top of a couch",
+    "latency_sec": 0.14890255000000252
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007598.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bowl of mixed fruit with melons and berries and a slotted spoon",
+      "A fruit salad with cantaloupe, honeydew and blackberries is shown in a clear glass bowl with a metal serving spoon",
+      "An elongated glass bowl filled with a variety of fruit chunks plus a silver spoon",
+      "Assorted fruit in a glass serving container with silver serving spoon",
+      "SEVERAL KINDS OF CHOPPED FRUIT INSIDE A GLASS BOWL"
+    ],
+    "prediction": "There is a plate of fruit and a spoon on a table",
+    "latency_sec": 0.14890255000000252
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000317.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A computer screen indicates that a search returns no results",
+      "A computer screen showing no items match the search",
+      "A computer screen showing no search results on it",
+      "A computer screen that performed a search of MMMM",
+      "Pictured is a desktop computer screen in the search results page of Explorer"
+    ],
+    "prediction": "This is an image of a computer screen with a message on it",
+    "latency_sec": 0.14890255000000252
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003795.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black bell sitting on a table with other containers",
+      "A black colored padlock resting on a wooden countertop in a kitchen",
+      "A black hand held item sitting on a counter top",
+      "A black medium sized purse sitting on a wooden counter"
+    ],
+    "prediction": "There is a black bag sitting on top of a wooden table next to a book",
+    "latency_sec": 0.15959758750022957
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003554.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A box of Timothy's World Coffee sitting on a marbled surface",
+      "A box of Timothy's coffee on a table",
+      "A box of coffee is sitting on a ceramic surface, the box has its product description and title written in text",
+      "A package of timothy's coffee for a Keurig machine",
+      "The back of a box of single use coffee pods with a Timothy's logo"
+    ],
+    "prediction": "There is a box of tim horton ' s pizza sitting on the floor",
+    "latency_sec": 0.15959758750022957
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006895.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A glass countertop in an outdoor patio",
+      "A glass topped table is seen next to a window near the garden",
+      "A red toy tractor on top of a glass table outside",
+      "A toy car is placed near the edge of a smooth surface",
+      "A toy tractor sits on the farm table, with part of a barbecue grill on the table in the foreground"
+    ],
+    "prediction": "This is a picture of a view of the inside of a car from the driver ' s seat",
+    "latency_sec": 0.15959758750022957
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007074.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A gray shirt with brain tumor awareness walk on it is on a bed flat",
+      "A gray short sleeve t shirt for a walk for cancer awareness",
+      "Graphic grey tee shirt on white blanket background",
+      "Gray shirt with a orange colored head on the right side, lying on a ivory colored blanket",
+      "Grey short sleeved shirt that has \"brain tumor awareness walk 2011\" written on it in black"
+    ],
+    "prediction": "There is a t - shirt on a bed that has a logo on it",
+    "latency_sec": 0.15959758750022957
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006098.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A package of Lite n' Easy Beef Stroganoff frozen food",
+      "A red box of a microwavable frozen dinner flavor beef stroganoff",
+      "A wood counter with a frozen beef stroganoff TV dinner",
+      "Eatable, spicy, delicious, made of meat, served in a sauce",
+      "Some packed food is present which contains beef stroganoff"
+    ],
+    "prediction": "This is a picture of a package of beef stroganoff on a wooden table",
+    "latency_sec": 0.15959758750022957
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002589.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A dirty and textured fabric with small black dots",
+      "A sheet or curtain with horizontal and vertical white lines and it has a small red stain in the left corner",
+      "Blue pinstriped fabric with wrinkles is laid out to be photographed",
+      "Some sort of old gunky type of blanket"
+    ],
+    "prediction": "This is an image of a close up of a piece of cloth with a red line on it",
+    "latency_sec": 0.15959758750022957
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002163.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black framed and red matted wall decoration of shafts of wheat and red flowers",
+      "A dark wooden picture frame is on a wall with a golden design",
+      "A framed artwork, showing gold colored plants, with a red matting",
+      "Bottom of a painting of gold grasses and leaves",
+      "The lower half of some sort of painting of reeds"
+    ],
+    "prediction": "There is a picture of a painting hanging on the wall above a toilet",
+    "latency_sec": 0.15959758750022957
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005174.jpg",
+    "source": "VizWiz",
+    "references": [
+      "To empty glass cups on top of a wooden desk",
+      "Two blue plastic cups or blue glasses on a surface",
+      "Two cups of different color placed on a floor",
+      "Two glasses of different shades of blue on a countertop",
+      "Two stacks of glasses, one purple and one blue"
+    ],
+    "prediction": "Bottles of water are lined up on a wall next to a heater",
+    "latency_sec": 0.15959758750022957
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003761.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bottle of coke sitting on a table",
+      "A bottle of pop on the top of brown coach",
+      "A bottle of pop sits on a brown table in front of a white fridge",
+      "A soda bottle sitting on a tin surface in a room",
+      "Bottle of soda on a table with a refrigerator and chair in the background"
+    ],
+    "prediction": "This is an image of a close up of a person ' s hand using a hair dryer",
+    "latency_sec": 0.15884633750010835
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004806.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A picture at an airport of gates C20 and C22",
+      "A sign shows the way to Gates C20/22 in an airport",
+      "A sign to identify Gate C20/22 on a airport",
+      "Airport gate with the numbers on the top",
+      "At an airplane terminal black sign reads gates c20/22"
+    ],
+    "prediction": "There is a sign that says gates 8 and c20 / 22 at the airport",
+    "latency_sec": 0.15884633750010835
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000215.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A computer is showing a screen with a message",
+      "A computer screen that is turned on to an install windows screen running an update",
+      "PARTIAL DESKTOP COMPUTER SCREEN ASKING IF YOU WANT WINDOWS TO BE INSTALLED",
+      "Portion of a computer screen with a text message regarding installing software"
+    ],
+    "prediction": "This is an image of a computer screen with a message on it that reads what do you want to",
+    "latency_sec": 0.15884633750010835
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001731.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A children's seat with toys built into the tray for the kid to play with",
+      "A colorful baby walker with cushion seat and light switches",
+      "A small toy with keys and lights sits on a walker",
+      "A toddler walker with a seat for the child to sit in and various buttons and knobs in the front of it for a child to play with",
+      "A yellow and light grey baby seat with a yellow push toy in front"
+    ],
+    "prediction": "This is an image of a baby ' s walker in a living room",
+    "latency_sec": 0.15884633750010835
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007452.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black and white Lenovo brand computer keyboard",
+      "A keyboard is attached to a computer and a touchpad",
+      "A personal computer with Lenovo brand keyboard is here",
+      "A wired computer keyboard sits on a white desk in front of a cell phone that is plugged in"
+    ],
+    "prediction": "There is a close up of a computer keyboard and mouse on a desk",
+    "latency_sec": 0.15884633750010835
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006095.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black fabric with multi colored decorations, and a blue fabric",
+      "A person in a blue work uniform laying on a blue sofa",
+      "CLOTHING ON SHOWN QUALITY AND COLOR PLACED NEAR SOFA",
+      "Lavender sheets and a pillowcase are in front of two navy blue sofa cushions"
+    ],
+    "prediction": "This is a close up of a person laying on a couch with a remote control in their hand",
+    "latency_sec": 0.15884633750010835
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006626.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A box of over the counter medication with instructions",
+      "A printed script of paper is placed on a wooden place",
+      "A white package with small print black text, laying on a wooden surface"
+    ],
+    "prediction": "This is a close up of a cell phone on a wooden table",
+    "latency_sec": 0.15884633750010835
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004913.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A pile of clothes in a variety of colors and textures",
+      "Clothes on a bed, unfolded in colors, highlights black sweater",
+      "Stacked and folded clothing colored black, charcoal, red, and orange"
+    ],
+    "prediction": "This is an image of a pile of clothes on a bed",
+    "latency_sec": 0.15884633750010835
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005532.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A desktop computer keyboard showing some of the buttons",
+      "A small part of a keyboard only showing a few letters and numbers",
+      "A white color keyboard of a laptop computer device",
+      "Close view of a laptop or other computer keyboard",
+      "Part of a computer keyboard with various letters on the keys"
+    ],
+    "prediction": "There is a close up view of a computer keyboard with a mouse on top of it",
+    "latency_sec": 0.14913466249981866
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006655.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A desk with wood top and metal base and an electric power strip on the floor",
+      "A multiple plug outlet next to a table leg with wheels",
+      "A silver metal bar with a wooden counter on the bottom",
+      "A wooden desk with a power strip on the floor next to it",
+      "Multi level wood table with metal frame next to power strip"
+    ],
+    "prediction": "This is an image of a wooden desk with a metal shelf on top of it",
+    "latency_sec": 0.14913466249981866
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004571.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A gray Wii remote controller being held by a woman's hand",
+      "A hand holding a grey rectangle remote control in the middle of the frame pointing toward the sliding doors of house with the edge of the couch and some home items scattered in the background",
+      "A person holding a light blue Nintendo Wii remote",
+      "A person is holding a blue Wii remote in a living room",
+      "Holding using right hand of a Wii joystick"
+    ],
+    "prediction": "There is a person holding a wii remote in their hand",
+    "latency_sec": 0.14913466249981866
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002428.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A flat scratched yellow object with a small marble size object sitting on it",
+      "A table with a messy pattern has a scratch mark"
+    ],
+    "prediction": "This is a close up of a piece of yellow paper with a hole in it",
+    "latency_sec": 0.14913466249981866
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004175.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A 20 dollar bill on a wooden background",
+      "A close up of a twenty dollar bill sitting on a wooden table",
+      "A crisp American 20 dollar federal reserve note",
+      "A twenty dollar bill is laying on a table",
+      "Image described a USA currency of twenty dollar"
+    ],
+    "prediction": "This is a picture of a one dollar bill on a wooden table",
+    "latency_sec": 0.14913466249981866
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000727.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A best has two small pieces of white paper on it",
+      "A very blurry picture of some papers on a wooden surface",
+      "Face down view of the back of a gift card",
+      "The rear of a credit card showing a white background and black stripe"
+    ],
+    "prediction": "There is a blurry photo of a wooden table with a laptop and a book on it",
+    "latency_sec": 0.14913466249981866
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007016.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A small metal container of Burt's Bees cuticle cream on someone's leg",
+      "A small round tin of cuticle cream is sitting on a gray fabric surface",
+      "Burt's Bee's balm in a yellow tin with limes on it",
+      "IMAGE WAS CLEAR BUT IT IS HALF OF THE FINGER"
+    ],
+    "prediction": "There is a sticker that says burrito on the back of a person ' s shirt",
+    "latency_sec": 0.14913466249981866
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005009.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bag of colmans chicken casserole that is in a package",
+      "A package of Colman's Norwich Chicken Casserole Recipe Mix",
+      "A package of casserole mix for chicken on a counter",
+      "A prepackaged serving of something known as chicken casserole",
+      "The front of a package of Chicken casserole mix"
+    ],
+    "prediction": "There is a packet of chicken casserole sitting on a table",
+    "latency_sec": 0.14913466249981866
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005288.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A packet of beef stroganoff shown in the image",
+      "A skillet meal box is laying on a grey surface",
+      "Great Value brand of Beef Stroganoff Skillet Meal",
+      "In the image there is a box of beef stroganoff",
+      "Some type of box of beef stroganoff that is not opened"
+    ],
+    "prediction": "There is a box of beef stroganoff sitting on a counter",
+    "latency_sec": 0.1451644750000014
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006053.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black computer mouse with a scroll wheel and two buttons",
+      "A black logitech mouse placed on a white surface",
+      "Black Logitech mouse sitting on a white background",
+      "Here is a picture of a Logitech mouse",
+      "I see a close up of a Logitech black mouse for a computer or laptop"
+    ],
+    "prediction": "There is a close up of a computer mouse with a logo on it",
+    "latency_sec": 0.1451644750000014
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001392.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A FedEx box sitting on a table with a couple cords and pen behind it",
+      "A FedEx box that is purple and brown in nature",
+      "A brown FedEx box with blue \"FedEx\" logo on it on top of a white table",
+      "A closed FedEx cardboard box on top of a desk",
+      "A plain FedEx box sitting on a desk"
+    ],
+    "prediction": "There is a cardboard box with the fedex logo on it sitting on the floor",
+    "latency_sec": 0.1451644750000014
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001220.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bottle of Perfect Strength cologne or perfume",
+      "A bottle of perfect strength that has a spray nozzle on it",
+      "A glass bottle of cologne is laying on a wooden table or floor",
+      "A glass bottle of perfect strength fragrance on a wood table",
+      "A small clear spray bottle of \"perfect strength\" perfume on a wooden surface"
+    ],
+    "prediction": "There is a small bottle of perfume sitting on a wooden table",
+    "latency_sec": 0.1451644750000014
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004467.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A man wearing a light blue t shirt showing his arm",
+      "A person wearing a very bright blue t shirt",
+      "Back of a person wearing a blue t-shirt showing their elbow",
+      "Someone wears a blue color branded and quality dress"
+    ],
+    "prediction": "There is a man wearing a blue shirt holding a remote control in his hand",
+    "latency_sec": 0.1451644750000014
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001838.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A box of cheese bites are on the table ready to go",
+      "A box of cheese blintzes sitting on top of a white table",
+      "Box of cheese blintzes on a white counter",
+      "I am looking at a photo of a package of cheese blintzes",
+      "Orange Box of Six Cheese filled Food with 80 calories"
+    ],
+    "prediction": "There is a box of cheeseburger sitting on top of a stove",
+    "latency_sec": 0.1451644750000014
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003768.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A white placemat, with black binding at its edge, is decorated with 2 silver chevrons",
+      "I see something rectangular with Sybil's that look like small boomerangs on it",
+      "Two metal silver chevrons lying on a white smooth cloth",
+      "Two similar object have a similar curvature and are placed on a white surface"
+    ],
+    "prediction": "This is an image of a close up of a logo on a computer screen",
+    "latency_sec": 0.1451644750000014
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000166.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A white and yellow box of medicine is on a black table",
+      "A yellow and white box of Azithromycin laying on a black background",
+      "A yellow and white box of Azithromycin tablets"
+    ],
+    "prediction": "There is a box of medicine sitting on a table next to a cell phone",
+    "latency_sec": 0.1451644750000014
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005080.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A sink with a shiny silver faucet has items around it",
+      "Looking up or into the bulb of a light of some type"
+    ],
+    "prediction": "This is an image of a close up of a light coming through a window",
+    "latency_sec": 0.1609720749997905
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005140.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A person sitting in a chair wearing black flip flop sandals",
+      "A person's legs and feet while wearing sandals and sitting in a chair",
+      "A woman is sitting with her legs crossed and the toes of her left sandal touching the carpet",
+      "She has black flip flop on her feet",
+      "The shapely bare calf of a woman in thong sandals is on tiptoe on blue carpet"
+    ],
+    "prediction": "There is a woman ' s feet in a pair of flip flops on a blue carpet",
+    "latency_sec": 0.1609720749997905
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006514.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A letter filled with sentences, subunits colored in purple",
+      "A white page of paper with black writing"
+    ],
+    "prediction": "There is a close up of a piece of paper with writing on it",
+    "latency_sec": 0.1609720749997905
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003654.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A magazine is on a fancy wooden desk in an office",
+      "An office is shown with two desks and two black chairs",
+      "An office room that contain two desks and three chairs",
+      "An office that includes a table, a black business chair, two cabinets, a visitor's chair and a portion of a desktop with items on it",
+      "Office with wood tables, black office chairs and one table has a Deevan magazine on it"
+    ],
+    "prediction": "There is a desk with a chair and a cake on it and a magazine on the table",
+    "latency_sec": 0.1609720749997905
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003730.jpg",
+    "source": "VizWiz",
+    "references": [
+      "An edge of a white and blue color vase with a white background",
+      "I see a shot of a bathroom with parts of a sink, cord, lotion bottle and light switch",
+      "Image of a white bottle with a blue lid sitting by a bathroom sink with electronic devices plugged into the wall outlet in the background",
+      "Lotion container in front of a sink and outlet",
+      "The shiny cap of a lotion bottle on the sink near a plug in"
+    ],
+    "prediction": "There is a blue cup sitting on top of a white sink",
+    "latency_sec": 0.1609720749997905
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003722.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A house is hidden between the trees outside",
+      "A house with a paved driveway and trees in the front yard",
+      "A house with its front lawn and some trees in the front and also some poles behind it",
+      "A view of a neighboring house from across the road",
+      "View looking across a street at another house"
+    ],
+    "prediction": "There is a view of a street with a house and a radio tower in the distance",
+    "latency_sec": 0.1609720749997905
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001466.jpg",
+    "source": "VizWiz",
+    "references": [
+      "Image is very dark too serve to recognize visual content"
+    ],
+    "prediction": "This is an image of a man holding a tennis racquet in the dark",
+    "latency_sec": 0.1609720749997905
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003137.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A pot of boiling water with eggs within",
+      "A pot that has food boiling in it",
+      "Some eggs sitting in a boiling pot of water",
+      "The top of a boiling pot of what looks like dumplings",
+      "Two dozen or more eggs boiling on the stove"
+    ],
+    "prediction": "This is an image of a pot of boiling water on top of a stove",
+    "latency_sec": 0.1609720749997905
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007006.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A PAGE OF A BOOK SHOWING MATH PROBLEMS",
+      "A paper with many mathematical equations on it",
+      "A piece of paper with mathematical information on it",
+      "A standardized test sheet is filled with algebra problems",
+      "The page of a math book with multiple algebra problems"
+    ],
+    "prediction": "There is a close up of a page of a book with writing on it",
+    "latency_sec": 0.1572825624998586
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005869.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bunch of mushrooms stacked upon each other in the grass",
+      "A bushel of mushrooms growing from the green grass",
+      "A group of oyster mushrooms growing in the grass",
+      "A huge fungus or mushroom type growth growing on the lawn",
+      "Very large mushroom, about a foot across, that looks like it's made of smaller mushrooms all clumped together"
+    ],
+    "prediction": "There is a person standing next to a mushroom growing on the ground",
+    "latency_sec": 0.1572825624998586
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006604.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A four seat table with a condiment dispenser in the middle sitting in a cafeteria",
+      "A table has black chairs around it and a bottle in the middle",
+      "A table in an office setting with black chairs around it",
+      "Chairs arranged with a wooden table in the middle",
+      "Here is a picture of table and chairs"
+    ],
+    "prediction": "There is a table and chairs in a room with a lot of windows",
+    "latency_sec": 0.1572825624998586
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003287.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bag of cut leaf spinach is on a white table",
+      "A bag of frozen steam and serve cut spinach lying on a table",
+      "A frozen plastic bag of cut leaf spinach",
+      "A package of frozen spinach labeled Steam n Serve has instructions on the front",
+      "A package of spinach is on top of a table"
+    ],
+    "prediction": "There is a bag of spinach sitting on a counter next to a microwave",
+    "latency_sec": 0.1572825624998586
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000514.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black computer screen is shown with an error message on it",
+      "A computer monitor with a lot of text on it",
+      "A lot of illegible writing on a computer screen",
+      "Black screen on a computer like the boot up of windows dos",
+      "White words on a black surface, possibly a computer screen, with a window with mini blinds in the background"
+    ],
+    "prediction": "This is an image of a computer screen with a message on it",
+    "latency_sec": 0.1572825624998586
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006606.jpg",
+    "source": "VizWiz",
+    "references": [
+      "Pictured is two packages of Sargento shredded cheese",
+      "Two bags of sargento brand 4 cheese Mexican blend",
+      "Two large bags of shredded cheese sit next to each other on a wooden table",
+      "Two packets of Sargento which contains cheese Mexican",
+      "Two red packages of cheese on a wooden countertop"
+    ],
+    "prediction": "Two bags of bread sitting on top of a table next to a person ' s leg",
+    "latency_sec": 0.1572825624998586
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007623.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A blue can of Heinz beanz beans sitting on a counter",
+      "A blue tin can of beans is in a kitchen",
+      "A can of reduced sugar and salt Heinz Beanz",
+      "A close up image of a can of Heinz Beanz",
+      "A person holding a can of HEINZ BEANZ"
+    ],
+    "prediction": "There is a person holding a container of heinz beanz in their hand",
+    "latency_sec": 0.1572825624998586
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005910.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A big dog is resting in a suspended bed, above the ground",
+      "A dog is sitting right on top of the bed in the room",
+      "A dog that is in some sort of canopy bed relaxing",
+      "A golden retriever sleeping in the backseat of a car",
+      "A large dog sitting in a hammock behind the passenger seat of a car"
+    ],
+    "prediction": "There is a dog that is laying in a hammock in the back of a car",
+    "latency_sec": 0.1572825624998586
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003781.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A Kraft classic Catalina dressing dip showing its content",
+      "A plastic bottle halfway filled with tomato ketchup",
+      "A sauce contains tomato which is used as dip",
+      "A transparent big bottle containing classic Catalina dressing and dip",
+      "Front view of a half empty bottle of Kraft classic Catalina dressing"
+    ],
+    "prediction": "There is a bottle of ketchup with a tomato on top of it",
+    "latency_sec": 0.12418411250018835
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001157.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A white sheet of paper with printed assembly instructions from Ikea",
+      "Appears to be a picture of some instructions",
+      "Images of paper blueprints are being depicted on a wall",
+      "Multiple sheets of paper with drawings mock ups",
+      "Several papers pinned to a wall for an easy to assemble project"
+    ],
+    "prediction": "There are a lot of papers that are laying on a table",
+    "latency_sec": 0.12418411250018835
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003881.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black keyboard with the raiser pulled out and screws showing",
+      "A blue plastic item with a piece that moves to cover a screw",
+      "An blue plastic container with a screw on top",
+      "Back of an electronic device showing a covering removed and a screw socket",
+      "Black machine from the back with two screws or bolts and a pedal in the middle"
+    ],
+    "prediction": "This is an image of a close up of a computer monitor on a desk",
+    "latency_sec": 0.12418411250018835
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004418.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bag of Walkers salt and vinegar chips on a floor",
+      "An image of a flavored potato chip bag",
+      "Bag of chips laying on a carpeted floor",
+      "I see a bag of chips that has salt and vinegar",
+      "Small bag of salty snacks on a carpeted or upholstered surface"
+    ],
+    "prediction": "There is a bag of salt and vinegar chips sitting on the floor",
+    "latency_sec": 0.12418411250018835
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001878.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A soda machine that has a large picture of a cola bottle",
+      "A soda machine that is lit up and has a place to pay with bills",
+      "A soda vending machine contains a big picture of a bottled Pepsi on its front",
+      "Here is a picture of a vending machine for Pepsi products",
+      "Part of a Pepsi vending machine can be seen in the image"
+    ],
+    "prediction": "There is a soda machine that has a bottle of pepsi on the side of it",
+    "latency_sec": 0.12418411250018835
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000057.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A room with a orange pillow with a bill that says texas on it",
+      "A white and brown bedding set with Texas longhorn on it",
+      "An orange fabric with an ox on it and 'texas' written on it on top of a white sheet",
+      "An orange texas longhorns pillow on a bed",
+      "Brown pillow that has white text that says Texas with a white bull in the middle"
+    ],
+    "prediction": "Bedspread with texas longhorns on it in a room with a blue wall",
+    "latency_sec": 0.12418411250018835
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006689.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black piece of rubber sitting on a silver plate",
+      "A rubber cleaning utility for the windshield of a car",
+      "A small cut out sheet of plastic resembling a dog cone",
+      "An object made of plastic and metal is resting on a metal non-slip flooring surface",
+      "Two grey devices are on a metallic sheet or table"
+    ],
+    "prediction": "This is a close up of a piece of glass on a metal surface",
+    "latency_sec": 0.12418411250018835
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001552.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A BLACK PHONE WITH THE TIME ON A SCREEN IN THE MIDDLE OF THE PHONE",
+      "A black corded telephone on top of a dark brown surface",
+      "A black office telephone on top of a wooden table next to a printer, in the background there's a file cabinet and the door",
+      "A phone with a special feature that shows text is sitting on a desk in a office",
+      "Black polycom IP phone next to a printer"
+    ],
+    "prediction": "There is a telephone that is sitting on a desk next to a printer",
+    "latency_sec": 0.12418411250018835
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002598.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A box of playing cards on a mirror",
+      "An opened back of Bicycle brand playing cards is upside down",
+      "An opened package of Bicycle Low Vision playing cards",
+      "Bicycle brand box of playing cards on table",
+      "Decks of playing cards with one featuring Braille for the blind to use"
+    ],
+    "prediction": "There is a sign that says bicycle playing cards on the shelf next to a box of playing cards",
+    "latency_sec": 0.12906638749973354
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005672.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bowl of oranges is on a white table",
+      "A table with a festive flower arrangement on it as well as a bowl of oranges, or maybe apples",
+      "A table with artificial flowers and a plated of mandarins",
+      "Bowl of fruit and arrangement of flowers situated on a table",
+      "Table Decorated with Floral Arrangement and Bowl of Oranges"
+    ],
+    "prediction": "There is a vase of flowers on a table with a bowl of doughnuts next to it",
+    "latency_sec": 0.12906638749973354
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002580.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A cup of coffee sitting on a wood table along with a dog leash and dog toy",
+      "A disposable styrofoam coffee cup with a black lid",
+      "An insulated coffee cup is sitting on a desk",
+      "Cup of coffee on a wooden surface with a black top",
+      "Cup of coffee, white with a black lid, spiral design on cup"
+    ],
+    "prediction": "There is a coffee cup sitting on a desk next to a pair of scissors",
+    "latency_sec": 0.12906638749973354
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001666.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A box of Almond Milk is blue, white, and pink",
+      "A carton of almond milk the carton is blue",
+      "A container of unsweetened Blue Diamond-brand Almond Breeze almond milk",
+      "A package of almond breeze with soy free and almond breeze",
+      "A quarter gallon carton of unsweetened almond breeze milk"
+    ],
+    "prediction": "There is a carton of blue diamond almond breeze milk next to a carton of almond breeze",
+    "latency_sec": 0.12906638749973354
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002047.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A box of Trader Joe's Channa Masala sitting on a table",
+      "A box of frozen food with a blue packaging sitting on the edge of a table",
+      "A package of frozen microwave Indian food with the back facing us",
+      "Back of a food box and you can see the directions for preparing the food along with nutrition information and the name of the grocery store it was bought from",
+      "Trader Joe's Channa Masala microwave meal for one"
+    ],
+    "prediction": "There is a box of food sitting on the floor next to a person ' s feet",
+    "latency_sec": 0.12906638749973354
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003216.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A lot of letters and a product in a red box is on top of a black counter, the letters have writing on them in text",
+      "A red Jawbone Jam Box with the serial number 04702582BE",
+      "A red Jawbone Jambox box on a wood table",
+      "A red box for electronics called Jawbone Jambox",
+      "A red box that states \"Jawbone Jambox\" and JBE S/N 04702582BE"
+    ],
+    "prediction": "There is a red box sitting on top of a desk next to a calculator",
+    "latency_sec": 0.12906638749973354
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000042.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A close up of a sheet of paper on a wooden desk",
+      "A piece of paper is on the brown table but it is very blurry",
+      "A white sheet of paper has blurry text on it"
+    ],
+    "prediction": "There is a close up of a cell phone on a table in front of a computer screen",
+    "latency_sec": 0.12906638749973354
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007673.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A customers list you check off for peoples talking points",
+      "A paper with a list of items such as bites, cuisine, diabetes, grapevine etc",
+      "A piece of paper with selection boxes next to a list of items with definitions",
+      "I see a white piece of paper that has a checklist on it",
+      "What appears to be a questionnaire with checkboxes"
+    ],
+    "prediction": "This is a close up of a piece of paper with a checklist on it",
+    "latency_sec": 0.12906638749973354
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007744.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A cd tape book about birds and a DVD season of mash",
+      "A movie cover and a books on birds side by side",
+      "A set of DVDs and CDs set on a table",
+      "Two CD box set DVDs are on a tan colored table",
+      "Two movies sitting on a table, one is MASH and the other is titled the ultimate birder"
+    ],
+    "prediction": "There are two dvds that are sitting on a table next to each other",
+    "latency_sec": 0.1249022749998403
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003401.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A blonde lab retriever and another dog that is laying down",
+      "A couple of dogs are both in the hallway together",
+      "A yellow lab on a carpet with a bulldog lying next to him",
+      "Image shows two dogs in a hallway",
+      "Two doggos that are in a hallway area its white"
+    ],
+    "prediction": "There are two dogs that are sitting on the floor next to each other",
+    "latency_sec": 0.1249022749998403
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005225.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A box of hazelnut coffee and vitamins sitting on a counter that is orange and silver",
+      "A box of hazelnut non dairy beverage from Pacific Natural foods",
+      "A carton of Hazelnut is sitting on a counter",
+      "The white box of hazelnut coffee on top of a desk"
+    ],
+    "prediction": "There is a box of hazelnuts sitting on a counter in front of a window",
+    "latency_sec": 0.1249022749998403
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002755.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A foil wrapper of an unknown products next to a carton on a wooden surface",
+      "A hand holding a foil package with a bottle behind it",
+      "A hand holding a small pouch of aluminum foil",
+      "A hand is holding a silver packet in front of a brown counter top, and a white jug with an orange label and a white stove top can be seen to the left of the packet"
+    ],
+    "prediction": "There is a person holding a cup of ice cream on a counter next to a stove",
+    "latency_sec": 0.1249022749998403
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002587.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A person in jeans and plaid shirt standing in front of a counter and another person's leg sticking off a couch",
+      "A person is sitting on a couch with their leg out towards a standing person",
+      "A person standing up facing away wearing blue jeans with a white and plaid shirt",
+      "Man with jeans standing visible from the middle back down",
+      "Somebody pointing their foot at the back of someone else's leg"
+    ],
+    "prediction": "There is a man that is standing on a bed with his feet in the air",
+    "latency_sec": 0.1249022749998403
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004494.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A sink basin with a dish rack and scrub brush in it",
+      "A sink with a drying rack and a cleaning brush on top of the rack",
+      "A white and blue brush is on the dish drying rack in a sink",
+      "A white kitchen dish rack in a sink with a brush in it"
+    ],
+    "prediction": "This is a close up of a person cleaning a dishwasher with a toothbrush",
+    "latency_sec": 0.1249022749998403
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002033.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A colorful cd with a purple ring then yellow ring in a pink case sitting on a flat surface",
+      "A yellow and purple CD in a pink plastic case",
+      "A yellow and purple CD inside a purple CD case",
+      "Blue and yellow disc which restores CD and DVD player performance",
+      "Yellow CD with purple on the inside circle in a purple CD plastic case"
+    ],
+    "prediction": "There is a cd that is sitting on top of a bed",
+    "latency_sec": 0.1249022749998403
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003994.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A blue shirt with a white trimmed piece around the neck",
+      "A person is wearing a blue shirt with a white collar",
+      "A person is wearing a non button up light baby blue polo shirt",
+      "A person wearing a light blue shirt with a white collar",
+      "Light blue cotton like shirt with a white collar"
+    ],
+    "prediction": "There is a man in a blue shirt holding a cell phone to his ear",
+    "latency_sec": 0.1249022749998403
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000410.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A computer monitor is on with a repair log prompt showing",
+      "A computer monitor screen with a error page showing",
+      "A computer screen displaying an error message about repairs",
+      "Screenshot of a computer monitor showing a log of repairs or issues",
+      "The monitor on a computer shows computer diagnostics"
+    ],
+    "prediction": "This is an image of a computer screen with a message on it",
+    "latency_sec": 0.13262206249964947
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000520.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A piece of paper with the black font lettering on it",
+      "A warning label with black lettering attached to a microwave, informing people to use a cover",
+      "A white piece of paper with blurry instructions that I can't make out",
+      "A white tag with black lettering and pink highlighting on it"
+    ],
+    "prediction": "This is a close up of a piece of paper with writing on it",
+    "latency_sec": 0.13262206249964947
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003063.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bottle of pink fluid near a blue surface with red label",
+      "A container/ box / bottle that contains a bunch of liquid / goods /perishable",
+      "A pink plastic bottle with a red stripe running through the middle part and some white text on it",
+      "A red and pink bottle on a blue surface",
+      "Food packaging for an unknown product containing pomegranate"
+    ],
+    "prediction": "There is a tube of toothpaste sitting on a blue surface",
+    "latency_sec": 0.13262206249964947
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003442.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A can of \"Great Value\" brand chicken on a brown, wooden surface",
+      "A can of Great Value Chunk Chicken Breast with rib meat",
+      "A small can of great value chunk chicken breast",
+      "Can of Great Value brand chunk chicken breast, fully cooked, with rib meat",
+      "Great Value canned Chunk Chicken Breast with a picture of the chicken"
+    ],
+    "prediction": "There is a can of food on a table with a person ' s hand holding it",
+    "latency_sec": 0.13262206249964947
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000217.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A girl is sitting at a desk looking at a computer monitor",
+      "A person in a green sweater is sitting near a desk with a computer monitor and papers on top",
+      "A person wearing green shirt is sitting in front of the computer",
+      "A woman in a green shirt is sitting at a desk using a computer",
+      "A woman in a green shirt is using the computer at a desk"
+    ],
+    "prediction": "There is a woman that is sitting at a desk with a computer",
+    "latency_sec": 0.13262206249964947
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001675.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A Betty Crocker box that contains alfredo pasta",
+      "A box of Pasta Alfredo is located on a brown table",
+      "A food packaging container is a cardboard wrapper with black plastic under it",
+      "Open box of food or some type of goods on a table",
+      "Red and blue food label with large white letters on it"
+    ],
+    "prediction": "This is a close up of a box of pasta appetizer on a table",
+    "latency_sec": 0.13262206249964947
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001116.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black gift card for Texas Land & Cattle Steak House",
+      "A package of food is on top of a counter",
+      "Label that reads Texas Land and Cattle, unable to determine what this is",
+      "Like company card its land and cattle for the steam house",
+      "The menu cover for the restaurant Texas Land & Cattle"
+    ],
+    "prediction": "There is a plastic bag on a table that has a label on it",
+    "latency_sec": 0.13262206249964947
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004981.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bottle cap that is possible for a bottle of beer with the number 4 and a heart symbol",
+      "A bottle cap with a 4 and a heart on a laminate counter",
+      "A gold bottle top with a heart and the number four on it",
+      "A gold metal bottle top laying on a white table with the number 4 written inside and a black heart",
+      "Bottle cap on a white counter with the number 4 and a heart written on the inside"
+    ],
+    "prediction": "This is a picture of a bottle cap with a smiley face on it",
+    "latency_sec": 0.13262206249964947
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000026.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A box of medicine is on the dirty ground",
+      "A box that holds 28, 20 mg tablets manufactured by the company Bristol",
+      "A package of medicine, 28 tablets that are 20 milligrams",
+      "A picture of a box of pills with 28 tablets on the floor",
+      "A picture of a medication box sitting on a glossy stone background"
+    ],
+    "prediction": "This is an image of a box of toothpaste sitting on the ground",
+    "latency_sec": 0.13313111249999565
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000196.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A person is sitting in a chair facing the area of a stage",
+      "A person sitting in the front row of a theater looking at a stage",
+      "A seen from behind sitting in a red chair",
+      "A view of an event in an auditorium from an audience point of view",
+      "Woman with dark short hair in red chair sitting in front of table with black cloth covering it"
+    ],
+    "prediction": "There is a person standing next to a piece of luggage on the floor",
+    "latency_sec": 0.13313111249999565
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003176.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A card with images and text describing Rickey Henderson setting the All-Time Stolen Base Mark",
+      "A yellow colored background with a black text written on it",
+      "The back of a baseball card for a major league player",
+      "The back of a card that says Rickey Henderson on it"
+    ],
+    "prediction": "There is a close up of a person holding a card in their hand",
+    "latency_sec": 0.13313111249999565
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001024.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A blue and white MLB card featuring league performances",
+      "A hand holding a paper baseball card with statistics",
+      "A receipt or a voucher shown in the image",
+      "Partial view of the back of a baseball card with a table of statistics",
+      "Someone holding a card and front view of it"
+    ],
+    "prediction": "This is a close up of a person ' s hand holding a ticket in front of a laptop",
+    "latency_sec": 0.13313111249999565
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002546.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A blue and purple Tunes car drifting on a wooden surface",
+      "A credit size card with a 2 musical note emblem on it is laying on a table",
+      "An iTunes gift card is laying on a wood surface",
+      "An iTunes gift card on top of a wooden table",
+      "An iTunes gift card that is blue, purple and white on a wood background"
+    ],
+    "prediction": "There is a purple and blue card with a music note on it on a wooden table",
+    "latency_sec": 0.13313111249999565
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001452.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A paper of some text showing maths formulas",
+      "A white paper showing mathematical quadratic equations and jewelry written on it",
+      "Two mathematic equation in algebra numbered 24,27 and 30",
+      "White paper with black text and font with different style"
+    ],
+    "prediction": "This is a picture of a piece of paper with some writing on it",
+    "latency_sec": 0.13313111249999565
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002152.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A box of Panadol brand pain relief medication",
+      "Hand holding a box of Panadol cold and flu medication",
+      "Right hand holding a box of Panadol Cold & Flu with instructions, barcode and expiration date on back of box",
+      "The back of a box of a dental product that lists the ingredients",
+      "The informational section on the back of a package is held up by a white hand"
+    ],
+    "prediction": "There is a person holding a ticket in their hand with a blurry background",
+    "latency_sec": 0.13313111249999565
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005718.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A close up of nail clippers with a white label on a kitchen counter",
+      "A metal bracket with a UPC code on a table",
+      "A new silver colored L Bracket used for wall mounting Shelves",
+      "A random piece of metal sitting on a grey surface",
+      "An iron thing which is used for working to joint something"
+    ],
+    "prediction": "There is a piece of metal that has been placed on the floor",
+    "latency_sec": 0.13313111249999565
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002886.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A CD with a white label with black text that someone wrote with a marker",
+      "A white CD has dark black text on it",
+      "CD with black handwriting across the label supported by a hand"
+    ],
+    "prediction": "This is a close up of a disc with writing on it",
+    "latency_sec": 0.1298828499998308
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006695.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A green and a blue button up long sleeve shirts lay on the end of a bed",
+      "A green and blue long-sleeved shirt laid out on a hard wooden surface",
+      "A light green shirt on a hanger is laying on a bed",
+      "Pictured is a light green, long sleeved, button up shirt on it's hanger"
+    ],
+    "prediction": "There is a green and blue jacket sitting on top of a bed next to a pair of shoes",
+    "latency_sec": 0.1298828499998308
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005255.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A box for a 104 key Microsoft keyboard in the color black",
+      "A red Microsoft box with a picture of a black keyboard with detachable keypad",
+      "Box for a computer keyboard colored in red and depicting a black keyboard with separate number keypad",
+      "Close up of a opened red box for a Microsoft keyboard sitting on a white surface"
+    ],
+    "prediction": "This is an image of a computer keyboard and mouse in a box",
+    "latency_sec": 0.1298828499998308
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006172.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A blue blanket with a cartoon character on the front",
+      "A soft pliable material with some printed text and a large image",
+      "An image of a cartoon character on the front of a piece of blue material",
+      "Some blue fabric with a anime cat style character"
+    ],
+    "prediction": "There is a blue pillow with a cartoon character on it",
+    "latency_sec": 0.1298828499998308
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003596.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A folded NFL Conference champs shirt can be partially seen",
+      "A grey NFL logo conference championship commemorative T-shirt",
+      "A partial view of a grey shirt with pro football logos and words",
+      "A t-shirt celebrating the conference champions in the NFL for an unknown team and unknown year",
+      "Gray NFL conference champion shirt that is folded"
+    ],
+    "prediction": "There is a close up of a shirt with the nfl logo on it",
+    "latency_sec": 0.1298828499998308
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001824.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bed bath and beyond catalog is on a carpet floor",
+      "A blue and green Bed, Bath & Beyond catalog",
+      "A blue and green color book showing bed bath and beyond",
+      "A paper label of BED BATH & BEYOND",
+      "Appears to be a picture of a catalog"
+    ],
+    "prediction": "There is a book that is laying on the floor next to a chair",
+    "latency_sec": 0.1298828499998308
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000784.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A computer monitor displaying an image of a building and trees",
+      "A computer monitor has two windows open on the screen",
+      "Some trees, one flat, road shows in the image",
+      "The block outside of a building surrounded by trees is seen on a screen"
+    ],
+    "prediction": "This is a picture of a picture of a street with a church in the background",
+    "latency_sec": 0.1298828499998308
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003396.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A red leather material with lots of folds and creases",
+      "A red surface seem to be a leather",
+      "A shiny red and grained leather or faux leather surface",
+      "A wrinkly red surface with light reflecting off of the red surface"
+    ],
+    "prediction": "There is a close up of a red leather surface with a black background",
+    "latency_sec": 0.1298828499998308
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007555.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A grey comforter messy with a rough looking",
+      "Some kind of folded or wrinkled grey fabric is in the foreground",
+      "Some type of rug or blanket that is blue"
+    ],
+    "prediction": "This is an image of a close up of a piece of fabric",
+    "latency_sec": 0.13283252500013987
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006286.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black Labrador is lying down on a tan tile floor",
+      "A black dog is laying on the floor being cute",
+      "A black dog is lying down on a white tiled floor",
+      "A black dog resembling a Labrador rests with its head down on a tile floor",
+      "An adult black lab resting on a beige tile floor"
+    ],
+    "prediction": "There is a black dog that is laying down on the floor",
+    "latency_sec": 0.13283252500013987
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000315.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bottle of milk thistle sitting on a desk with papers",
+      "A capsule which is used for supplementary diet",
+      "A image of a white bottle with a red and orange label of dietary supplements",
+      "A white daily supplement container with an orange label",
+      "A white, plastic supplement container with an orange label that says \"MILK THISTLE\" and that it contains \"100 CAPSULES\""
+    ],
+    "prediction": "There is a bottle of milk sitting on top of an open book",
+    "latency_sec": 0.13283252500013987
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006398.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bottle of Clean & Clear cosmetic product standing on a table",
+      "A bottle of orange clean and clear morning burst facial scrub",
+      "An orange clean and clear facial scrub bottle setting on a dark wooden surface",
+      "I see a tube of lotion on the table",
+      "Tube of facial cleanser with twist off cap"
+    ],
+    "prediction": "There is a tube of clean and clear morning burst facial scrub on a table",
+    "latency_sec": 0.13283252500013987
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005397.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black and silver watch placed on a wooden table",
+      "A leather strapped metal and black faced watch",
+      "A nice watch laying on a wooden table",
+      "Men's leather wrist watch on a wooden table",
+      "Wrist watch on a leather band showing a time of 5:56"
+    ],
+    "prediction": "This is a close up of a watch on a wooden table",
+    "latency_sec": 0.13283252500013987
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004092.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A keyboard of some sort looks like a piano",
+      "A keyboard of sorts with brail type buttons across it on a wood background"
+    ],
+    "prediction": "This is a close up of a computer keyboard with a toothbrush on top of it",
+    "latency_sec": 0.13283252500013987
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006846.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bottle of red wine in a dark colored bottle with a red and white label on the front",
+      "A dark bottle of Cabernet Sauvignon displaying the white and red label that has the product name and volume information",
+      "A glass bottle filled with liquor of some sort",
+      "A wine bottle is on a wooden table standing up",
+      "Bottle of sauvignon wine in a black bottle sitting on a wooden table"
+    ],
+    "prediction": "There is a bottle of wine sitting on a table with a vase of flowers in the background",
+    "latency_sec": 0.13283252500013987
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002128.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bench is at the bottom of the stairs",
+      "A dark hallway with white stairs and white hold on",
+      "Lighted stairway in a house leading to an upstairs area"
+    ],
+    "prediction": "There is a cat that is sitting on a chair in the dark",
+    "latency_sec": 0.13283252500013987
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004232.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A big black leather couch in front of a white wall",
+      "A black leather couch with lots of folds and creases",
+      "A black leather couch with white walls in the background",
+      "A brown leather couch that looks fairly worn",
+      "Straight ahead is a leather looking and black sofa that does not have any items on it"
+    ],
+    "prediction": "There is a black leather couch sitting in front of a white wall",
+    "latency_sec": 0.13336288749997038
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006294.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A box of ten Yardley English Rose Refreshing tissues with pink, white, and gold designs and black text",
+      "A pink and white box of Yardley English Rose tissues",
+      "A pink box of Yardley English Rose tissues on wood tile",
+      "An image of a small package of tissues"
+    ],
+    "prediction": "There is a pink box with a label on it that says english rose",
+    "latency_sec": 0.13336288749997038
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006715.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A salad green piece of fabric stitched together",
+      "Close up of a cotton all green blanket",
+      "Close up of green fabric, either clothes or comforter blanket",
+      "Green and wrinkled cloth material lays across bed",
+      "Large green blanket with a cotton like material"
+    ],
+    "prediction": "This is an image of a close up of a bed with a green comforter",
+    "latency_sec": 0.13336288749997038
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003703.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black boot that is on a tiled floor",
+      "A picture of a person's leg wearing a black boot",
+      "An image of a black boot on the ground",
+      "Someone's right foot who is wearing a long, black boot on a carpet",
+      "The leg and foot of the photographer taken on concrete"
+    ],
+    "prediction": "This is a picture of a person standing on a carpet with their feet on the ground",
+    "latency_sec": 0.13336288749997038
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003918.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A basketball video game is on a rug on the floor",
+      "Back of a PlayStation basketball game and it's over a carpet",
+      "Face down basketball video game box on floral carpet",
+      "Some sort of sports media - possibly a DVD - lies on a red and white patterned rug"
+    ],
+    "prediction": "This is a picture of a person ' s hand holding a wii remote on a carpet",
+    "latency_sec": 0.13336288749997038
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000359.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A house favorites ordering menu on a table",
+      "A menu picture that shows a section of house favorites",
+      "Image shows a menu card on different steaks and pork",
+      "Menu for a take out restaurant sitting on a table",
+      "Restaurant menus of house favorite dinner meals of steak and ribs"
+    ],
+    "prediction": "This is a picture of a menu for a hot dog on a table",
+    "latency_sec": 0.13336288749997038
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002876.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A package of Lite 'n Easy Porcupines in Tomato Sauce has a picture on the box top of the spicy meatballs and a carrot-pea combination, along with microwave heating instructions",
+      "Box of microwave dinner - porcupines in tomato sauce",
+      "Frozen meal porcupines in tomato sauce, on a rock themed table",
+      "I see a bowl of food that says porcupines"
+    ],
+    "prediction": "There is a package of food sitting on a table next to a plate of food",
+    "latency_sec": 0.13336288749997038
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005662.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A closeup of a turquoise colored book with a view into a hallway with different doors showing in the background",
+      "A light blue green book on a wooden shelf and a wooden corridor",
+      "The edge of a blue hardcover book"
+    ],
+    "prediction": "There is a book that is sitting on a counter in a kitchen",
+    "latency_sec": 0.13336288749997038
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001512.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bag of cool ranch Doritos is on a table",
+      "A close up of a popular name brand flavored corn chip in blue packaging",
+      "A packet keep in the table shown in the image",
+      "Lower left hand corner of a blue Fritos Ranch chip bag",
+      "Some cool ranch Doritos that you can use to eat"
+    ],
+    "prediction": "There is a bag of fritos sitting on a table",
+    "latency_sec": 0.11882185000013123
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004087.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A close up of a sweater that has crystals arranged to draw a cat's face",
+      "A piece of fabric that shows a cat face",
+      "A shirt with rhinestones on it that make out the face of a cat with long whiskers",
+      "A white colored article of clothing that features the face of a cat on it",
+      "White tee shirt with a cat face designed in rhinestones"
+    ],
+    "prediction": "There is a white shirt with a picture of a cat on it",
+    "latency_sec": 0.11882185000013123
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002732.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A Canadian 20 dollar paper note depicting Queen Elizabeth",
+      "A Canadian bill of money is laying on a floral background",
+      "A note of money is placed on a colorful piece of cloth",
+      "Canadian currency worth twenty, sitting on a floral tablecloth",
+      "Canadian money with a woman on it lying on top of a floral cloth"
+    ],
+    "prediction": "There is a piece of paper that has a picture of a woman on it",
+    "latency_sec": 0.11882185000013123
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007719.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A box of green tea bags is shown",
+      "A green tea box that contains 20 tea bags",
+      "A package of tea is on top of the counter",
+      "A portion of a box of tea bags with foreign writing on it",
+      "A tea box with Russian words on it"
+    ],
+    "prediction": "There is a box of tea sitting on top of a table",
+    "latency_sec": 0.11882185000013123
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004069.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A blurry picture of windows covered by curtains",
+      "A window with the sun shining through sheer white curtains",
+      "Light is shining through curtains from a window",
+      "The view of curtain covered windows in a dark environment is seen"
+    ],
+    "prediction": "There is a blurry photo of a room with a window and curtains",
+    "latency_sec": 0.11882185000013123
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001445.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bottle of clear cologne is being held",
+      "A clear bottle with a silver lid, of euphoria men cologne",
+      "A clear glass container of Calvin Klein Euphoria cologne",
+      "A person is holding onto a bottle of perfume",
+      "Someone is holding a bottle of perfume or cologne"
+    ],
+    "prediction": "There is a person holding a bottle of perfume in their hand",
+    "latency_sec": 0.11882185000013123
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000731.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A computer monitor is showing a spreadsheet on the screen",
+      "A computer monitor is turned on and is by the window",
+      "A computer monitor screen with what appears to be someone's email displayed",
+      "A computer monitor with an internet browser open in a dark room",
+      "A computer screen with lots of blue text on it"
+    ],
+    "prediction": "This is an image of a computer screen with a lot of information on it",
+    "latency_sec": 0.11882185000013123
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002793.jpg",
+    "source": "VizWiz",
+    "references": [
+      "8-ounce brown bottle of beer in a man's hand",
+      "A bottle of beer is near the stove top",
+      "A person holding a Shiners Rye lager beer",
+      "A rye lager beer is held in someone's hand above the stove top",
+      "Bottle of Shiner Rye Lager Ryes & Shine Brewers craft brew beer"
+    ],
+    "prediction": "There is a person holding a bottle of beer in their hand",
+    "latency_sec": 0.11882185000013123
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006984.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A blue tile is set in the midst of beige tiles",
+      "A ceramic floor tile with blue ceramic tiles that are surrounded by beige ceramic tiles",
+      "A tiled floor is seen from above and contains large square shaped tiles that are white as well as one blue square tile",
+      "Ceramic tile floor, tiles are beige with a blue square one in between",
+      "Floor with blue and white square tiles in a random pattern"
+    ],
+    "prediction": "This is a picture of a tiled floor with blue square tiles",
+    "latency_sec": 0.1544512999998915
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007647.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A can of Heinz beans and a plastic container on a wooden table",
+      "A can of beans is sitting on the counter next to the container",
+      "A food item which is stored in tin container which is ready to eat",
+      "A wooden surface with a blue can of beans and a plastic tupperware next to it",
+      "Can of Heinz baked beans is on a table"
+    ],
+    "prediction": "There is a can of food that is on the side of a cabinet",
+    "latency_sec": 0.1544512999998915
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003798.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A person holding their thumb and index finger",
+      "A person in a room raising their hand and showing their fingers",
+      "A person is holding up their hand in a living room",
+      "Human hand, closet, open door and some books",
+      "Part of the human body used to hold things and has five fingers in both of them"
+    ],
+    "prediction": "There is a person that is holding a toothbrush in their hand",
+    "latency_sec": 0.1544512999998915
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000241.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A Clive Cussler and Dirk Cussler book cover with the image of a modern steel speedboat against a ominous red-orange sky with smoke in the background",
+      "A closeup shot of the cover of a Clive Cussler book",
+      "Cover of a book by New York times Best selling authors Clive Cussler and Dirk Cussler and some papers inside",
+      "The cover of a paperback book with white text and a yacht on it",
+      "The front cover of a best selling book by Clive and Dirk Cussler"
+    ],
+    "prediction": "There is a picture of a book with a picture of a car on it",
+    "latency_sec": 0.1544512999998915
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003168.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A grey piece of fabric with white text on it",
+      "White words on a grayish background, probably a shirt with writing on it"
+    ],
+    "prediction": "This is an image of a man wearing a t - shirt with the american classic written on it",
+    "latency_sec": 0.1544512999998915
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002000.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A package of sauce for pasta, smoked bacon and tomato flavored",
+      "A package of stir-in pasta sauce is sitting on a blue textured surface",
+      "A prepackaged container of sauce for pasta with bacon and tomato",
+      "A stir in smoked bacon and tomato sauce packet that's pink and green",
+      "Package of bacon and tomato pasta sauce on black counter top"
+    ],
+    "prediction": "There is a bag of yogurt sitting on a table with a person standing next to it",
+    "latency_sec": 0.1544512999998915
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001368.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A Febreze brand aerosol spray bottle that is blue",
+      "A bottle of a Febreze brand air freshener spray",
+      "Aluminum spray can of Febreze branded air freshener",
+      "An aerosol can of air freshener is sitting on a table, in front of a metal fruit basket",
+      "Can of sprayable Febreze on a wood table with a basket of fruit in the background"
+    ],
+    "prediction": "There is a bottle of toothpaste sitting on a table next to a basket of fruit",
+    "latency_sec": 0.1544512999998915
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005426.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A foot with gold painted toenails and beige sandals on a carpet",
+      "A person sitting in front of a desk places their sandal wearing foot on the ground",
+      "A woman's knee and her foot in a open toe shoe",
+      "Person wearing sandals sitting on a couch in front of a wooden desk",
+      "The grey carpet under a wooden table and under of someone leg"
+    ],
+    "prediction": "There is a person that is standing on the floor with their feet on the floor",
+    "latency_sec": 0.1544512999998915
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005992.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A fabric is designed with white flowers on a black background",
+      "A floral printed rug is colored white black and pink",
+      "A piece of fabric that has a black and blue floral pattern",
+      "A piece of fabric that is black with white, pink and purple flowers",
+      "A piece of fabric with large flower design"
+    ],
+    "prediction": "There is a close up of a pillow with a flower design on it",
+    "latency_sec": 0.1394951749998654
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004540.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bowl with healthy green broccoli season with salt",
+      "A dark green plate with Broccoli on it",
+      "A dark green plate with a bunch of broccoli on it",
+      "Some green fruit materials inside a blue plate",
+      "Some vegetable keep in a plate shown by the picture"
+    ],
+    "prediction": "There is a bowl of broccoli sitting on a wooden table",
+    "latency_sec": 0.1394951749998654
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000730.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A computer and screen with student registration on the screen",
+      "A computer monitor and keyboard on a white surface in a room near some outlets",
+      "A desktop computer screen and keyboard on a white desk",
+      "Computer screen displaying the student registration maintenance application"
+    ],
+    "prediction": "There is a computer monitor sitting on a desk with a keyboard and mouse in front of it",
+    "latency_sec": 0.1394951749998654
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001955.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A k-cup pod of Green Mountain coffee, dark magic flavor",
+      "A round container of Green Mountain coffee lying on a sign of some type",
+      "An aluminum lid of a Green Mountain coffee",
+      "An unused K-cup from the brand Green Mountain Coffee in the flavor dark magic",
+      "Green Mountain coffee with an artistic background and paper towel in upper left corner"
+    ],
+    "prediction": "There is a bottle of beer sitting on top of a piece of paper",
+    "latency_sec": 0.1394951749998654
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005320.jpg",
+    "source": "VizWiz",
+    "references": [
+      "Pictured is the back of a now this is music compact disk",
+      "Some type of cd rom that is very cool and has cupcakes",
+      "The back cover for a Now That's What I Call Music CD with LMFAO, Katy Perry and other songs",
+      "The back of a cd case listing the songs on the cd",
+      "The back side of a CD case, with cupcakes"
+    ],
+    "prediction": "This is a picture of a cd with a picture of a cupcake and a cherry on top",
+    "latency_sec": 0.1394951749998654
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004274.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A can of tomato soup in someone's hand and another can of cream of celery soup sitting on the counter",
+      "A person holding a can of Campbell's tomato soup",
+      "Hand holding a can of tomato soup, there is celery soup on the counter",
+      "Some famous company product of tomato flavor is shown"
+    ],
+    "prediction": "There is a person holding a can of tomato soup in their hand",
+    "latency_sec": 0.1394951749998654
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001253.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A blurry picture of a cartoon showing several adult humans and a little pig(?) in a Red Hat",
+      "A cartoon image of a bunch of characters walking along a dirt path in what might be Holland",
+      "A cartoon image of various people and a small animal dancing",
+      "A group of animated people walking down a dirt path",
+      "A part of a comic book has an animal and people marching past a windmill in the country"
+    ],
+    "prediction": "There is a cartoon picture of a group of people playing baseball with a windmill in the background",
+    "latency_sec": 0.1394951749998654
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000973.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A close up of a label for a computer hard drive or other hardware",
+      "A display device output device for presentation of information in visual 272",
+      "A partial view of a metallic box attached to a metallic surface",
+      "A picture of a of a panel of number, in the red box a 27 is displayed",
+      "SILVER METALLIC BOX ON THE WALL WITH A SERIES OF NUMBERS ON IT"
+    ],
+    "prediction": "There is a close up of a label on the back of a bus",
+    "latency_sec": 0.1394951749998654
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003363.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A picture that can't be made out it is blocked by something white"
+    ],
+    "prediction": "There is a man that is holding a tennis racquet in his hand",
+    "latency_sec": 0.14370503749978525
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004769.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A person's fingers near some clothes with colorful print on them",
+      "A tablecloth or bed sheet with fantasy with fantasy logos on it and a hand pressing it down",
+      "Foreign currency with the colors green and red on it",
+      "Some sort of dollar bill currency is foreign",
+      "Two Brazilian Rei notes a 2 Reais note with a turtle on it and a 5 Reais note with a heron on it"
+    ],
+    "prediction": "There is a person holding a piece of paper with a drawing on it",
+    "latency_sec": 0.14370503749978525
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000408.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A computer screen that is running a security scan and reads \"Live Security Platinum\"",
+      "A computer screen with Live Security Platform showing scanning progress",
+      "A computer screen with a live security page showing on the screen",
+      "A photo of a computer monitor screen with security scan being performed",
+      "An functioning PC monitor showing the anti virus software menu named Live Security Platinum"
+    ],
+    "prediction": "This is an image of a computer screen with a security program on it",
+    "latency_sec": 0.14370503749978525
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001081.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A computer tablet sits on leopard print upholstery",
+      "A screen with a pop up window and progress bar showing on a cheetah print pillow",
+      "On an animal print pillow is an iPad that is on",
+      "Open laptop computer screen leaning against a leopard print cushion or blanket",
+      "Tablet switched on with many icons and cheetah printed pillow"
+    ],
+    "prediction": "There is a cat that is laying on top of a leopard print pillow next to a laptop",
+    "latency_sec": 0.14370503749978525
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002810.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bag of food in a person's hand with another bag of food on the bed in the background",
+      "A hand is holding a piece of chicken",
+      "Some food items are at the foot of a bed",
+      "Some type of chips or food but it's too blurry to tell what and several packages of other foods on a bed"
+    ],
+    "prediction": "There is a blurry photo of a person holding a bag of food in front of a bed",
+    "latency_sec": 0.14370503749978525
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007223.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A clear plastic bag with a few boxes of pills for digestive issues",
+      "A package of items is right on top of the floor",
+      "A plastic bag contains medicine for gastro problems",
+      "A plastic bag sits on a brown surface with packages of medication in it",
+      "Container that has three boxes of digestive advantage brand items in it"
+    ],
+    "prediction": "There is a package of cigarettes sitting on the floor next to a package of cigarettes",
+    "latency_sec": 0.14370503749978525
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005890.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A plastic tumbler holding a cold looking liquid on a wooden desk",
+      "A thermos like container with a black top and picture of tinkerbell on the side, sitting on top of a wooden surface",
+      "A travel mug with Tinkerbell on it is sitting on a wooden surface",
+      "An insulated coffee mug with a Tinkerbell pattern",
+      "Coffee thermos with the Disney character tinker bell on it"
+    ],
+    "prediction": "There is a plastic cup with a picture of a fairy on it",
+    "latency_sec": 0.14370503749978525
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003915.jpg",
+    "source": "VizWiz",
+    "references": [
+      "Back of a microwave meal box displaying instructions",
+      "Backside of a food product box detailing nutritional facts and cooking directions",
+      "Box for food product open on one end with ingredient and cooking instruction side up laying on something with striped cloth",
+      "Packaging for a food item with nutritional information on the back"
+    ],
+    "prediction": "There is a picture of a box of wii remotes on a bed",
+    "latency_sec": 0.14370503749978525
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007347.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A piece of fabric with Wisconsin printed on it in red with a red W below that",
+      "A state name in red capital letters on a white fabric",
+      "A white shirt laid out with red words on the front",
+      "The white fabric item has \"Wisconsin\" printed in red block letters outlined in black, underlined twice in red with a red W underneath",
+      "White Wisconsin t shirt that has lettering on top of it"
+    ],
+    "prediction": "There is a t - shirt with the word wisconsin on it sitting on a person ' s lap",
+    "latency_sec": 0.14899212499994974
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006870.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A leather cell phone case with rounded metal corners",
+      "A person is holding a black leather wallet",
+      "A phone with a black leather case is on a wooden table",
+      "Black leather wallet on top of a wooden desk"
+    ],
+    "prediction": "Close up of a person ' s hand holding a cell phone with a wallet in front of them",
+    "latency_sec": 0.14899212499994974
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006732.jpg",
+    "source": "VizWiz",
+    "references": [
+      "I can't understand on the screen, this image is blurry",
+      "The close up surface of a piece of wood"
+    ],
+    "prediction": "There is a close up of a piece of bread on a table",
+    "latency_sec": 0.14899212499994974
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000273.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A 16GB disk is on a wooden table",
+      "An iPhone case with 16gb of memory on it its white",
+      "Back of a box from a 16GB flash drive",
+      "Descriptions are shown for some tech on the back of this box",
+      "The back of an iPhone box with the instructions being shown"
+    ],
+    "prediction": "This is an image of a close up of a book on a table",
+    "latency_sec": 0.14899212499994974
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001383.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A can of pink Salmon is on a white kitchen counter",
+      "Two cans of pink salmon on top of a white counter, in the background kitchen utensils inside a container with a chef head shape",
+      "Two cans of salmon in the kitchen pantry",
+      "Two cans of salmon on a countertop, one is honey boy brand pink salmon the other has the nutrition faces showing",
+      "Two cans placed on white counter top with kitchen tools in container"
+    ],
+    "prediction": "This is a picture of a cow head on a shelf in the corner of a room",
+    "latency_sec": 0.14899212499994974
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004365.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A computer room with various electronics and a lot of clutter",
+      "A messy bedroom filled with various electronics and a computer desk up against the wall, electronic cables chaotically hanging about, some of which are connected to a small subwoofer on the floor",
+      "It contains a table and a bottle in the top of the table and the whole things are in a room",
+      "Side of a large can of food that has a red and green label"
+    ],
+    "prediction": "Several cans of food are stacked on top of each other on a table",
+    "latency_sec": 0.14899212499994974
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007308.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A can of chef boyardee that is next to some raisin bran",
+      "A red tin of Chef BOARDEE Mini Ravioli",
+      "Can of Chef Boyardee Mini Ravioli with Beef",
+      "Can of soup on a kitchen counter with other appliances of food"
+    ],
+    "prediction": "There is a can of food sitting on a counter next to a blender",
+    "latency_sec": 0.14899212499994974
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007402.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A math worksheet displaying the option for answer b",
+      "A page out of a book with some symbols and number and letters in an example",
+      "A yellow background with black text that appears to be mathematical in nature",
+      "Brown background with black letters and numbers along with symbols",
+      "Complex math problems are shown on paper here"
+    ],
+    "prediction": "This is a close up of a clock on a wall with the numbers 1, 2, 3",
+    "latency_sec": 0.14899212499994974
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000260.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A computer monitor is on and a prompt is on",
+      "A computer monitor showing a blue Desktop with a gray Window that show some connectivity information",
+      "A computer screen showing the speed and activity of a network",
+      "A computer screen shows numerous desktop icons and a pop-up window from an Internet speed checker",
+      "A windows computer screen with a grey properties screen showing activity sent and received"
+    ],
+    "prediction": "This is an image of a computer screen with a keyboard and mouse on it",
+    "latency_sec": 0.12546366250035135
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007392.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A Campbells Chicken and Stars showing the front sitting on its side",
+      "A can of Campbell's condensed chicken and stars soup",
+      "A container/ box / bottle that contains liquid / goods",
+      "A red and white can of soup lays on a white counter",
+      "Campbell chicken soup can placed on white counter top"
+    ],
+    "prediction": "There is a can of chicken and rice sitting on a counter next to a trash can",
+    "latency_sec": 0.12546366250035135
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001771.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A blue pamphlet describing a variety of jewelry with a wooden comb on top of it",
+      "A folders branded Keurig k-cup of an unknown type",
+      "A single service coffee pod on a jewelry catalog",
+      "A tin of Folger's on a table with pictures of clocks",
+      "Folgers K cup sitting on top of a jewelry catalog"
+    ],
+    "prediction": "This is a picture of a table with a book and a hat on top of it",
+    "latency_sec": 0.12546366250035135
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000320.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A Google search is displayed on a computer monitor",
+      "A apple MacBook laptop screen sitting on the Google web page",
+      "A computer screen with the google homepage up",
+      "An image of a laptop computer with a web browser open and the google website loaded",
+      "An open laptop screen showing the homepage of a popular search engine"
+    ],
+    "prediction": "There is a close up of a computer screen with a google logo on it",
+    "latency_sec": 0.12546366250035135
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003582.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A can of soup sitting on a cream colored table",
+      "A can of soup with a picture of a soup bowl with a spoon and details of the flavor of soup",
+      "A can of split pea soup labelled smooth and hearty",
+      "A can of split pea soup sitting on the counter",
+      "A dented can of split peas on top of a brown colored counter top"
+    ],
+    "prediction": "There is a can of soup sitting on a counter with a spoon in it",
+    "latency_sec": 0.12546366250035135
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000437.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A back of a package with the instructions and nutrition facts on it",
+      "A box with instructions on the back and a barcode the box is in plastic",
+      "A brown paper package in a transparent nylon with some text in white paper",
+      "A close up picture of the nutritional facts of a box of food",
+      "The back of a package of food, showing cooking instructions and nutrition facts"
+    ],
+    "prediction": "There is a person holding a package with a barcode on it",
+    "latency_sec": 0.12546366250035135
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007657.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A white and bright orange piece of paper stating \"Whataburger 96\"",
+      "An image of an orange and white striped Whataburger 96 card",
+      "An orange and white Whataburger menu with a thumbnail visible",
+      "Orange and white Whataburger 96 food logo in between somebody's fingers"
+    ],
+    "prediction": "This is a picture of a person holding a sign that says whataburger 96",
+    "latency_sec": 0.12546366250035135
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002224.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bottle of aromatherapy aloe vera is three fourths full",
+      "A bottle of body lotion held by someone",
+      "A person is holding a bottle of Aloe Vera body lotion",
+      "Walgreens store brand after sun body lotion and a black plastic bag"
+    ],
+    "prediction": "Someone is holding a bottle of aloe vera body lotion in their hand",
+    "latency_sec": 0.12546366250035135
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003524.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A yellow cutting board is still in the cling film wrapper with a bar code",
+      "A yellow object shaped like a clipboard with a bar code on the bottom",
+      "A yellow package wrapped in plastic with a barcode",
+      "A yellow plastic box with a UPC code on the back of it"
+    ],
+    "prediction": "There is a yellow luggage bag sitting on a person ' s lap",
+    "latency_sec": 0.0979099999999562
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001250.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A roll of toilet paper on a holder"
+    ],
+    "prediction": "There is a blurry image of a person holding a toothbrush in their hand",
+    "latency_sec": 0.0979099999999562
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001405.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A article from a magazine showing cooking instructions",
+      "A box containing a Lean Cuisine frozen meal",
+      "A picture of a sign, orange and red type on a black background, that talks about a Culinary Roundtable",
+      "Back view of a package of food that contains text about the brand",
+      "The back of a food label that contains salad in the container"
+    ],
+    "prediction": "This is a close up of a menu on a computer screen",
+    "latency_sec": 0.0979099999999562
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006622.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bag of Balti Curry Slice cooked chicken",
+      "A black and purple color sachet of balti curry slice",
+      "A package containing ready to eat Balti curry slice",
+      "Appears to be a picture of a food package",
+      "Here is a picture of a ready to eat food package"
+    ],
+    "prediction": "There is a bag of bread that is sitting on a counter",
+    "latency_sec": 0.0979099999999562
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006683.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A Green Mountain Coffee K-cup sits on a wooden surface, the flavor is French Vanilla",
+      "A k-cup of coffee is sitting on a table",
+      "A small container of French Vanilla coffee from Green Mountain Coffee brand",
+      "A very small unopened tub of French vanilla coffee cream",
+      "Sealed cup of green color with vanilla flavor on a table"
+    ],
+    "prediction": "There is a can of coffee sitting on a table next to a bagel",
+    "latency_sec": 0.0979099999999562
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000963.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A computer screen contains a popup message to be cancelled",
+      "A computer screen showing a pop up regarding repairs to the computer",
+      "A screenshot of a computer monitor with some dialog boxes",
+      "A startup repair dialogue box showing that the current repair operation can't be cancelled",
+      "Computer screen with an open window and a warning window"
+    ],
+    "prediction": "There is a computer screen with a message on it in a dark room",
+    "latency_sec": 0.0979099999999562
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005714.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A close up shot of a laptop screen with the kitchen in the background",
+      "A computer screen opened to a windows boot manager dialogue",
+      "A photo of a computer screen with windows boot manager observed, there is a kitchen observed in the rear of the computer",
+      "Monitor on a computer looking at the windows boot manager",
+      "The screen of a laptop that is starting up with windows boot manager"
+    ],
+    "prediction": "There is a close up of a computer screen with a message on it",
+    "latency_sec": 0.0979099999999562
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006723.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A room with beige couches and a chair and three people standing and some brown wooden chairs",
+      "A room with couches and tables in it",
+      "A rumpus room filled with spooky ghosts wearing white blankets over their heads",
+      "Room with many couches and chairs with a hallway in the background",
+      "Three people standing in front of a big screen inside a room"
+    ],
+    "prediction": "Several people are sitting in chairs in a room with a large screen on the wall",
+    "latency_sec": 0.0979099999999562
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004009.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black and white rendition of a popular saying about apologies and relationships",
+      "A quote is written in white text on a black background",
+      "Apologizing doesn't always mean that you're wrong and the other person is right, it just means that you value your relationship more than ego",
+      "The front touchscreen display of a handheld cellular phone, displaying a quote",
+      "When you are on Facebook sometimes people put a note, like some good advice, to help you have a positive attitude"
+    ],
+    "prediction": "A black and white photo of a quote on a cell phone",
+    "latency_sec": 0.1060111875003713
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003996.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A frozen pizza is next to someone's left hand on a table",
+      "A frozen pizza is on top of a table",
+      "A frozen thin crusted pepperoni pizza placed on a countertop",
+      "A package of pizza that is used to eat",
+      "Mama Cozzi's Thin Crust Pizza Package on a blue counter top"
+    ],
+    "prediction": "There is a person that is holding a pizza in their hand",
+    "latency_sec": 0.1060111875003713
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004638.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A box of Theraflu daytime severe cold & cough medicine",
+      "A close up of a package of daytime cold and cough medicine",
+      "A coupon for daytime theraflu with a picture of the sun and some fruits and leaves",
+      "The box from a package of Theraflu medicine",
+      "Theraflu Daytime Severe Cold & Cough Hot Liquid Powder"
+    ],
+    "prediction": "There is a box of cereal sitting on a table next to a cup of coffee",
+    "latency_sec": 0.1060111875003713
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001926.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A computer monitor displaying the blue screen of death",
+      "A laptop opened up in a living room",
+      "A laptop screen and a laptop that's in a living area",
+      "A partial computer screen with check disk screen and I picture of a bedroom with a backpack and clothes hanging on the knobs of a tall dresser and another dresser with clothing piled on it near by",
+      "A sideways image of the top of a computer screen with a dresser with clothes hanging on it in the background"
+    ],
+    "prediction": "This is an image of a room with a tv and a coat rack",
+    "latency_sec": 0.1060111875003713
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005671.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A candy wrapper is laying on a person's leg",
+      "A package of what appears to be a cereal bar is on the leg that is purple and white",
+      "A person holds a package of rice krispies on their knee",
+      "A rice krispies treat on top of someone's lap with jeans on",
+      "A wrapped granola bar or cereal bar sitting on someone's lap"
+    ],
+    "prediction": "There is a chocolate bar sitting on top of a pillow on a couch",
+    "latency_sec": 0.1060111875003713
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003294.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A car is on the side of the road and the sky is blue",
+      "A single home with trees and a car in front of it",
+      "A two-story house with a wilted front yard and three barren trees"
+    ],
+    "prediction": "There is a blurry photo of a house and a car on the side of the road",
+    "latency_sec": 0.1060111875003713
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002760.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black speaker is on the tile floor",
+      "IMAGE WAS UNCLEAR BUT IT IS NOT ITEM",
+      "The front and back of two side by side large speakers"
+    ],
+    "prediction": "There are two black refrigerators sitting next to each other on a tiled floor",
+    "latency_sec": 0.1060111875003713
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005059.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A football helmet with the number 12 on the side in a plastic case",
+      "A model of a red football helmet with the number 12 encased in clear plastic",
+      "A red football helmet is wrapped in clear plastic",
+      "A red toy helmet in a plastic package on a table",
+      "Miniature football helmet placed a plastic protective case"
+    ],
+    "prediction": "There is a football helmet sitting on top of a scale on a table",
+    "latency_sec": 0.1060111875003713
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006291.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A blue pocket is on the side of a desk to hold supplies"
+    ],
+    "prediction": "There is a close up of a cell phone with a blurry image on the screen",
+    "latency_sec": 0.10233122499994352
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006487.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A white European style six outlet power strip with individual switches for each outlet and two outlets unused sits on an African style rug",
+      "A white extension cord is lying on the carpet floor, there are many different cables inside of the extension cord",
+      "A white power strip with five plugins and switches beside each one that has a red USB and three black AC adapters plugged into it",
+      "White outlet cord with many wires plugged in and switches"
+    ],
+    "prediction": "This is a close up of a power strip with a cord attached to it",
+    "latency_sec": 0.10233122499994352
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004755.jpg",
+    "source": "VizWiz",
+    "references": [
+      "12 ounce can of coca-cola that has a coupon for six flags on the lip sitting on a black table",
+      "A can of coca cola classic on top of a black surface",
+      "A cold can of Coca Cola that is red and white lettering",
+      "A red and white aluminum can of Coca Cola classic",
+      "Coca Cola classic can with a promo for six flags"
+    ],
+    "prediction": "There is a can of coke sitting on a counter next to a microwave",
+    "latency_sec": 0.10233122499994352
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000051.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A computer screen displaying some of the search result",
+      "A computer screen is displaying swag buck information",
+      "A computer screen pulled up to the swag bucks webpage",
+      "A screenshot of a web search on a computer can be seen in the picture",
+      "Computer monitor displaying a search page up with several different results"
+    ],
+    "prediction": "There is a computer screen with a picture of a woman on it",
+    "latency_sec": 0.10233122499994352
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007540.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bottle of fruit punch made with pure apple and infused with citrus",
+      "A punch beverage bottle sitting on a table, desk or counter",
+      "Bottle with a fruity punch made with Cornish cider and pure apple juice infused with citrus and spices written on it",
+      "The description of a fruit cider beverage in a glass bottle with red label"
+    ],
+    "prediction": "There is a bottle of wine sitting on a counter next to a blender",
+    "latency_sec": 0.10233122499994352
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000825.jpg",
+    "source": "VizWiz",
+    "references": [
+      "IMAGE WAS UNCLEAR BUT IT IS NOT ITEM",
+      "Open laptop with a web page open on a printed background",
+      "Screen and keyboard of an open laptop computer",
+      "Someone's laptop with something pulled up on the screen"
+    ],
+    "prediction": "There is a laptop computer sitting on a couch with a leopard print chair in the background",
+    "latency_sec": 0.10233122499994352
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006564.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A treadmill that is folded up against a beige wall",
+      "A treadmill with a center console displaying vital signs",
+      "An electric treadmill with the baseboard folded up",
+      "Black pro fit professional fitness treadmill, currently folded-up",
+      "The treadmill in the room is black in color but has red accents on the control panel"
+    ],
+    "prediction": "There is a close up view of a treadie machine in a room",
+    "latency_sec": 0.10233122499994352
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000948.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A computer monitor is pictures, with a black background screen, and a startup repair window open, as it seems unable to start",
+      "A computer screen with a progress bar window on it",
+      "A pop-up box on a computer screen with Startup repair and a attempting repair slider",
+      "A portion of a computer screen with text, a progress bar, and a button to click",
+      "Computer screen with a black background and open window containing a warning message"
+    ],
+    "prediction": "This is an image of a computer screen with a message on it",
+    "latency_sec": 0.10233122499994352
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000760.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A calling sim card with a barcode and scratch off pin number unscratched",
+      "A gift card is on top of a table",
+      "A scratch off section for the Service PIN number for a \"Straight Talk\" brand SIM card",
+      "Small plastic rectangle shape containing serial numbers and used for gifts",
+      "The card number and service pin on the back of a phone card"
+    ],
+    "prediction": "There is a red card with a barcode on it sitting on a table",
+    "latency_sec": 0.11159206249976705
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002467.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bottle of cleaning product on a tiled floor",
+      "A white bottle with a description label on the back with black text written on it",
+      "The back of a white bottle with black text",
+      "The back of a white container from Rutland clay company",
+      "The back of a white plastic bottle with the back label stating directions and ingredients visible"
+    ],
+    "prediction": "There is a bottle of hand sanitizer sitting on a counter next to a potted plant",
+    "latency_sec": 0.11159206249976705
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000880.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black and white color background of a computer system screen showing some text",
+      "A popup on a Windows computer asking if changes should be allowed to the computer",
+      "A screenshot of a computer screen with texts across the page",
+      "The pop up window to make sure you want what your downloading to make changes to your computer"
+    ],
+    "prediction": "There is a computer screen with a message on it that says change to your computer",
+    "latency_sec": 0.11159206249976705
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002015.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A red piece of candy next to a white object",
+      "Red and white colored pipes next to white colored metal grate"
+    ],
+    "prediction": "This is a close up of a bicycle tire with a red handlebar in the foreground",
+    "latency_sec": 0.11159206249976705
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003827.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A hand holding a full bottle of mountain dew",
+      "A one or two liter bottle of mountain dew",
+      "A white hand holds up a bottle of mountain dew soda",
+      "A white man holding a Mountain Dew bottle in his hand",
+      "Yellow, red, green and White Mountain dew soda bottle being held in someone's hand"
+    ],
+    "prediction": "There is a person holding a can of mountain dew in their hand",
+    "latency_sec": 0.11159206249976705
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006422.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A TV is showing a first person shooter game",
+      "A black flat screen TV on a brown dresser showing a video game on the screen",
+      "A room with four lights in the ceiling and a large television on a wooden console with drawers",
+      "A television that is turned on with a car on the screen",
+      "TV showing a car on top of a dresser"
+    ],
+    "prediction": "This is a picture of a flat screen tv in a living room",
+    "latency_sec": 0.11159206249976705
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006079.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A package of AMOY brand tangy sweet & sour stir fry sauce",
+      "A package of flavor for chicken in a black bag",
+      "A person holding a sweet and sour stir fry sauce packet",
+      "Back panel information for a stir fry sauce packet",
+      "The back of a package of Amoy stir fry sauce is shown"
+    ],
+    "prediction": "There is a person holding a packet of fruity sweet and sour cream",
+    "latency_sec": 0.11159206249976705
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003222.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A candy wrapper with red and blue coloring and lettering on a table",
+      "A package of butter something crackers on a white striped background",
+      "A package of crackers is on a plastic surface",
+      "A small package of crackers laying face up on a striped tablecloth",
+      "Individual Serving Size Package of Rectangular Shaped Butter Crackers"
+    ],
+    "prediction": "There is a candy bar sitting on top of a striped table cloth",
+    "latency_sec": 0.11159206249976705
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00006401.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bunch of yellow, green and blue paint smears on a white background",
+      "A child's painting with yellow and blue paint",
+      "A different types of colors in the ball",
+      "Some yellow and blue paint on a white paper, some mixed together to make green"
+    ],
+    "prediction": "There is a picture of a child ' s drawing of a lemon on the wall",
+    "latency_sec": 0.11306194999997388
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005510.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A Maytag black clock alarm with 8:08 on it and 8 bottoms around",
+      "A black oven control panel with different settings to choose from and a clock",
+      "A microwave oven display showing time and cooking options",
+      "The temperature control touch pad and clock on a oven",
+      "The top half of a black over showing the timer"
+    ],
+    "prediction": "There is a digital clock on the side of a black toaster",
+    "latency_sec": 0.11306194999997388
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003886.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A collection of toy cars mounted to a wall",
+      "A display of mounted shelves with multiple model NASCAR cars",
+      "A white shelf on the white wall with racing cars on it and different flags on top",
+      "Display of cars is hung on wall on shelves with banner",
+      "Several white shelves on a wall with toy cars on the shelves"
+    ],
+    "prediction": "There is a shelf full of toy cars and other toys in the corner of the room",
+    "latency_sec": 0.11306194999997388
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002041.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black keyboard and another appliances was placed on a black table",
+      "A braille keyboard sits in front of a black keyboard on a desk",
+      "A braille style keyboard next to a regular standard keyboard",
+      "A standard keyboard with a Brailliant type keyboard in front of it",
+      "Control board next to a computer keyboard on a desk"
+    ],
+    "prediction": "There is a close up of a keyboard and a mouse on a desk",
+    "latency_sec": 0.11306194999997388
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000100.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A coffee maker on a wood table with a bottle of pills in the foreground",
+      "A tub of something sitting in front of a coffee pot",
+      "Looks like a pill bottle near some electrical wiring"
+    ],
+    "prediction": "There is a close up of a computer mouse on a desk",
+    "latency_sec": 0.11306194999997388
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004245.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A blue k cup on a dirty counter next to a sink",
+      "A coffee k cup laying on a bathroom sink",
+      "A small black plastic cup laying on a white countertop sink",
+      "The table has a small plastic cup on it that is blue in color and has a top on it",
+      "Unopened instant coffee pod laying on bathroom sink counter"
+    ],
+    "prediction": "There is a blue cup sitting on a counter next to a white toilet",
+    "latency_sec": 0.11306194999997388
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005840.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A dark green pillow that is wet on the majority of its area being held by a person",
+      "A person is holding a pillow in their lap",
+      "A wet pair of pants is shown and a hand as well",
+      "Comfy cushions can cause naps at any time",
+      "Somebody is holding some piece of gray clothing"
+    ],
+    "prediction": "There is a person sitting on a bed holding a pillow with a cat on it ' s back",
+    "latency_sec": 0.11306194999997388
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004251.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A glossy magazine in my lap shows photo of a man in a suit with no tie grinning confidently",
+      "A magazine called \"Vertical\" sitting on a man's lap next to a light brown dog",
+      "A magazine sitting on a person's lap with a dog in the background on the floor",
+      "A vertical magazine with a man in a suit on the cover",
+      "Vertical magazine featuring Jeff Amerine with a male cover photo"
+    ],
+    "prediction": "There is a magazine with a picture of a man and a dog on the cover",
+    "latency_sec": 0.11306194999997388
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00001837.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A Sony CRT television without a visible show on channel 3",
+      "A Sony TV sitting on a cabinet displaying nothing but static",
+      "A Sony TV that is on to channel 3 with static",
+      "A black Sony television with static showing on the screen",
+      "A box television set showing static sets on a metal table"
+    ],
+    "prediction": "There is a television that is sitting on a table in a room",
+    "latency_sec": 0.1088031875001434
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004392.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A brown sign displays a playroom on a white door",
+      "A sign on the wall that looks like it says playroom on it",
+      "A white surface shows a brown sign indicating a playroom",
+      "Here is a picture of a door sign that says \"Play Room\"",
+      "Part of a sign which appears to read \"playroom\" hanging on a white wall"
+    ],
+    "prediction": "There is a sign that says play room on the wall",
+    "latency_sec": 0.1088031875001434
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003946.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A child's plastic playhouse on the back patio of a home",
+      "A child's plastic playhouse with a blue roof, pink door, and green window shades that is in a backyard",
+      "A child's toy house outside in a backyard",
+      "A plastic child's playhouse with one door and several windows",
+      "Child toy house with aqua roof and pink door"
+    ],
+    "prediction": "There is a little house that has a blue roof and a pink door",
+    "latency_sec": 0.1088031875001434
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002984.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A black and stainless steel Mr. Coffee maker",
+      "A coffee machine is on a counter near other kitchen utensils, paper and envelopes",
+      "A stainless steel coffee maker with options and controls on the front and placed on a kitchen counter surrounded by envelopes and paper",
+      "An electric Mister coffee automatic brewing machine and carafe",
+      "Coffeemaker sitting on a counter top surrounded by various objects"
+    ],
+    "prediction": "There is a coffee maker sitting on a counter next to a stack of papers",
+    "latency_sec": 0.1088031875001434
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003815.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bunch of bananas is partially in a produce bag lying on a brown carpet",
+      "A bunch of bananas that are in a bag still",
+      "A package of bananas sits in a plastic bag on top of brown carpet",
+      "Here is three yellow bananas in a grocery bag, with the brand's sticker on one of them"
+    ],
+    "prediction": "There are three bananas in a plastic bag on the floor",
+    "latency_sec": 0.1088031875001434
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00004779.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A TV sits in front of a table in a small cupboard",
+      "A coffee table with a entertainment center that has a TV in it",
+      "A small television sits by a wall with a table and a remote control in the foreground",
+      "A view from living room couch having a coffee table right in front and a mid sized black TV sitting in the entertainment center along the wall straight ahead",
+      "Coffee table with a remote control with a television on a bookshelf in the background"
+    ],
+    "prediction": "This is an image of a living room with a tv and a coffee table",
+    "latency_sec": 0.1088031875001434
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007359.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A group of large trees with a blue sky in the background",
+      "A lot of trees reaching the sky including pine and deciduous trees and blue skies",
+      "An image of a set of trees that can be seen in the distance",
+      "I see trees and a blue sky that looks great",
+      "Tall beautiful green trees with a bright blue backdrop"
+    ],
+    "prediction": "There is a giraffe that is standing in the grass by some trees",
+    "latency_sec": 0.1088031875001434
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003345.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A gray slow cooker is sitting on a counter top",
+      "A silver cooking appliance on a dirty counter",
+      "A silver object with black edges on the top and bottom on a dirty counter top",
+      "A silver pot is on a table with a yellow design",
+      "The side of a slow cooker on a kitchen cabinet"
+    ],
+    "prediction": "This is a close up of a crock pot on a kitchen counter",
+    "latency_sec": 0.1088031875001434
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00002711.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A shot of a floor with a black towel, a glass containing a small quantity of something white, some sort of cleaner in the background, and some other items",
+      "An assortment of kitchen supplies on a kitchen counter",
+      "Image contain a glass one cane and some electric device",
+      "Some really random items on a countertop",
+      "Table top with what looks like some random stuff including a black towel"
+    ],
+    "prediction": "There is a bottle of toothpaste next to a bottle of toothpaste on a counter",
+    "latency_sec": 0.11767232500005775
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005201.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A box of cans of Hunt's tomato sauce",
+      "A partial poster of a can of Hunt's tomato sauce",
+      "A red box of Hunts tomato sauce cans",
+      "Red sauce that is used for spaghetti or other pasta dishes",
+      "Some sort of tomato sauce that is on a counter"
+    ],
+    "prediction": "This is a picture of a picture of a menu on a table",
+    "latency_sec": 0.11767232500005775
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00005795.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A frozen box dinner of beef stroganoff sits on a wooden counter",
+      "A frozen package of beef stroganoff on a wooden table",
+      "A package of Lite n' Easy Beef Stroganoff",
+      "Packaging for a frozen beef stroganoff dinner on a wooden table",
+      "Pasta with beef is in this dinner package"
+    ],
+    "prediction": "There is a box of beef stroganoff sitting on a table",
+    "latency_sec": 0.11767232500005775
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003773.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A blue can of Progresso soup showing the logo",
+      "A canned good with the branding of Progresso has a blue and white label",
+      "A close up of part of a can of progresso soup",
+      "A label of a can of progresso soup with the banner and blue color above"
+    ],
+    "prediction": "There is a can of progree with a label on it",
+    "latency_sec": 0.11767232500005775
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003792.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A shelf system with several books and a speaker system",
+      "An organized shelf with binders, a music system, and a door to the right",
+      "Different tapes are stacked up on the shelf",
+      "Someone is holding a white plastic bottle, and in the background is a door with a window in the middle and a shelf with a CD player, speaker, and books on it"
+    ],
+    "prediction": "There is a person standing in a room with books on a shelf",
+    "latency_sec": 0.11767232500005775
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007272.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A hand hold a pack of something, the pack is yellow color, it has text written on it, Nestle written in the image",
+      "A hand holding a package for a Nestle brand product",
+      "A package of Nestle noodles in a person's hand",
+      "Back view of a pack of instant noodles showing its nutrition facts table, instructions on how to cook and its ingredients",
+      "Someone is holding a packet of Nestle noodles in hand"
+    ],
+    "prediction": "There is a person holding a packet of food in their hand",
+    "latency_sec": 0.11767232500005775
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007242.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A candy wrapper of a mallow cup candy",
+      "The open and empty wrapper to a mallo cup",
+      "The paper is yellow in color and is crumpled up on the table",
+      "The wrapper of a desert on a table"
+    ],
+    "prediction": "There is a bag of chips sitting on a table next to a bag of chips",
+    "latency_sec": 0.11767232500005775
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000239.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A computer monitor is on top of a wooden table with a keyboard underneath it",
+      "A dell computer with a keyboard with white keys",
+      "A desktop computer monitor on a short stand has a keyboard in front of it",
+      "A large black and white desktop computer keyboard",
+      "Part of a computer monitor with a dark circle surrounded by a bright aura, and a keyboard with very large black letters on white keys"
+    ],
+    "prediction": "There is a computer monitor sitting on a desk with a keyboard and mouse in front of it",
+    "latency_sec": 0.11767232500005775
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000281.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A book is on top of a table",
+      "The back of a blue square has white text",
+      "The back of a box packaging reads a description of what's inside"
+    ],
+    "prediction": "This is a picture of a close up of a menu on a table",
+    "latency_sec": 0.11978877500041563
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00000038.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A white card with black text is on the table"
+    ],
+    "prediction": "This is a close up of a person holding a cell phone in their hand",
+    "latency_sec": 0.11978877500041563
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00007618.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A TV screen has a white woman with orange hair talking on the phone",
+      "A TV screen showing a young woman talking on the phone",
+      "A television screen is shown with an image from a TV show",
+      "A television screen with a scene of a young woman with long hair sitting on a couch with a cell phone in her hand",
+      "A television showing a white woman with brown hair, holding a phone"
+    ],
+    "prediction": "This is an image of a woman talking on a cell phone",
+    "latency_sec": 0.11978877500041563
+  },
+  {
+    "benchmark": "VizWiz",
+    "model": "BLIP",
+    "image_path": "data/wizwiz/val/VizWiz_val_00003806.jpg",
+    "source": "VizWiz",
+    "references": [
+      "A bathroom, a shower curtain and a light that is on can be seen in the picture",
+      "A light fixture that is turned on and mounted to the wall in a bathroom",
+      "Pictured is a lamp next to a shower curtain",
+      "Pink and white fern wallpaper and a bowl light",
+      "White bathroom light next to a white shower curtain"
+    ],
+    "prediction": "There is a light that is on above a toilet in a bathroom",
+    "latency_sec": 0.11978877500041563
+  }
+]

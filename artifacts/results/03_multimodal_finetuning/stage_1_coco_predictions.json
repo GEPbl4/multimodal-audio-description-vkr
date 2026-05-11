@@ -1,0 +1,4203 @@
+[
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000404479.jpg",
+    "source":"COCO",
+    "references":[
+      "A large airplane is ascending from the runway",
+      "A large jetliner sitting on top of an airport runway",
+      "A passenger plane sits on a runway with mountains behind it",
+      "An airplane landing on a runway in an airport",
+      "Japanese airliner just taking off with snow capped mountains in the background"
+    ],
+    "prediction":"A white and red airplane on a runway with mountains in the background",
+    "latency_sec":0.44569065
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000455157.jpg",
+    "source":"COCO",
+    "references":[
+      "A man sitting at a picnic table using a computer shaded by an umbrella",
+      "A man sitting at a wooden bench and table with an open umbrella sitting on the table",
+      "A man sitting at a wooden bench holding a grey umbrella",
+      "Man sitting at a picnic table using a laptop shaded by an umbrella",
+      "The man with glasses is holding an umbrella and sitting at a picnic table"
+    ],
+    "prediction":"A man sitting on a bench with an umbrella",
+    "latency_sec":0.44569065
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000170613.jpg",
+    "source":"COCO",
+    "references":[
+      "A couple of people with surfboards in the water",
+      "A couple of women are at the beach with surfboards",
+      "Surfers holding boards standing in water at ocean",
+      "Two people holding surf boards in a body of water",
+      "Two people standing in the surf with their surfboards"
+    ],
+    "prediction":"Two women in wet suits holding surfboards in the ocean",
+    "latency_sec":0.44569065
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000050844.jpg",
+    "source":"COCO",
+    "references":[
+      "A bed filled with different types of stuffed animals",
+      "A group of three stuffed animals sitting next to each other on a bed",
+      "A pair of teddy bears laying on a bed",
+      "THERE ARE SEVERAL STUFFED ANIMALS TOGETHER ON A BED",
+      "Two teddy bears and a stuffed snowman wearing hats"
+    ],
+    "prediction":"Two teddy bears and a snowman sitting on a bed",
+    "latency_sec":0.44569065
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000410934.jpg",
+    "source":"COCO",
+    "references":[
+      "A broccoli plant growing in a garden is dwarfed by it's leaves",
+      "A broccoli plant has very large leaves",
+      "A bunch of green leaves on a broccoli plant",
+      "A small broccoli plant is shown growing among pine needles",
+      "Several green leaves grouped together as a plant"
+    ],
+    "prediction":"A close up of a broccoli plant with large leaves",
+    "latency_sec":0.44569065
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000366711.jpg",
+    "source":"COCO",
+    "references":[
+      "A man is squeezing orange juice from a pile of oranges",
+      "A man standing outside beside a bunch of fruit",
+      "A man surrounded by lemons and oranges making fresh juice",
+      "A person behind a stand with many oranges",
+      "This is a man working behind the counter of a bar with a lot of oranges and lemons"
+    ],
+    "prediction":"A man standing in front of a pile of oranges",
+    "latency_sec":0.44569065
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000430875.jpg",
+    "source":"COCO",
+    "references":[
+      "A double traffic signal shows three green lights",
+      "A green traffic light suspended above a street",
+      "Green lights a shining bright against a cool blue sky",
+      "The traffic lights glow green in the night sky",
+      "Two green lit traffic lights with a blue sky behind them"
+    ],
+    "prediction":"Two green traffic lights with a blue sky in the background",
+    "latency_sec":0.3744104333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000155291.jpg",
+    "source":"COCO",
+    "references":[
+      "A cat is sleeping in a window sill",
+      "A cat sitting on top of a wooden window sill",
+      "A ginger cat is sleeping next to the window",
+      "The cat on the windowsill is relaxing in the sun",
+      "The orange cat is sleepy on the window sill"
+    ],
+    "prediction":"A cat laying on a window sill in front of a window",
+    "latency_sec":0.3744104333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000479596.jpg",
+    "source":"COCO",
+    "references":[
+      "A bunch of fruit sit on sale for the public",
+      "A large variety of fruits displayed for sale in a store",
+      "A shelf with a lot of assorted colorful fruit for sale",
+      "Fruits sit in containers, ready for sale in a store",
+      "Several baskets of different color types of fruits"
+    ],
+    "prediction":"A bunch of oranges and apples in a store",
+    "latency_sec":0.3744104333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000515077.jpg",
+    "source":"COCO",
+    "references":[
+      "A lady playing with a wii on a large screen",
+      "A person standing in a room looking at the t.v. screen",
+      "A room with a movie screen and a lot of graffiti",
+      "A woman is playing video games on a screen",
+      "A woman is walking towards a screen that is playing a movie"
+    ],
+    "prediction":"A woman standing in front of a projector screen",
+    "latency_sec":0.3744104333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000456662.jpg",
+    "source":"COCO",
+    "references":[
+      "A child standing completely upright in front of a refrigerator",
+      "A little blonde girl standing in front of a fridge",
+      "A little girl is standing in front of a refrigerator",
+      "A young girl stands in front of the refrigerator",
+      "The young girl is standing in front of the refrigerator"
+    ],
+    "prediction":"A young girl standing in front of a refrigerator",
+    "latency_sec":0.3744104333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000397279.jpg",
+    "source":"COCO",
+    "references":[
+      "A man in a defensive stance on a tennis court",
+      "A man leaning over holding a tennis racket",
+      "A person standing on a tennis court with a racket",
+      "A tennis player is getting ready to hit a ball",
+      "The tennis player does not know what to expect with the next serve"
+    ],
+    "prediction":"A man on a tennis court holding a racquet",
+    "latency_sec":0.3744104333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000309391.jpg",
+    "source":"COCO",
+    "references":[
+      "A view of street with a bus parked on the side",
+      "Many electronic wires pass over the road with few cars on it",
+      "Several vehicles are moving down a city street",
+      "This is a photo of traffic on a busy city highway",
+      "Vehicle traffic on a hilly street in a small town"
+    ],
+    "prediction":"A city street with a bus and cars on it",
+    "latency_sec":0.3797079833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000378605.jpg",
+    "source":"COCO",
+    "references":[
+      "A chocolate frosted donut on a plate with a cup of coffee and a penguin napkin holder",
+      "A donut is on the table on a white saucer",
+      "A donut with a cup of coffee and an ornate napkin holder",
+      "A table with a napkin, doughnut on a plate, and a cup of coffee",
+      "A white plate with a donut and napkin sculpture"
+    ],
+    "prediction":"A doughnut on a plate next to a cup of coffee",
+    "latency_sec":0.3797079833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000439773.jpg",
+    "source":"COCO",
+    "references":[
+      "A LITTLE BABY IS LAYING ON THE FLOOR NEXT TO A CELL PHONE",
+      "A baby crawls on the floor beside a blue cell phone",
+      "A baby laying on a floor near a cell phone",
+      "A baby laying on a floor next to a purple cell phone",
+      "A baby on the floor near a cell phone"
+    ],
+    "prediction":"A baby crawling on the floor next to a cell phone",
+    "latency_sec":0.3797079833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000491130.jpg",
+    "source":"COCO",
+    "references":[
+      "A man on a snowboard doing a jump",
+      "A man riding a snowboard on top of a snow covered slope",
+      "A person does a trick on their snowboard on a mountain",
+      "A person is in the air on a snowboard",
+      "A person jumping a snow board in the air"
+    ],
+    "prediction":"A person on a snowboard doing a trick in the air",
+    "latency_sec":0.3797079833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000257896.jpg",
+    "source":"COCO",
+    "references":[
+      "A close up of a person wearing a suit and tie",
+      "A man in a hat is standing near train tracks",
+      "A man with a hat standing close to the tracks",
+      "A smiling man in a green suit and a hat",
+      "The guy is standing outside taking his picture in his suit"
+    ],
+    "prediction":"A man in a suit and tie and a hat",
+    "latency_sec":0.3797079833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000393115.jpg",
+    "source":"COCO",
+    "references":[
+      "A man has one foot on his skateboard",
+      "A person is standing with their foot on a skateboard",
+      "A picture of a person on a skateboard",
+      "Nan or woman is enjoying a day of surfboarding on a brown\/orange board",
+      "The bottom of the skateboard deck shows lots of wear and tear"
+    ],
+    "prediction":"A person standing on a skateboard on top of a ramp",
+    "latency_sec":0.3797079833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000547886.jpg",
+    "source":"COCO",
+    "references":[
+      "A group of people are riding horses on a beach",
+      "Four people mounted on horses riding on the beach",
+      "Four people on horses walking on beach next to water",
+      "Four riders are on horses on the beach",
+      "The men are riding their horses down the beach"
+    ],
+    "prediction":"A group of people riding horses on a beach",
+    "latency_sec":0.39865435
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000102805.jpg",
+    "source":"COCO",
+    "references":[
+      "A man holding a frisbee in a parking lot near water",
+      "A man holding a white object in his hand",
+      "A man in holds a Frisbee in the parking lot by the river",
+      "A man wearing a hat and holding an object in his hand",
+      "The man found the frisbee by the parked cars"
+    ],
+    "prediction":"A man holding a frisbee in a parking lot",
+    "latency_sec":0.39865435
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000365098.jpg",
+    "source":"COCO",
+    "references":[
+      "A boat is on calm water by a tree",
+      "An empty boat in the water near a tree",
+      "An empty row boat sitting in the water",
+      "The edge of a boat sitting in a body of water",
+      "The inside bow section of a narrow metal boat floating on blue-green water"
+    ],
+    "prediction":"An empty boat floating on top of a body of water",
+    "latency_sec":0.39865435
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000063602.jpg",
+    "source":"COCO",
+    "references":[
+      "A black laptop at a desk with a printer",
+      "A computer sits on a desk by a printer",
+      "A laptop computer is displaying a screen with words",
+      "A laptop computer sitting on top of a white desk",
+      "A laptop seems to have the infamous \"blue screen of death\" on the desk"
+    ],
+    "prediction":"A laptop computer sitting on top of a desk",
+    "latency_sec":0.39865435
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000142790.jpg",
+    "source":"COCO",
+    "references":[
+      "A ski is laying loose while two people struggle to get up",
+      "Two people are out skiing in the cold. One appears to have possibly crashed",
+      "Two people on skis falling in the snow",
+      "Two people sitting in the snow beside their skis",
+      "Two snow boarders during a snowy day at the hill"
+    ],
+    "prediction":"A couple of people that are sitting in the snow",
+    "latency_sec":0.39865435
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000263679.jpg",
+    "source":"COCO",
+    "references":[
+      "A man holds strings connected to a large parachute or kite on the beach",
+      "A man standing on top of a sandy beach near a colorful kite",
+      "Two people on a beach flying akite",
+      "Two people on the sand of a beach area with a man holding the strings to a large parachute that is partially on the sand",
+      "Two people standing on the sand of a beach in front of a large colorful kite"
+    ],
+    "prediction":"A couple of people standing on top of a sandy beach",
+    "latency_sec":0.39865435
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000279774.jpg",
+    "source":"COCO",
+    "references":[
+      "A baseball player is getting ready to hit a ball",
+      "A little league baseball game in progress, player swinging the bat",
+      "A small baseball little league player is at bat",
+      "The Little League batter is taking a swing at home plate",
+      "Two young boys playing t-ball at ball park"
+    ],
+    "prediction":"A young boy swinging a bat at a baseball game",
+    "latency_sec":0.3882147667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000350607.jpg",
+    "source":"COCO",
+    "references":[
+      "A bench on a road side with a quilt covering it",
+      "A bench that has many colors on it",
+      "A bench with a blanket on a street",
+      "A park bench covered with colorful, patchwork fabric",
+      "The bench sitting on the side of the road is multi-colored"
+    ],
+    "prediction":"A bench with a blanket on it sitting on the side of a road",
+    "latency_sec":0.3882147667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000229858.jpg",
+    "source":"COCO",
+    "references":[
+      "A baby deer and a large deer are standing in the woods",
+      "A deer comes out of the bushes for its child",
+      "A deer standing next to a small deer in a forest",
+      "An adult and baby moose step out of a busy thicket in the wild",
+      "An antelope walking out of the bushes towards a baby antelope"
+    ],
+    "prediction":"A mother moose and her baby standing in front of some bushes",
+    "latency_sec":0.3882147667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000272148.jpg",
+    "source":"COCO",
+    "references":[
+      "A group of people swim in shallow ocean waters",
+      "A group of people swimming in beach water",
+      "A group of surfers on their boards in the ocean",
+      "Several surfers paddling on their boards out in the ocean",
+      "Swimmers swim in the ocean off the coast of a beach"
+    ],
+    "prediction":"A group of people swimming in the ocean",
+    "latency_sec":0.3882147667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000213830.jpg",
+    "source":"COCO",
+    "references":[
+      "A couple of men standing on top of a tennis court",
+      "A couple of people on a court playing tennis",
+      "Couple of men during couples match playing tennis about to contact ball",
+      "Two people playing a doubles match on a tennis court",
+      "Two tennis players in blue shirts playing tennis"
+    ],
+    "prediction":"Two men playing tennis on a tennis court",
+    "latency_sec":0.3882147667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000282037.jpg",
+    "source":"COCO",
+    "references":[
+      "A baseball player pitching a ball on top of a field",
+      "A full view of some baseball players in the field",
+      "A man who is throwing a baseball to another man",
+      "Base ball players having a practice before the game",
+      "Some baseball players on a field playing baseball"
+    ],
+    "prediction":"A baseball player throwing a ball to another player",
+    "latency_sec":0.3882147667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000376093.jpg",
+    "source":"COCO",
+    "references":[
+      "A group of people are getting some food and drinks together",
+      "A group of young people eat pizzas and drink from pitchers",
+      "A group of young people holding a pizza party",
+      "The teen group is serving pizza and drinks to the younger children",
+      "Two men and woman opening boxes of pizza in a room"
+    ],
+    "prediction":"A group of people standing around a table with food",
+    "latency_sec":0.3900358667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000327605.jpg",
+    "source":"COCO",
+    "references":[
+      "A woman on skis standing sideways in the snow",
+      "A woman poses on the slope with her skis",
+      "A women who is standing in the snow on skis",
+      "The woman wearing skis and a helmet is standing with skis and ski poles",
+      "This woman has stopped snowboarding to pose for a picture"
+    ],
+    "prediction":"A person riding skis down a snow covered slope",
+    "latency_sec":0.3900358667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000428280.jpg",
+    "source":"COCO",
+    "references":[
+      "A group of chairs around a table and laptop in a garden",
+      "A laptop on a table with some chairs",
+      "Chairs and a table with a laptop on it sitting outside",
+      "Some green chairs a laptop on a table some plants and trees",
+      "There is a seating area in the middle of a grassy area"
+    ],
+    "prediction":"A laptop computer sitting on top of a wooden table",
+    "latency_sec":0.3900358667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000139872.jpg",
+    "source":"COCO",
+    "references":[
+      "A black and white dog laying in the grass with a frisbee",
+      "A dog laying in the grass with a frisbee near his arms",
+      "A dog laying on grass near a flying disc",
+      "A happy black and white dog next to a frisbee",
+      "A happy dog sitting on the grass next to a frisbee"
+    ],
+    "prediction":"A black and white dog laying in the grass next to a frisbee",
+    "latency_sec":0.3900358667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000156076.jpg",
+    "source":"COCO",
+    "references":[
+      "A couple of men and one young man eating pizza",
+      "Guys sitting at a table eating pizza and talking",
+      "Some people are seen eating several large pizzas",
+      "The men are enjoying the very large pizzas",
+      "Three guys sitting at a table with two pizzas"
+    ],
+    "prediction":"A group of people sitting around a table eating pizza",
+    "latency_sec":0.3900358667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000227898.jpg",
+    "source":"COCO",
+    "references":[
+      "A horse pulling a large carriage down the street with several people on the carriage",
+      "A man and lady taking a horse and carriage ride",
+      "A picture of a person riding a horse",
+      "A street scene with a horse pulling a white carriage",
+      "An open carriage with people in it being drawn by a horse"
+    ],
+    "prediction":"A couple of horse drawn carriages with people in them",
+    "latency_sec":0.3900358667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000365208.jpg",
+    "source":"COCO",
+    "references":[
+      "A black and white photo shows someone standing on a beach behind a curtain",
+      "A man in the desert sits in the shade next to his birdcage",
+      "A person in white is standing next to a table on sandy ground",
+      "A person stands under tent on the beach",
+      "Black and white photograph of a person under a tarp"
+    ],
+    "prediction":"A black and white photo of a woman in a tent",
+    "latency_sec":0.37956815
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000239537.jpg",
+    "source":"COCO",
+    "references":[
+      "A male tennis player stands on court and prepares to hit the ball",
+      "A man holding a tennis racket getting ready to hit a tennis ball",
+      "A man in white shirt and shorts playing a game of tennis",
+      "A man swinging a tennis racket and hitting a ball on a tennis court",
+      "A tennis player hitting a ball in a low position"
+    ],
+    "prediction":"A tennis player is about to hit a tennis ball",
+    "latency_sec":0.37956815
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000565877.jpg",
+    "source":"COCO",
+    "references":[
+      "A girl is sitting on a couch holding a laptop computer",
+      "A girl wearing a hat sits with her laptop",
+      "A woman in glasses holding a laptop on a courch",
+      "A woman sitting on the couch with her laptop in the house",
+      "There is no image here to provide a caption for"
+    ],
+    "prediction":"A woman sitting on a couch with a laptop on her lap",
+    "latency_sec":0.37956815
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000492968.jpg",
+    "source":"COCO",
+    "references":[
+      "A man on a snow board going down a snow covered hill",
+      "A man riding a snowboard down a snow covered slope",
+      "A ski boarder skiing down the side of a mountain",
+      "A snowboarder with black and white clothes finishing a run",
+      "This image is of a man snowboarding down a hill"
+    ],
+    "prediction":"A man riding a snowboard down a snow covered slope",
+    "latency_sec":0.37956815
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000236730.jpg",
+    "source":"COCO",
+    "references":[
+      "A close up of a giraffe in an outdoor area",
+      "A large lone zebra poses for a picture inside a zoo",
+      "A zebra standing on a dry dirt lot",
+      "A zebra staring blankly near a watering hole",
+      "The head and shoulders of a zebra in silhouette"
+    ],
+    "prediction":"A close up of the head of a zebra",
+    "latency_sec":0.37956815
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000397681.jpg",
+    "source":"COCO",
+    "references":[
+      "A group of 20 small photos in a collage together, with each photo containing a carrot in it",
+      "A group of twenty-five squares of different photos of carrots",
+      "Many pictures of different turnips and turnip like foods",
+      "There are 25 pictures of carrots varying in size, shape and color",
+      "Various pictures of carrots grown and cooked in various ways"
+    ],
+    "prediction":"A collage of photos of carrots in different stages of growth",
+    "latency_sec":0.37956815
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000007386.jpg",
+    "source":"COCO",
+    "references":[
+      "A home made three wheeled trike sitting in a driveway",
+      "A motorcycle frame that has been made in to a tricycle",
+      "A motorcycle parked in front of an open garage",
+      "A small motor bike outside of the garage",
+      "A tricycle sits outside of a garage"
+    ],
+    "prediction":"A three wheeled motorcycle parked in front of a garage",
+    "latency_sec":0.4059266
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000356424.jpg",
+    "source":"COCO",
+    "references":[
+      "A man at a wooden table looking at a plate of food",
+      "A man looking happily at some dish in front of him",
+      "A man sitting at a table with a plate filled with food",
+      "A man sitting in front of a plate of food",
+      "A man smiling while looking at his plate of food"
+    ],
+    "prediction":"A man sitting at a table with a plate of food",
+    "latency_sec":0.4059266
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000377670.jpg",
+    "source":"COCO",
+    "references":[
+      "A bunch of teddy bears posed to look like a D-day scene",
+      "A group of teddy bears are dressed in army outfits",
+      "A set up to look like D-Day but with teddy bears",
+      "Teddy bears are re-enacting soldiers on the beach with others looking on",
+      "Toys on a beach made to look like he military"
+    ],
+    "prediction":"A group of teddy bears dressed up as soldiers",
+    "latency_sec":0.4059266
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000448256.jpg",
+    "source":"COCO",
+    "references":[
+      "A couple of men standing next to a truck",
+      "Men looking at something near a boat and a truck with the hood raised",
+      "Several men standing next to a truck with it's hood open and a boat",
+      "Three men are next to a car and a boat",
+      "Three men stand next to a car with its hood open"
+    ],
+    "prediction":"A group of men standing next to a truck and a boat",
+    "latency_sec":0.4059266
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000396568.jpg",
+    "source":"COCO",
+    "references":[
+      "A black and red train going down a track by some trees",
+      "A diesel locomotive hauling some freight through the countyside",
+      "A train chugs along parallel to a lush forest",
+      "An orange and black train with train cars passing trees",
+      "An orange train is going down the tracks"
+    ],
+    "prediction":"A train traveling through a wooded area on a sunny day",
+    "latency_sec":0.4059266
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000161879.jpg",
+    "source":"COCO",
+    "references":[
+      "A skateboarder in a gray sweatshirt is doing a trick",
+      "A skateboarder skates and balances on a railing",
+      "A young man on a skateboard sliding up a handrail",
+      "A young man riding down a hand rail on a skateboard",
+      "There is a man riding a skateboard down a rail"
+    ],
+    "prediction":"A man riding a skateboard down the side of a rail",
+    "latency_sec":0.4059266
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000193181.jpg",
+    "source":"COCO",
+    "references":[
+      "A baseball batter and a catcher and some fans",
+      "A baseball player holding a bat over his shoulder",
+      "A man holding a baseball bat on a field",
+      "A man holding up a baseball bat as he gets ready to hit a ball",
+      "There is a baseball player that is at base"
+    ],
+    "prediction":"A baseball player getting ready to swing at a pitch",
+    "latency_sec":0.4246130667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000494427.jpg",
+    "source":"COCO",
+    "references":[
+      "A dell inspiron laptop is sitting on a desk",
+      "A laptop computer is turned on at a table",
+      "A laptop computer sitting on top of a wooden table",
+      "A small silver laptop on a wooden table",
+      "AN INSPIRION LAPTOP SITTING ON THE TOP OF A TABLE WHICH IS WOOD"
+    ],
+    "prediction":"A laptop computer sitting on top of a wooden table",
+    "latency_sec":0.4246130667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000479732.jpg",
+    "source":"COCO",
+    "references":[
+      "A gourmet sandwich with fresh vegetables in a takeout box",
+      "A sandwich of meat, carrots, cilantro and cucumber",
+      "A stuffed sandwich is sitting on a Styrofoam container",
+      "A very interesting sandwich containing lots of vegetables",
+      "Vegetables spill out of a sandwich sitting in a box"
+    ],
+    "prediction":"A close up of a sandwich in a styrofoam container",
+    "latency_sec":0.4246130667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000002473.jpg",
+    "source":"COCO",
+    "references":[
+      "A man flying through the air while riding skis",
+      "A person in skis flies in the air from doing a trick",
+      "A person on skis is doing a twist during a jump",
+      "A skier is jumping while other skiers watch",
+      "A snow skier is doing an aerial trick"
+    ],
+    "prediction":"A person jumping in the air while riding skis",
+    "latency_sec":0.4246130667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000050380.jpg",
+    "source":"COCO",
+    "references":[
+      "A man guides a pony with a young boy on it's back",
+      "A man guiding a pony with a boy riding on it",
+      "A man holding a horse, so a little boy can take a ride",
+      "A may leading a a boy on a pony with a rope",
+      "A young boy and an elderly man taking a pony out for a walk"
+    ],
+    "prediction":"A young boy riding on the back of a pony",
+    "latency_sec":0.4246130667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000326248.jpg",
+    "source":"COCO",
+    "references":[
+      "A referee and tennis player speaking while fans watch in the stands",
+      "A tennis court has a few people in the bleachers",
+      "People on a tennis court with others watching",
+      "Player challenging a call by umpire in a tennis match",
+      "Two tennis players consult with the referee during a tennis match"
+    ],
+    "prediction":"A tennis court with a man in a red shirt and a man in a white shirt",
+    "latency_sec":0.4246130667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000541952.jpg",
+    "source":"COCO",
+    "references":[
+      "A building with a clock tower on top and a flagpole extending into the sky, with no flag on it",
+      "A clock tower has a white pole on top",
+      "A large clock tower on top of a church building",
+      "A pole on top of a large clock tower",
+      "Far shot of the clock and flag pole of a building"
+    ],
+    "prediction":"A clock tower with a flag pole on top of it",
+    "latency_sec":0.3708695667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000448448.jpg",
+    "source":"COCO",
+    "references":[
+      "GIRAFFES EATING THE SHRUBBERY OR THE TOP OF TREES",
+      "Giraffes love the tender, young leaves on trees",
+      "Two giraffes eating leaves together off of a tree",
+      "Two giraffes grazing from a tree in a field",
+      "Two giraffes grazing on some green leaves in the field"
+    ],
+    "prediction":"Two giraffes eating leaves off of a tree",
+    "latency_sec":0.3708695667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000349860.jpg",
+    "source":"COCO",
+    "references":[
+      "A BOY WITH A BLUE SHIRT AND JEAN PANTS DOING A TRICK WITH HIS SKATEBOARD",
+      "A man has jumped a ramp with his skateboard",
+      "A man in the air with a skateboard above a half pipe",
+      "A man is in mid air doing a skateboard trick",
+      "A young man doing a jump with his skateboard in a skate park"
+    ],
+    "prediction":"A skateboarder is in the air at a skate park",
+    "latency_sec":0.3708695667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000350019.jpg",
+    "source":"COCO",
+    "references":[
+      "A little boy is playing with a suitcase",
+      "A little boy is pulling the luguage in a suit case",
+      "A small boy with a bag of luggage",
+      "A young boy pulling a brown bag of luggage",
+      "A young boy pulls a large brown suitcase"
+    ],
+    "prediction":"A young boy standing next to a piece of luggage",
+    "latency_sec":0.3708695667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000287291.jpg",
+    "source":"COCO",
+    "references":[
+      "A city street with buildings and cars on a rainy day",
+      "A traffic light and cars on a street",
+      "Cars and people stopped at a city intersection",
+      "Crowded suburbia area with cars and stoplights with skyline",
+      "The cars at the intersection are waiting for the pedestrians to cross"
+    ],
+    "prediction":"A city street with cars and people crossing the street",
+    "latency_sec":0.3708695667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000512330.jpg",
+    "source":"COCO",
+    "references":[
+      "An open refrigerator filled with lots of food",
+      "N open refrigerator door exposing all the food inside",
+      "Open fridge door displaying a wide selection of food inside",
+      "The refrigerator and the inside door are full of food",
+      "There is a refrigerator that is filled with food"
+    ],
+    "prediction":"An open refrigerator filled with lots of food",
+    "latency_sec":0.3708695667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000511076.jpg",
+    "source":"COCO",
+    "references":[
+      "A flock of birds surround a man sitting on a bench",
+      "A man sitting with headphones on near several birds",
+      "A person sitting on a bench near many birds",
+      "The man is sitting by the water feeding the birds",
+      "There is a man sitting around many birds"
+    ],
+    "prediction":"A woman sitting on a bench feeding pigeons",
+    "latency_sec":0.34825725
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000324158.jpg",
+    "source":"COCO",
+    "references":[
+      "A man is skate boarding down a path and a dog is running by his side",
+      "A man on a skateboard with a dog outside",
+      "A man walking his dog on a quiet country road",
+      "A person riding a skate board with a dog following beside",
+      "This man is riding a skateboard behind a dog"
+    ],
+    "prediction":"A man on a skateboard with a dog on a leash",
+    "latency_sec":0.34825725
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000284296.jpg",
+    "source":"COCO",
+    "references":[
+      "An image of a herd of giraffes in the water",
+      "Giraffes leaning down to drink at a watering hole",
+      "Three giraffe drinking from a pond with brush in back",
+      "Three giraffe's leaning over to get a sip of water",
+      "Three giraffes banding down to drink water with trees in the background"
+    ],
+    "prediction":"Three giraffes drinking water from a small pond",
+    "latency_sec":0.34825725
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000185950.jpg",
+    "source":"COCO",
+    "references":[
+      "A boy performs a skateboarding stunt in a skate park",
+      "A man doing a skateboard trick on some stairs",
+      "A man doing a trick on a skateboard over some steps",
+      "A man on a skateboard jumping up in the air",
+      "Guy flips his skateboard in mid air doing a trick"
+    ],
+    "prediction":"A boy is doing a trick on a skateboard",
+    "latency_sec":0.34825725
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000322610.jpg",
+    "source":"COCO",
+    "references":[
+      "A woman holding an umbrella stands as people walk past",
+      "A woman leaning against a store front with an umbrella",
+      "A woman walking past a shop filled with merchandise",
+      "People browse the shops while walking on a busy street",
+      "The woman with the umbrella is looking at the passerbys"
+    ],
+    "prediction":"A black and white photo of a woman with an umbrella",
+    "latency_sec":0.34825725
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000559547.jpg",
+    "source":"COCO",
+    "references":[
+      "A black and white photo of three people standing",
+      "A group of vintage men with baseball attire on them",
+      "An old time photo of three baseball players",
+      "Men stand in uniforms, expressionless, in an historic photo",
+      "Three vintage baseball players posing together in uniform"
+    ],
+    "prediction":"Three men in baseball uniforms pose for a picture",
+    "latency_sec":0.34825725
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000076416.jpg",
+    "source":"COCO",
+    "references":[
+      "A double decker bus driving past very tall buildings",
+      "A double decker bus that is parked in front of a big building",
+      "A double decker bus with a giant iPod advertisement plastered over the entire bus",
+      "A double decker passenger bus with advertising for a technology product",
+      "A yellow green white and red double decker bus and a building"
+    ],
+    "prediction":"A double decker bus parked in front of a building",
+    "latency_sec":0.3568391167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000154705.jpg",
+    "source":"COCO",
+    "references":[
+      "A computer sitting on top of a white table with another computer",
+      "A couple of computers that are sitting on a desk",
+      "A few different computers are placed on the desk",
+      "A large computer set up with a desktop computer, laptop, and printer",
+      "A small office with a laptop, computer, and a printer"
+    ],
+    "prediction":"A desk with two computers and a printer on it",
+    "latency_sec":0.3568391167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000504589.jpg",
+    "source":"COCO",
+    "references":[
+      "A woman in a yellow shirt is about to catch a white frisbee",
+      "A young lady and a young man playing frisbee on the sand",
+      "Couple playing Frisbee on the beach in summer",
+      "Two friends throwing a frisbee on a sandy lot",
+      "Two people are playing in sand with a frisbee"
+    ],
+    "prediction":"A man and a woman playing frisbee in the sand",
+    "latency_sec":0.3568391167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000300276.jpg",
+    "source":"COCO",
+    "references":[
+      "A couple of people standing in front of a table filled with cup cakes",
+      "People are at an outdoor lunch table in a park",
+      "Two women are selling cakes and other items inside of an outdoor stand",
+      "Two women standing behind table with cupcakes, cake and a warmer",
+      "Women serving baked goods under a canopy"
+    ],
+    "prediction":"A couple of people standing next to a table of food",
+    "latency_sec":0.3568391167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000345385.jpg",
+    "source":"COCO",
+    "references":[
+      "A couple is sleeping in a bed with red sheets",
+      "A couple of men snuggling on a bed with one under the cover",
+      "A man snuggled up to another man under the covers in a bed",
+      "Two man spooning in a bed with a brown duvet",
+      "Young couple happily snuggling on their bed together"
+    ],
+    "prediction":"Two men sleeping in a bed with brown and red sheets",
+    "latency_sec":0.3568391167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000475365.jpg",
+    "source":"COCO",
+    "references":[
+      "A blue and grey Amtrak train is displayed",
+      "A blue and white train traveling down tracks near a building",
+      "A close up of an the front of an amtrak train",
+      "A front end of a big train near a bridge",
+      "An Amtrak train sitting on the train track"
+    ],
+    "prediction":"The front of an Amtrak train with a broken windshield",
+    "latency_sec":0.3568391167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000240940.jpg",
+    "source":"COCO",
+    "references":[
+      "A cat siting on the ground watching a tv",
+      "A cat sitting of a TV on top of a TV stand",
+      "A cat sitting on the floor watching a television",
+      "A cat sitting on the floor watching television",
+      "A cat watches cars racing on a television"
+    ],
+    "prediction":"A cat sitting on the floor watching television",
+    "latency_sec":0.3801963
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000214753.jpg",
+    "source":"COCO",
+    "references":[
+      "THERE ARE TWO PEOPLE RIDING HORESES ON THE BEACH SHORE",
+      "Two equestrians riding their horses on the beach together",
+      "Two people riding horses along the ocean beach",
+      "Two people riding horses on the beach with waves coming in across the rocks on the shoreline",
+      "Two riders guide their horses along a rock strewn sandy beach"
+    ],
+    "prediction":"Two people riding horses on the beach near the ocean",
+    "latency_sec":0.3801963
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000045229.jpg",
+    "source":"COCO",
+    "references":[
+      "A kitchen filled with a wooden cabinet and a large window",
+      "A small kitchen area features a foggy glass window",
+      "An apartment room with a stove, spices, and bookcase",
+      "Picture of a kitchen with some plants and a window",
+      "The top window in a kitchen is open"
+    ],
+    "prediction":"A kitchen with a window, a stove, and a cabinet",
+    "latency_sec":0.3801963
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000057149.jpg",
+    "source":"COCO",
+    "references":[
+      "A school bus and a silver car waiting at a railroad crossing for a train to go past",
+      "A silver car is stopped in front of train tracks as a train crosses",
+      "A train traveling across a road in front of a school bus",
+      "Automobiles stopped at an intersection because of a passing train",
+      "Cars and a bus stopped for a train at a crossing"
+    ],
+    "prediction":"A car stopped at a railroad crossing with a school bus behind it",
+    "latency_sec":0.3801963
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000183437.jpg",
+    "source":"COCO",
+    "references":[
+      "A large elephant that has people sitting on top",
+      "Elephants carrying their handlers and passengers on their backs",
+      "There are two woman and a man riding on a elephant",
+      "Three Asian people are riding on top of an elephant",
+      "Two women are going for a ride on an elephant"
+    ],
+    "prediction":"A group of people riding on the back of an elephant",
+    "latency_sec":0.3801963
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000451571.jpg",
+    "source":"COCO",
+    "references":[
+      "A HALD EATEN CORN AND A SANDWICH ON THE PLAE",
+      "A close up of a corn on the cob that has been eating",
+      "A piece of eaten corn next to a bunch of mixed veggies",
+      "A plate topped with a half eaten corn cob and meat",
+      "Meal with corn on the cob placed on a plate"
+    ],
+    "prediction":"Corn on the cob and a piece of meat on a plate",
+    "latency_sec":0.3801963
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000088345.jpg",
+    "source":"COCO",
+    "references":[
+      "A woman posing in front of a sculpture at a bar",
+      "A woman smiles at an evening event in front of a clock",
+      "A woman smiling for the camera in front of a wall clock",
+      "A woman smiling near a large clock on the wall",
+      "A woman standing in front of a fiber optic tree"
+    ],
+    "prediction":"A woman standing in a room with a clock on the wall",
+    "latency_sec":0.3625072833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000183246.jpg",
+    "source":"COCO",
+    "references":[
+      "A busy intersection with cars waiting for a red light",
+      "A service truck with lift under stop lights",
+      "A street busy with cars and with a lot of street lights",
+      "A work crew repairs a stop light in the town",
+      "Traffic lights being repaired and\/or replaced by a man"
+    ],
+    "prediction":"An orange truck driving down a street next to traffic lights",
+    "latency_sec":0.3625072833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000113354.jpg",
+    "source":"COCO",
+    "references":[
+      "A group of zebras eating from a pile of hay",
+      "A group of zebras graze on grass in a jungle habitat",
+      "Three zebras munching on grass in their natural habitat",
+      "Three zebras standing in the wild surrounded by trees",
+      "Zebras standing in open area grazing on hay"
+    ],
+    "prediction":"A group of zebras eating grass in a zoo",
+    "latency_sec":0.3625072833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000152771.jpg",
+    "source":"COCO",
+    "references":[
+      "A bicycle parked in an empty parking lot by itself",
+      "A bicycle stands in the middle of an empty parking lot",
+      "A bike in the middle of an empty parking lot next to trees",
+      "A lone bicycle parked in a parking lot with cars parked on a street",
+      "An empty parking lot features green trees and a single white bicycle"
+    ],
+    "prediction":"A white bicycle parked in a parking lot",
+    "latency_sec":0.3625072833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000501005.jpg",
+    "source":"COCO",
+    "references":[
+      "A guy is playing baseball while wearing a white uniform",
+      "A hitter that just swung his bat in a baseball game",
+      "A man with a baseball bat that is in the dirt",
+      "Baseball players with a bat and glove at the pitch",
+      "Derek jeter swings his bat at a baseball"
+    ],
+    "prediction":"A baseball player swinging a bat at home plate",
+    "latency_sec":0.3625072833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000074733.jpg",
+    "source":"COCO",
+    "references":[
+      "A table topped with three mugs of beer and two pizza's",
+      "A view of a bunch of pizzas sitting on a table",
+      "A wooden table holding multiple beers and a plate of food with pizza on it",
+      "Two flatbread pieces covered with different ingredients in between a flight of beers",
+      "Two small flat breads with beer samplers on each side"
+    ],
+    "prediction":"A tray of beer and pizza on a table",
+    "latency_sec":0.3625072833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000574297.jpg",
+    "source":"COCO",
+    "references":[
+      "A man dressed as a jockey riding a horse along a path",
+      "A man in a helmet is riding a horse across a dirt road",
+      "A man sits on top of a horse",
+      "A man that is riding a horse on a dirt road",
+      "The jockey is riding a horse on the beaten path"
+    ],
+    "prediction":"A man riding a horse down a dirt road",
+    "latency_sec":0.3972407333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000376284.jpg",
+    "source":"COCO",
+    "references":[
+      "A fire hydrant and some cars on a street",
+      "Cars are parked on the street next to an old fire hydrant",
+      "Fire hydrant and pylons on a city street corner",
+      "Fire hydrant on city street with several parked cars",
+      "There is a fire hydrant surrounded by three metal poles"
+    ],
+    "prediction":"A fire hydrant sitting on the side of a street",
+    "latency_sec":0.3972407333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000044877.jpg",
+    "source":"COCO",
+    "references":[
+      "A girl sitting in a wheelchair is playing tennis",
+      "A person in a wheel chair swinging a tennis racket",
+      "A woman in a wheelchair holding a tennis racquet",
+      "There is a lady in a wheelchair holding a tennis racket",
+      "Two people are in a wheelchair and only one of them is holding a racket"
+    ],
+    "prediction":"A woman in a wheelchair holding a tennis racquet",
+    "latency_sec":0.3972407333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000215259.jpg",
+    "source":"COCO",
+    "references":[
+      "Two people holding wii remote controls in a living room",
+      "Two people playing video game while standing one in purple is smiling",
+      "Two people playing wii in a living room",
+      "Two people standing close to each other playing nintendo wii",
+      "Two women play a game in a living room",
+      "Two women playing a game with a Nintendo Wii controller"
+    ],
+    "prediction":"Two women playing a video game in a living room",
+    "latency_sec":0.3972407333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000143068.jpg",
+    "source":"COCO",
+    "references":[
+      "A group of people flying kites on top of a sandy beach",
+      "A kite flies over flags posted on a windy beach",
+      "A kite that someone is flying over a beach",
+      "Kites being used by people on a beach",
+      "People are standing around while a kite is being flown"
+    ],
+    "prediction":"A group of people standing on top of a sandy beach",
+    "latency_sec":0.3972407333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000441286.jpg",
+    "source":"COCO",
+    "references":[
+      "A man surfing the waves on a surfboard in the ocean",
+      "A person on a surf board riding a wave",
+      "A person riding waves in a body of water",
+      "Surfer riding large breaking wave on open ocean",
+      "The surfer is getting ready to ride the wave"
+    ],
+    "prediction":"A man riding a wave on top of a surfboard",
+    "latency_sec":0.3972407333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000222235.jpg",
+    "source":"COCO",
+    "references":[
+      "A cat attacks weeds in a landscaped area",
+      "A cat is playing with a plan in a park",
+      "A cat playing with an outdoor plant with long grass on it",
+      "A cat plays with grass outside in the garden",
+      "A cat sits on its hind legs, and swats at the plant"
+    ],
+    "prediction":"A cat standing on its hind legs next to a bush",
+    "latency_sec":0.3962054333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000432898.jpg",
+    "source":"COCO",
+    "references":[
+      "A an flying a kite in a field away from parked cars and other flying kites",
+      "A man is bluing a kite in an open area",
+      "A man standing on a lush green field under a kite",
+      "Man flying kite in open field near RV park",
+      "The man is flying his kite in the sky"
+    ],
+    "prediction":"A man flying a kite in a grassy field",
+    "latency_sec":0.3962054333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000039951.jpg",
+    "source":"COCO",
+    "references":[
+      "A boy hitting a tennis all with a racquet",
+      "A boy is hitting a tennis ball on a tennis court",
+      "A little boy with a red baseball cap playing tennis",
+      "A young boy taking a swing at a tennis ball",
+      "A young man hitting a ball with a racquet"
+    ],
+    "prediction":"A boy is playing tennis on a tennis court",
+    "latency_sec":0.3962054333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000139099.jpg",
+    "source":"COCO",
+    "references":[
+      "A person on a motorcycle along a farmers market",
+      "A person on a motorcycle talking to a person with a watermelon",
+      "A street scene with a person on a motorcycle",
+      "A woman is showing a watermelon slice to a woman on a scooter",
+      "People at a veggie and fruit market looking at the merchandise"
+    ],
+    "prediction":"A man riding a scooter down a street next to a crowd of people",
+    "latency_sec":0.3962054333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000237864.jpg",
+    "source":"COCO",
+    "references":[
+      "A elephant running after a dog on a mud flat",
+      "Adult elephant running after a small brown dog",
+      "An elephant and a dog on a dirt field with trees in the background",
+      "An elephant is chasing a dog around in the dirt",
+      "Elephant going after a small animal of prey"
+    ],
+    "prediction":"An elephant and a dog are walking in the dirt",
+    "latency_sec":0.3962054333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000254016.jpg",
+    "source":"COCO",
+    "references":[
+      "A conveyor belt with a lot of donuts getting fried up",
+      "A doughnut factory making doughnuts in oil",
+      "A fryer has rows and rows of doughnuts on an assembly line",
+      "A machine that holds a lot of donuts and cooks them",
+      "A row of doughnuts being passed through a fryer"
+    ],
+    "prediction":"Donuts are being made in a fryer at a doughnut shop",
+    "latency_sec":0.3962054333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000320664.jpg",
+    "source":"COCO",
+    "references":[
+      "A hot dog is on a plate with macaroni and cheese",
+      "A plate of some food on a table",
+      "A plate with a hot dog in a bun, macaroni and cheese and stuffing on it",
+      "Fork, spoon and knife surround a plate of picnic food",
+      "Traditional American comfort food arranged on a plate"
+    ],
+    "prediction":"A plate of food with a hot dog, macaroni and cheese, and chicken",
+    "latency_sec":0.4023609333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000084674.jpg",
+    "source":"COCO",
+    "references":[
+      "A girl holds a baby eating a bagel with a boy standing next to them",
+      "A little boy is being held on a lap while eating",
+      "A woman is holding a baby with another young boy beside her",
+      "A young gir holding a child with a boy standing next to them",
+      "A young mother at home with her two children"
+    ],
+    "prediction":"A woman holding a baby next to a boy",
+    "latency_sec":0.4023609333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000468925.jpg",
+    "source":"COCO",
+    "references":[
+      "A plate of chicken fried steak with bananas on top, eggs and bacon",
+      "A plate with bacon, eggs and hamburger topped with bananas",
+      "A plate with meat and bananas on top",
+      "Banana pieces placed on beacon and sausage on a white plate",
+      "French bread on a plate with eggs, bacon and banana slices atop the bread"
+    ],
+    "prediction":"A plate of food with eggs, bacon and french toast",
+    "latency_sec":0.4023609333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000109827.jpg",
+    "source":"COCO",
+    "references":[
+      "A big teddy bear is leaning against a tree",
+      "A brown teddy bear sitting up against a tree",
+      "A teddy bear is leaning on a tree",
+      "A teddy bear leaning against a tree next to the road",
+      "A teddy bear propped against a tree beside a road"
+    ],
+    "prediction":"A teddy bear sitting against a tree on a sidewalk",
+    "latency_sec":0.4023609333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000013201.jpg",
+    "source":"COCO",
+    "references":[
+      "A man is airborne on a skateboard pointing to the sky behind him",
+      "A man is grinding a ramp on a skateboard",
+      "A skateboarder careening off concrete in a park",
+      "A young man with long hair, wearing all black, doing stunts on a skateboard",
+      "The skate boarder is doing a jumping trick"
+    ],
+    "prediction":"A man riding a skateboard up the side of a ramp",
+    "latency_sec":0.4023609333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000295713.jpg",
+    "source":"COCO",
+    "references":[
+      "A beautiful woman sitting on a bench next to a bronze statue",
+      "A statue is sitting on a bench and a woman sits on a cement block",
+      "A woman sitting looking at her phone with an iron cast woman next to her",
+      "A woman sitting on a bench near a statue, checking her phone",
+      "A woman sitting on a bench next to a statue sitting on a bench"
+    ],
+    "prediction":"A woman sitting on a bench next to a statue",
+    "latency_sec":0.4023609333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000150265.jpg",
+    "source":"COCO",
+    "references":[
+      "A group of people walk along the sidewalk",
+      "A group of people walking down a sidewalk",
+      "People walking down a city sidewalk showing one with headphones",
+      "People walking on sidewalk with yellow fire hydrant nearby",
+      "Two people are walking close to each other on the side of the road"
+    ],
+    "prediction":"Two people walking down a sidewalk next to a fire hydrant",
+    "latency_sec":0.41288085
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000068387.jpg",
+    "source":"COCO",
+    "references":[
+      "A baseball game in progress with the batter up to plate",
+      "A batter up to bat at a baseball game",
+      "A professional baseball holding his bat at home base",
+      "Baseball players prepare for the next pitch in a game",
+      "The baseball player is participating in an intense game"
+    ],
+    "prediction":"A baseball player holding a bat on top of a field",
+    "latency_sec":0.41288085
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000400803.jpg",
+    "source":"COCO",
+    "references":[
+      "A big wide boat with some wires above it",
+      "A boat with some people on it drive through a water way",
+      "A man is standing on the edge of a orange boat",
+      "A man standing on top of an orange boat on a river",
+      "A very large orange boat floating in a lake"
+    ],
+    "prediction":"A life boat in the middle of the ocean",
+    "latency_sec":0.41288085
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000279541.jpg",
+    "source":"COCO",
+    "references":[
+      "A buffet display case filled with lots of pizzas on pans",
+      "A buffet with many pizzas lined up behind glass",
+      "A bunch of pizzas are on display under a case",
+      "A display of different pizzas in a restaurant",
+      "Several different kinds of pizzas displayed on a buffet line"
+    ],
+    "prediction":"A buffet line with a variety of pizzas on it",
+    "latency_sec":0.41288085
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000159399.jpg",
+    "source":"COCO",
+    "references":[
+      "A lady flying a kite during the day in a park",
+      "A person in a field flying a kite in the sky",
+      "A person on a field flying a kite with trees in the background",
+      "A woman with backpack flying a kite in grassy field",
+      "This girl is flying a kite near a tree and and small boy"
+    ],
+    "prediction":"A person flying a kite in a park",
+    "latency_sec":0.41288085
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000404601.jpg",
+    "source":"COCO",
+    "references":[
+      "A Cave sign is next to a restaurant and lounge",
+      "A building and some signs and street light and phone lines",
+      "A large sign that says cave next to a sign that says resturant and lounge",
+      "A sign advertising The Cave Restaurant and Lounge",
+      "A yellow and black sign for a restaurant and lounge with red arrow pointing downwards"
+    ],
+    "prediction":"A sign for a restaurant and lounge in front of a building",
+    "latency_sec":0.41288085
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000354072.jpg",
+    "source":"COCO",
+    "references":[
+      "A bathroom has a circular sink with red tiles",
+      "A bathroom sink under a mirror next to a plant",
+      "A bathroom with a round sink and red tile backsplash",
+      "A large plant is in the corner of a small bathroom",
+      "A white bathroom with a large, circular sink"
+    ],
+    "prediction":"A bathroom with a sink and a mirror in it",
+    "latency_sec":0.3833218667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000384661.jpg",
+    "source":"COCO",
+    "references":[
+      "A silver oven sits next to other appliances",
+      "A silver oven that is next to some silver shelves",
+      "A stainless steel stove and oven with a shelf beside it",
+      "An oven with a stove, pots and utensils, and a refrigerator next to it",
+      "The kitchen is clean and organized ready for us to use"
+    ],
+    "prediction":"A stainless steel stove next to a white refrigerator",
+    "latency_sec":0.3833218667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000267300.jpg",
+    "source":"COCO",
+    "references":[
+      "A dog eating cookies from a plate on the floor laying on a dog bed",
+      "A dog eats people food from a plate on the floor next to a plaid bed",
+      "A dog laying down licking food off of a plate",
+      "A large dog eating food off of a white plate",
+      "A tan dog eating food scraps from a plate"
+    ],
+    "prediction":"A dog eating food out of a plate on the floor",
+    "latency_sec":0.3833218667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000297698.jpg",
+    "source":"COCO",
+    "references":[
+      "A man flying through he air while riding",
+      "A man is skiing in mid jump onto a ramp",
+      "A man on skis fly through the sky",
+      "The skier is leaning forward while jumping through the air",
+      "The skier takes off down the steep hill"
+    ],
+    "prediction":"A person in the air on a pair of skis",
+    "latency_sec":0.3833218667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000305343.jpg",
+    "source":"COCO",
+    "references":[
+      "A cup with a bird on it and a cup with a wolf on it",
+      "Two ceramic cups - one with a bird and the other with a fox",
+      "Two cup like things with a bird and a wolf painted on them",
+      "Two cups sitting on top of a gray counter",
+      "Two cups with painted animal pictures on them"
+    ],
+    "prediction":"Two ceramic cups with animal faces painted on them",
+    "latency_sec":0.3833218667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000217872.jpg",
+    "source":"COCO",
+    "references":[
+      "A person doing a trick on a snowboard over a hill",
+      "A person on a snow board flying in the air down the snow",
+      "A snowboarder hitting a trick on a mountain",
+      "A snowboarder in a black jacket is doing a trick",
+      "Woman snow boarding off of a cliff in the air"
+    ],
+    "prediction":"A person on a snow board in the air",
+    "latency_sec":0.3833218667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000093154.jpg",
+    "source":"COCO",
+    "references":[
+      "A rode that has car and bicycle lane that cars are driving on the left side of the road",
+      "A wet city street with cars on it",
+      "A yield and left turn sign on the side of a street",
+      "Signs along a street on a rainy day",
+      "The cars are travelling down the wet road"
+    ],
+    "prediction":"A wet street with cars driving down it",
+    "latency_sec":0.4124703167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000357081.jpg",
+    "source":"COCO",
+    "references":[
+      "A photograph of two cows grazing on a green pasture",
+      "Two black and white cows are in a grass field",
+      "Two black and white cows grazing in a grassy pasture",
+      "Two cows with spots are grazing in some grass",
+      "Two jersey cows grazing in a green meadow"
+    ],
+    "prediction":"A couple of cows that are standing in the grass",
+    "latency_sec":0.4124703167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000439426.jpg",
+    "source":"COCO",
+    "references":[
+      "A hand holding a donut that been partially eaten",
+      "A left hand holding a glazed doughnut over a tiled floor",
+      "A person holding a glazed pastry item with one bite taken out",
+      "A person is holding a doughnut that has a bite taken out of it",
+      "A person's hand holding a bitten into doughnut"
+    ],
+    "prediction":"A person holding a donut in their hand",
+    "latency_sec":0.4124703167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000010995.jpg",
+    "source":"COCO",
+    "references":[
+      "A bed is very close to a window with dark curtains",
+      "A hotel room scene with focus on the bed and the window",
+      "A small room with a bed and window letting in light",
+      "The bedroom with the bedspread is dimly lit",
+      "The neatly made bed is beside an open window"
+    ],
+    "prediction":"A bed sitting next to a window in a dark room",
+    "latency_sec":0.4124703167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000427034.jpg",
+    "source":"COCO",
+    "references":[
+      "A brown and black dog standing next to a man sitting on a laptop computer",
+      "A dog has it's face on a laptop computer",
+      "A dog is resting it's head on a laptop while watching the screen",
+      "A dog resting its head on a laptop keyboard",
+      "A person and their dog are browsing on the mac book"
+    ],
+    "prediction":"A dog laying on top of a laptop computer",
+    "latency_sec":0.4124703167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000203580.jpg",
+    "source":"COCO",
+    "references":[
+      "A bench outdoors with an open umbrella",
+      "A colorful umbrella sitting outside of a pink building",
+      "A sidewalk with sandwich board, table and umbrella",
+      "An umbrella is placed outside of a shop",
+      "The colorful umbrella sits in front of the lavender building"
+    ],
+    "prediction":"A colorful umbrella sitting on top of a sidewalk next to a building",
+    "latency_sec":0.4124703167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000284743.jpg",
+    "source":"COCO",
+    "references":[
+      "A close up of a person holding a bat in the dark",
+      "A girl being photographed holding a baseball bat",
+      "A group of people staring at a woman holding a bat",
+      "A woman being photographed holding a baseball bat",
+      "A woman holding a baseball bat having her photo taken"
+    ],
+    "prediction":"A woman holding a baseball bat in front of a man",
+    "latency_sec":0.4164598667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000551439.jpg",
+    "source":"COCO",
+    "references":[
+      "A pretty lady with a red book smiling on a white bed",
+      "A woman holding a book about the topic fun",
+      "A woman holding a red book in her hand while sitting on a bed",
+      "A woman smiles from behind the book she has been reading",
+      "A woman that is holding a book sitting on a bed"
+    ],
+    "prediction":"A woman sitting in bed holding a red book",
+    "latency_sec":0.4164598667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000530820.jpg",
+    "source":"COCO",
+    "references":[
+      "A male tennis player waiting to return the ball",
+      "A man near a fence holding a racquet",
+      "A man on a tennis court with a tennis racket",
+      "A man standing on a tennis court holding a racket",
+      "A man standing on the court holding onto a tennis racket"
+    ],
+    "prediction":"A young man holding a tennis racquet on a tennis court",
+    "latency_sec":0.4164598667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000249025.jpg",
+    "source":"COCO",
+    "references":[
+      "A beautiful yellow rose is seen in a small vase",
+      "A yellow rose in a clear vase filled with water",
+      "An orange reddish rose in a vase filled with water on top of a table",
+      "There are two yellow flowers inside a vase",
+      "Two orange roses in a small vase with water"
+    ],
+    "prediction":"A vase with a yellow rose in it",
+    "latency_sec":0.4164598667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000390902.jpg",
+    "source":"COCO",
+    "references":[
+      "A man holding a tennis racquet on a tennis court",
+      "A man intensely looking while holding a tennis racquet",
+      "A man on a tennis court holding his racket and waiting",
+      "A man standing on a tennis court holding a racquet",
+      "A young man in a red shirt is playing tennis"
+    ],
+    "prediction":"A man holding a tennis racquet on a tennis court",
+    "latency_sec":0.4164598667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000138856.jpg",
+    "source":"COCO",
+    "references":[
+      "A large round piece of bread on a metal pan",
+      "A loaf of bread hits on top of an oven",
+      "A loaf of bread is sitting on top of a oven",
+      "A loaf of freshly baked artisan bread",
+      "Some kind of bread that is on a pan"
+    ],
+    "prediction":"A loaf of bread sitting on top of a pan on top of a stove",
+    "latency_sec":0.4164598667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000135561.jpg",
+    "source":"COCO",
+    "references":[
+      "A kitchen illuminated by a track lighting unit",
+      "A kitchen with white cabinets and brick walls",
+      "A small, white formica kitchen with a refrigerator, sink and small electrical appliances",
+      "The door of the refrigerator has several papers on it",
+      "The kitchen is lit with overhead lights, shining on the cupboard and sink"
+    ],
+    "prediction":"A kitchen with a refrigerator and a fan on top of it",
+    "latency_sec":0.40453775
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000496954.jpg",
+    "source":"COCO",
+    "references":[
+      "A serving slice of cake on a table",
+      "A slice of brown cake possibly a carrot cake next to a slice of grapefruit",
+      "A slice of cake and a fork by sliced orange and a Guinness",
+      "A slice of cake sitting top of a white plate",
+      "A slice of cake with frosting on a plate"
+    ],
+    "prediction":"A piece of cake sitting on top of a white plate",
+    "latency_sec":0.40453775
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000274272.jpg",
+    "source":"COCO",
+    "references":[
+      "A bus driving in the middle of traffic",
+      "A bus traveling on a road next to cars with building in background",
+      "A large bus driving down a city street",
+      "A large red bus driving in heavy traffic",
+      "A public transit bus with traffic lights"
+    ],
+    "prediction":"A red bus driving down a street next to cars",
+    "latency_sec":0.40453775
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000147740.jpg",
+    "source":"COCO",
+    "references":[
+      "A lady walks down the street with bananas on her head",
+      "A woman carrying a bunch of bananas on her head walking down a street",
+      "A woman walking while carrying bananas on her hat",
+      "A woman walks down the street with bananas on her hat",
+      "Woman carrying a bunch of bananas on top of her hat"
+    ],
+    "prediction":"A woman riding a scooter with a bunch of bananas on her head",
+    "latency_sec":0.40453775
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000181303.jpg",
+    "source":"COCO",
+    "references":[
+      "A child standing outdoors in the yard playing with a kite",
+      "A little boy standing on a field with a kite over his head",
+      "A young child holding onto a kite while standing on a green grass covered field",
+      "Small boy holding a kite over his head waiting",
+      "Some douchey kid in vest who is about to fail at kite flying"
+    ],
+    "prediction":"A young boy standing in a field holding a kite",
+    "latency_sec":0.40453775
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000420472.jpg",
+    "source":"COCO",
+    "references":[
+      "Two giraffe's fighting over a piece of food",
+      "Two giraffes are eating a leafy branch together",
+      "Two giraffes eating some crop during the day",
+      "Two giraffes share a branch that they are eating",
+      "Two zebras eat a piece of a plant"
+    ],
+    "prediction":"Two giraffes are eating from a tree branch",
+    "latency_sec":0.40453775
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000189828.jpg",
+    "source":"COCO",
+    "references":[
+      "A passenger jet is flying over some trees",
+      "Aerial view of an airplane ascending in to the sky",
+      "An airplane flying in the sky over some trees",
+      "Grey plane taking off above some green vegetation",
+      "View of jet airliner taking off over tree top"
+    ],
+    "prediction":"An airplane flying in the sky above some trees",
+    "latency_sec":0.3588297
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000383443.jpg",
+    "source":"COCO",
+    "references":[
+      "A bathroom with a tub, sinks, lights and a television",
+      "A bathroom with a white tub and white cabinets has a black pattern on the floor",
+      "A large white bathroom with two vanity sinks and a bathtub",
+      "Deep bathtub displayed in area of large tiled bathroom",
+      "Large white bathroom showing sink, tub, TV, and countertops"
+    ],
+    "prediction":"A bathroom with a large tub and two sinks",
+    "latency_sec":0.3588297
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000565469.jpg",
+    "source":"COCO",
+    "references":[
+      "A large brick clock tower with lights at the top",
+      "A tall building with a clock tower that is lit up at the top",
+      "A tall lighted clock on top of a brick tower",
+      "There is a very tall tower with a clock at the top",
+      "View from the base of a large ornate clock tower"
+    ],
+    "prediction":"A tall building with a clock on the top of it",
+    "latency_sec":0.3588297
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000468577.jpg",
+    "source":"COCO",
+    "references":[
+      "A girl toddler laying on a day bed",
+      "A young girl lying in a convertible toddler crib",
+      "Child playing and relaxing within a crib of white walls",
+      "The small girl is lying on the mattress of a crib",
+      "Young girl lying on mattress with railing on three sides"
+    ],
+    "prediction":"A little girl laying in a white crib",
+    "latency_sec":0.3588297
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000343524.jpg",
+    "source":"COCO",
+    "references":[
+      "A male tennis player is preparing to serve the ball tennis court",
+      "A man getting ready to serve a tennis ball",
+      "A man holding a tennis racket and ball as if to start a serve",
+      "A man holding a tennis racquet on a tennis court",
+      "A man poised with racket on a tennis court"
+    ],
+    "prediction":"A man holding a tennis racquet on a tennis court",
+    "latency_sec":0.3588297
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000502599.jpg",
+    "source":"COCO",
+    "references":[
+      "A group of airplanes floating over the ocean",
+      "A group of planes near a large wall of windows",
+      "Multiple aircraft suspended from the ceiling of a museum",
+      "Multiple planes hanging on top of a ceiling",
+      "Old and new airplane models handing inside a building"
+    ],
+    "prediction":"A group of airplanes hanging from the ceiling of a building",
+    "latency_sec":0.3588297
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000408830.jpg",
+    "source":"COCO",
+    "references":[
+      "A BMW motorcycle is parked on display in this field",
+      "A bunch of parked motor bikes sit on some grass",
+      "A colorful motorcycle sitting next to a fence",
+      "A row of foreign motorcycles is lined up in front of a wooden fence",
+      "A sleek white, red and blue motorcycle parked opposite of several others"
+    ],
+    "prediction":"A row of motorcycles parked next to each other in a field",
+    "latency_sec":0.3734354667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000563603.jpg",
+    "source":"COCO",
+    "references":[
+      "A group of giraffes gather under a tree",
+      "A herd of giraffe standing next to each other next to a pond",
+      "The four giraffes are standing next to a tree",
+      "Three giraffes stand by a sparse tree in the bushlands near a source of water",
+      "Three giraffes standing under a tree by a watering hole"
+    ],
+    "prediction":"A group of giraffes standing under a tree next to a pond",
+    "latency_sec":0.3734354667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000311950.jpg",
+    "source":"COCO",
+    "references":[
+      "A hot dog on a bun covered in ketchup and mustard",
+      "A hot dog sitting on a table covered in confetti",
+      "A hot dog with condiments and confetti all around",
+      "A hot dog with mustard and catchup on it",
+      "The hotdog is drizzled with yellow mustard and ketchup"
+    ],
+    "prediction":"A hot dog with mustard and ketchup on it",
+    "latency_sec":0.3734354667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000362716.jpg",
+    "source":"COCO",
+    "references":[
+      "A guy in a green shirt is preparing to hit a tennis ball",
+      "A male tennis player hitting a tennis ball",
+      "A man swinging a tennis racquet at a ball on a court",
+      "A man who is attempting to hit a tennis ball",
+      "A tennis player is swinging at a tennis ball on a sunny day"
+    ],
+    "prediction":"A man in a green shirt playing tennis",
+    "latency_sec":0.3734354667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000417465.jpg",
+    "source":"COCO",
+    "references":[
+      "A bear extends its long tongue while yawning",
+      "A bear sitting on a log with a really long tongue",
+      "A large black bear with a long tongue hanging out of it's mouth",
+      "A sun bear yawns and extends its long tongue",
+      "An adult black bear let's his long tongue protrude"
+    ],
+    "prediction":"A black bear sitting on a log with its tongue out",
+    "latency_sec":0.3734354667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000026465.jpg",
+    "source":"COCO",
+    "references":[
+      "A computer sitting on top of a table",
+      "A laptop computer is sitting on a desk",
+      "A laptop computer sitting on a desk next to a smart phone",
+      "A table with a laptop, phone and other devices sitting on it",
+      "The opened laptop is sitting on the table along with other technological tools"
+    ],
+    "prediction":"A laptop computer sitting on top of a white table",
+    "latency_sec":0.3734354667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000407002.jpg",
+    "source":"COCO",
+    "references":[
+      "A man in red jacket on skis with trees in background",
+      "A man wearing snow gear poses for a photo while standing on skis",
+      "A person standing on skies in the snow on top of a mountain",
+      "A person wearing a red coat and skis posing for a picture",
+      "Man on skies on snow covered slope area"
+    ],
+    "prediction":"A person standing on a snow board on top of a snow covered slope",
+    "latency_sec":0.4203794
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000375493.jpg",
+    "source":"COCO",
+    "references":[
+      "A person standing next to a yellow fire hydrant",
+      "A woman in yellow shirt and skirt with cats in grass",
+      "A woman standing next to a yellow fire hydrant",
+      "A woman wearing a jean skirt standing next to a fire hydrant",
+      "A woman wearing a yellow top and a jean skirt standing next to a yellow fire hydrant"
+    ],
+    "prediction":"A woman standing next to a yellow fire hydrant",
+    "latency_sec":0.4203794
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000402519.jpg",
+    "source":"COCO",
+    "references":[
+      "A BRIGHT COLORED BIRD IS SITTING ON A BRANCH OF A FULL TREE",
+      "A bird perched on a branch of a tree",
+      "A bird perched on top of a brown tree branch",
+      "A small yellow bird on a small branch",
+      "A yellow and red bird is sitting in a tree"
+    ],
+    "prediction":"A yellow bird sitting on a branch of a tree",
+    "latency_sec":0.4203794
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000230450.jpg",
+    "source":"COCO",
+    "references":[
+      "A row of parking meters on a curb side",
+      "Many parking meters line the street near a building under construction",
+      "Numerous parking meters along the side of a street",
+      "The street is lined with parking meters",
+      "There is a large building under construction and many parking meters"
+    ],
+    "prediction":"A row of parking meters on the side of a street",
+    "latency_sec":0.4203794
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000211042.jpg",
+    "source":"COCO",
+    "references":[
+      "A cat has its front paws on a toilet seat",
+      "A cat is propped up on the toilet seat",
+      "A cat is standing up to a white toilet",
+      "A cat pears into the bowl of a toilet",
+      "There is a cat that is drinking out of the toilet"
+    ],
+    "prediction":"A cat standing on a bathroom floor next to a toilet",
+    "latency_sec":0.4203794
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000125129.jpg",
+    "source":"COCO",
+    "references":[
+      "A man in an Arabic type outfit on a cell phone",
+      "A man in glasses with a gown seated on a table",
+      "A man in white is sitting at a table",
+      "A person is sitting at the table reading",
+      "A person on a cell phone sitting at a table"
+    ],
+    "prediction":"A man in a white robe sitting at a table",
+    "latency_sec":0.4203794
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000452784.jpg",
+    "source":"COCO",
+    "references":[
+      "A big orange bowl full of assorted veggies with hands above it",
+      "A person washing something under the running water of a faucet next to a bowl of greens",
+      "A person washing their hands near a bowl of broccoli",
+      "A plate of food that includes lentils and leafy greens",
+      "The cook is rinsing a draining the greens at her kitchen sink"
+    ],
+    "prediction":"A person washing a bowl of vegetables in a sink",
+    "latency_sec":0.3920997833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000248810.jpg",
+    "source":"COCO",
+    "references":[
+      "A giraffe in a pen at a zoo",
+      "A giraffe is looking over a metal fence",
+      "A large giraffe that is next to a fence",
+      "A very cute giraffe standing by a fence",
+      "The adult giraffe is standing near a metal fence"
+    ],
+    "prediction":"A giraffe standing next to a fence in a zoo",
+    "latency_sec":0.3920997833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000172330.jpg",
+    "source":"COCO",
+    "references":[
+      "A cat at attention between two parked cars",
+      "A cat in between two cars in a parking lot",
+      "A cat stands between two parked cars on a grassy sidewalk",
+      "A grey and white cat standing in the grass in a parking lot",
+      "A grey and white cat watches from between parked cars"
+    ],
+    "prediction":"A cat standing in the grass next to parked cars",
+    "latency_sec":0.3920997833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000160864.jpg",
+    "source":"COCO",
+    "references":[
+      "A group of people stand with bats on a field",
+      "A number of baseball players with bats",
+      "Baseball team holding batting practice on the field",
+      "Teen baseball player ready to bat while other teammates take practice swings in background",
+      "Three baseball players holding up bats on a baseball diamond"
+    ],
+    "prediction":"A group of baseball players standing on top of a baseball field",
+    "latency_sec":0.3920997833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000447313.jpg",
+    "source":"COCO",
+    "references":[
+      "A group of zebras graze on grass beneath tall trees",
+      "A group of zebras standing on a field next to a fallen tree",
+      "Pack of three zebras eating grass near a log",
+      "Several zebras grazing on grasses in a natural habitat",
+      "Three zebras eating hay at the edge of a forest"
+    ],
+    "prediction":"Three zebras eating hay in a wooded area",
+    "latency_sec":0.3920997833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000352760.jpg",
+    "source":"COCO",
+    "references":[
+      "A man performing a trick in the air with a pair of skis",
+      "A man riding skis while flying through the air",
+      "A skier attempts a jump hon his skis",
+      "A skier in mid air after a jump",
+      "An athlete is that in the air during a snow ski long jump"
+    ],
+    "prediction":"A man in a yellow snow suit is flying through the air on skis",
+    "latency_sec":0.3920997833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000574810.jpg",
+    "source":"COCO",
+    "references":[
+      "A cat is seated in a window sell looking outside the window",
+      "A cat sitting on top of a window ledge in the daytime",
+      "A long-haired cat sits on a window sill and stares outside",
+      "A yellow fluffy cat sitting in a window sill next to a window",
+      "An orange cat perched in a window watching outside"
+    ],
+    "prediction":"A cat sitting on a window sill looking out the window",
+    "latency_sec":0.35841915
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000430871.jpg",
+    "source":"COCO",
+    "references":[
+      "A parket meter sitting next to a parking space",
+      "A parking meter next to a handicap parking space",
+      "A parking meter on the side of a road with a red light showing",
+      "A parking meter that is placed right next to a parking lot",
+      "The parking meter in the parking lot has seven fifteen on it"
+    ],
+    "prediction":"A parking meter sitting next to a handicapped parking space",
+    "latency_sec":0.35841915
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000176701.jpg",
+    "source":"COCO",
+    "references":[
+      "A road sign standing near a telephone pole",
+      "A sign on the street that lets you know where you are",
+      "A sign with a trailer at the corner of East St. and East St",
+      "An intersection with tow street labeled east st",
+      "Identical street signs pointing in the opposite directions of each other"
+    ],
+    "prediction":"A couple of street signs sitting on top of a pole",
+    "latency_sec":0.35841915
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000292415.jpg",
+    "source":"COCO",
+    "references":[
+      "A guy rides his skate board in a half pipe",
+      "A man riding a skateboard prepares to roll down a ramp",
+      "A man riding a skateboard up the side of a ramp",
+      "A person on a skateboard on a skate ramp",
+      "The setting sun silhouettes a skateboarder turning at the top of the ramp"
+    ],
+    "prediction":"A man riding a skateboard up the side of a ramp",
+    "latency_sec":0.35841915
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000515577.jpg",
+    "source":"COCO",
+    "references":[
+      "A few people on skis skiing on a snowy mountain",
+      "A man riding skis down a snow covered slope",
+      "Two people cross country skiing in a valley",
+      "Two people on skis going down a small hill",
+      "Two skiers prepare to make their way past an embankment"
+    ],
+    "prediction":"A couple of people riding skis across a snow covered field",
+    "latency_sec":0.35841915
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000042888.jpg",
+    "source":"COCO",
+    "references":[
+      "A cartoon monster underneath a no parking sign",
+      "A corner street sign with a tow sign and a art piece",
+      "A no parking zone sign, on a street corner",
+      "A street sign stating no parking and tow away zone",
+      "Forested area in city with a sign with cartoon character nearby"
+    ],
+    "prediction":"A tow zone sign is posted on the side of the road",
+    "latency_sec":0.35841915
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000018519.jpg",
+    "source":"COCO",
+    "references":[
+      "A man doing a trick on roller-skates in a skate park",
+      "A man wearing roller skates doing a jump on the side of a wall",
+      "A skateboarder performing a jump off the side of a ramp",
+      "A young man riding a skateboard down the side of a ramp",
+      "The man in the helmet is jumping while wearing roller skates"
+    ],
+    "prediction":"A man riding a skateboard up the side of a ramp",
+    "latency_sec":0.3782081667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000292488.jpg",
+    "source":"COCO",
+    "references":[
+      "A person I. A hood jacket capturing a photo using a flip phone",
+      "A person in a parka looking at a phone",
+      "A person wearing a heavy coat while holding up a cell phone",
+      "A woman in a jacket with a hood looking at a cell phone",
+      "Person in a parka taking pictures with a mobile phone camera"
+    ],
+    "prediction":"A person in a winter coat taking a picture with a cell phone",
+    "latency_sec":0.3782081667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000276284.jpg",
+    "source":"COCO",
+    "references":[
+      "A lone motorcycle is parked in the lighted parking lot",
+      "A lone motorcycle parked in parking space at night",
+      "A motorcycle in a parking lot at night",
+      "A motorcycle in a parking lot with a sky background",
+      "A motorcycle is parked in a parking lot"
+    ],
+    "prediction":"A blue motorcycle parked in a parking lot",
+    "latency_sec":0.3782081667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000336628.jpg",
+    "source":"COCO",
+    "references":[
+      "A Man dressed like clown getting off bus",
+      "A clown dressed in a suit bedecked with dinosaurs steps off a cable car",
+      "A clown like individual walking off a tram",
+      "A man in a clown suit is stepping off a trolley",
+      "A man in dinosaur covered clown suit talking on a phone on a trolley"
+    ],
+    "prediction":"A clown standing on the edge of a trolley",
+    "latency_sec":0.3782081667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000563281.jpg",
+    "source":"COCO",
+    "references":[
+      "A child standing on the floor with a toothbrush in hand",
+      "A little boy in pajamas playing with his toys",
+      "A little boy standing in a room next to a chicken sculpture",
+      "A small child holding a toothbrush stands in front of colorful chicken decorations",
+      "An old picture of a baby holding a record in his hand"
+    ],
+    "prediction":"A young child standing in a room holding a book",
+    "latency_sec":0.3782081667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000405306.jpg",
+    "source":"COCO",
+    "references":[
+      "A cat lays down on a bed",
+      "A close shot of a cat laying on purple sheets",
+      "A close up of a cat laying in a bed",
+      "Tabby cat rests head on magenta pillow and looks at camera",
+      "This is a grey cat laying down on a bed"
+    ],
+    "prediction":"A close up of a cat laying on a purple blanket",
+    "latency_sec":0.3782081667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000271728.jpg",
+    "source":"COCO",
+    "references":[
+      "A cat lying on a sofa in front of a computer",
+      "A cat on a couch in front of a laptop",
+      "A cat sits on a couch beside a notebook computer",
+      "A fat orange cat on a couch beside a TV remote",
+      "A orange cat is laying on a grey sofa"
+    ],
+    "prediction":"A cat sitting on a couch next to a remote control",
+    "latency_sec":0.39063605
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000165500.jpg",
+    "source":"COCO",
+    "references":[
+      "A couple of animals walk through the grass",
+      "Three bears walking in an embankment with a forest in the background",
+      "Three brown bears taking a walk through some grass",
+      "Three buffalo grazing on the side of the road",
+      "Three short furry bears sniffing in some weeds next to a grassy bank"
+    ],
+    "prediction":"A group of bears walking through a grassy field",
+    "latency_sec":0.39063605
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000414638.jpg",
+    "source":"COCO",
+    "references":[
+      "A pressed sandwich on a plate next to an iced coffee at Starbucks",
+      "A sandwich and iced beverage lunch at Starbucks",
+      "A white plate with a sliced up piece of food on top of it",
+      "There are two sandwiches on a starbucks plate",
+      "White pastries sitting on top of a white plate with silverware"
+    ],
+    "prediction":"A white plate with a sandwich on it next to a cup of coffee",
+    "latency_sec":0.39063605
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000284698.jpg",
+    "source":"COCO",
+    "references":[
+      "A guy inside a car taking a picture through the mirror in a remote area",
+      "A man taking a picture in a side car mirror with his cell phone",
+      "A man taking a picture of himself in the rear view mirror",
+      "A man taking a picture of his reflection in a motorcycle mirror",
+      "The image of a man holding a camera is in this motorcycle side mirror"
+    ],
+    "prediction":"A man taking a picture of himself in a rear view mirror",
+    "latency_sec":0.39063605
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000347456.jpg",
+    "source":"COCO",
+    "references":[
+      "A couple of elephants walking across a lush green field",
+      "A mother and baby elephant walking in green grass in front of a bond",
+      "A mother elephant and her baby are in a grassy enclosure",
+      "Mother and child elephant in a fenced pastoral field",
+      "Two large brown elephants walking in a grassy field"
+    ],
+    "prediction":"An adult elephant and a baby elephant standing in a field",
+    "latency_sec":0.39063605
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000119452.jpg",
+    "source":"COCO",
+    "references":[
+      "A banana sitting on top of oranges and other fruit",
+      "A big pile of fruit that is on top of each other",
+      "A fruit basket showing a banana and oranges",
+      "A spotty banana sitting on top of an orange and some other fruit",
+      "There is a great amount of fruit in this picture"
+    ],
+    "prediction":"A close up of a bunch of bananas and oranges",
+    "latency_sec":0.39063605
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000394611.jpg",
+    "source":"COCO",
+    "references":[
+      "A few giraffes are grazing in a grassy field",
+      "Giraffes are grazing in a field of grass",
+      "Two giraffes browsing on a bush under a cloudy sky",
+      "Two giraffes eat from a tree in the wild",
+      "Two tall giraffes graze on bushes in an open field"
+    ],
+    "prediction":"Two giraffes standing in a field of tall grass",
+    "latency_sec":0.3989855667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000012280.jpg",
+    "source":"COCO",
+    "references":[
+      "A lone woman walks across the terminal with her bags",
+      "A woman in a coat and cat is towing luggage through an airport",
+      "An airport lobby with a woman hauling baggage",
+      "An airport with a woman carrying a piece of luggage",
+      "THERE IS A MAN WALKING IN THE AIRPORT"
+    ],
+    "prediction":"A person pulling a suitcase through an airport",
+    "latency_sec":0.3989855667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000417285.jpg",
+    "source":"COCO",
+    "references":[
+      "A partially-eaten pastry, a glass Arizona tea and another piece of pastry",
+      "A series of photos of two plates with different desserts and another plate with a cup of coffee",
+      "A three frame photo combination showcases two types of pie on the right and left side with a coffee in the middle",
+      "Food items displayed such as coffee cake, a pastry and a beverage in a glass cup",
+      "Three images of a pie and a cup of tea or coffee"
+    ],
+    "prediction":"A plate with a piece of pie on it next to a cup of coffee",
+    "latency_sec":0.3989855667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000235064.jpg",
+    "source":"COCO",
+    "references":[
+      "A bear doing a tightrope act on a stone wall",
+      "A bear walking across a stone wall near trees",
+      "A bear walking up on top of a wall",
+      "A brown bear walking on a ledge with trees in the background",
+      "The big bear is outside walking across the concrete wall"
+    ],
+    "prediction":"A brown bear walking across a stone wall",
+    "latency_sec":0.3989855667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000417876.jpg",
+    "source":"COCO",
+    "references":[
+      "Two giraffes are standing together outside near a wall",
+      "Two giraffes in a zoo crane their necks",
+      "Two giraffes in an outdoor setting eating grass",
+      "Two giraffes that are standing near a rock wall",
+      "Two giraffes with the backs turned to the camera next to a wall"
+    ],
+    "prediction":"Two giraffes standing in front of a rock wall",
+    "latency_sec":0.3989855667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000288762.jpg",
+    "source":"COCO",
+    "references":[
+      "A fresh-looking salad on a square plate",
+      "A plate of freshly made vegetables served on a plate",
+      "A salad made with yellow pepper strips and green sprouts sits on a square white plate",
+      "A square plate of carrots, spinach and more",
+      "Alfalfa sprouts and colorful pepper salad on a plate"
+    ],
+    "prediction":"A white plate topped with a salad and a fork",
+    "latency_sec":0.3989855667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000090062.jpg",
+    "source":"COCO",
+    "references":[
+      "A black and white cow is standing by a wood pile",
+      "A black and white cow stands in a paddock with firewood in the background",
+      "A black and white cow with horns in front of a woodpile",
+      "A cow is standing next to chopped wood looking at the camera",
+      "A cow with a bell around its neck standing near a wood pile"
+    ],
+    "prediction":"A black and white cow standing next to a pile of wood",
+    "latency_sec":0.38129185
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000061471.jpg",
+    "source":"COCO",
+    "references":[
+      "A brown dog standing next to a toilet in a bathroom",
+      "A dog playing with a roll of toilet paper in a bathroom",
+      "A puppy has pulled toilet paper across the bathroom floor",
+      "A puppy pulls a line of toilet paper",
+      "Puppy chewing on toilet paper in the bathroom"
+    ],
+    "prediction":"A small dog playing with toilet paper in a bathroom",
+    "latency_sec":0.38129185
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000332570.jpg",
+    "source":"COCO",
+    "references":[
+      "A PERSON HOLDING A BLACKBERRY CELL PHONE IN THEIR HAND",
+      "A person holding a cell phone showing a text",
+      "A person holding a smart device in their left hand",
+      "A person holding an older model of a smart phone",
+      "The portable device is displaying a very important message"
+    ],
+    "prediction":"A person holding a cell phone in their hand",
+    "latency_sec":0.38129185
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000183104.jpg",
+    "source":"COCO",
+    "references":[
+      "An image of two giraffes in a crate",
+      "The heads of two giraffes sticking out of a building looking around",
+      "Two giraffes stick their heads out and get their picture taken",
+      "Two girrafes sticking their heads through the boards of their stable",
+      "Two zebras stare at the camera in a zoo"
+    ],
+    "prediction":"Two giraffes standing next to each other near a building",
+    "latency_sec":0.38129185
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000261097.jpg",
+    "source":"COCO",
+    "references":[
+      "A man in black shirt and white shorts on a tennis court",
+      "A man plays tennis in front of a large audience",
+      "A tennis player holding a racket during a tennis match",
+      "Male tennis player on the middle of the court",
+      "The tennis player is walking on the court"
+    ],
+    "prediction":"A man standing on top of a tennis court holding a racquet",
+    "latency_sec":0.38129185
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000118515.jpg",
+    "source":"COCO",
+    "references":[
+      "A small kitten sitting on a pallet of wood looking back",
+      "A small kitten sitting on a slatted bench",
+      "A spotted kitten sitting on a wooden bench",
+      "Small kitten sitting on a small wooden table",
+      "Small kitten sitting on top of a wooden crate"
+    ],
+    "prediction":"A kitten sitting on a wooden bench next to a wall",
+    "latency_sec":0.38129185
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000554328.jpg",
+    "source":"COCO",
+    "references":[
+      "A black and white picture of tow baseball players and a coach",
+      "A group of three men standing next to each other on a baseball field",
+      "A man talking to two people in baseball uniforms",
+      "A man wearing a white shirt and standing between two baseball players",
+      "Two old time baseball players talk to a man"
+    ],
+    "prediction":"A black and white photo of two baseball players and a coach",
+    "latency_sec":0.3815325167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000509656.jpg",
+    "source":"COCO",
+    "references":[
+      "A zebra in the shade on a sunny day",
+      "A zebra standing in a grassy area with a building far behind it",
+      "A zebra standing in tall grass near a building",
+      "A zebra standing in the foreground and another zebra standing behind",
+      "There is a zebra in his habitat at the zoo"
+    ],
+    "prediction":"A zebra standing in the grass next to a tree",
+    "latency_sec":0.3815325167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000392818.jpg",
+    "source":"COCO",
+    "references":[
+      "A black brown and white dog wearing a pink and white jacket",
+      "A dog in a leash harness posing for a photo",
+      "A dog is wearing a harness that reads \"Outward Hound\"",
+      "A small dog wearing a flower print life vest",
+      "The puppy is wearing a black, white and pink apparatus"
+    ],
+    "prediction":"A dog wearing a pink and white vest",
+    "latency_sec":0.3815325167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000276055.jpg",
+    "source":"COCO",
+    "references":[
+      "A woman holding a drink and a large carrot",
+      "A woman holding up a large carrot in a backyard",
+      "A woman holds a carrot in her right hand with a beverage in the other",
+      "A women that has a carrot in her hand",
+      "A young woman holding a freshly pulled carrot up in the air"
+    ],
+    "prediction":"A woman holding a carrot and a glass of juice",
+    "latency_sec":0.3815325167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000094614.jpg",
+    "source":"COCO",
+    "references":[
+      "A man is skiing in fresh powder past a tree",
+      "A man riding skis down the side of a snow covered ski slope",
+      "A man skiing down a hill with a tree behind him",
+      "A person in a green jacket skiing down a slope",
+      "A skier skis down a hill past a sparse evergreen"
+    ],
+    "prediction":"A man riding skis down a snow covered slope",
+    "latency_sec":0.3815325167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000545826.jpg",
+    "source":"COCO",
+    "references":[
+      "A black and white cat that is standing on all fours and has an elephant hat on it's head",
+      "A black cat with white paws is standing among some wooden boards and a toy",
+      "A cat is wearing a small elephant hat",
+      "A cat on a stool with something on its head",
+      "There is a cat wearing an elephant hat"
+    ],
+    "prediction":"A black cat wearing a blue elephant hat",
+    "latency_sec":0.3815325167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000128699.jpg",
+    "source":"COCO",
+    "references":[
+      "A MAN IS JUMPING ON HIS SKATE BOARD IN THE SKY",
+      "A boy jumping on a brick patterned ramp on his skateboard",
+      "A man makes a jump on his skateboard before a crowd",
+      "A man that has a skateboard in the air",
+      "A photo of a man doing a trick on his skateboard"
+    ],
+    "prediction":"A man riding a skateboard on top of a brick wall",
+    "latency_sec":0.357164
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000399462.jpg",
+    "source":"COCO",
+    "references":[
+      "A LITTLE GIRL IS RUNNING WITH HER KITE IN A OPEN FIELD",
+      "A girl with a kite running in the grass",
+      "A little girl is running on the grass with a kite",
+      "A little girl laughs and runs with a kite in a grassy park",
+      "A young girl running with a kite in a field"
+    ],
+    "prediction":"A young girl running with a kite in her hand",
+    "latency_sec":0.357164
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000171757.jpg",
+    "source":"COCO",
+    "references":[
+      "A couple of people that are standing up in a room",
+      "A group of people are socializing in a room",
+      "A group of people listening to music or possible playing video games",
+      "A group of people standing inside of a living room",
+      "The group of people are really into the game"
+    ],
+    "prediction":"A group of people standing in a room playing a video game",
+    "latency_sec":0.357164
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000280325.jpg",
+    "source":"COCO",
+    "references":[
+      "A old wall that has some writing on it",
+      "A parking meter in front of a wall that has been written on",
+      "Graffiti decorates the wall in front of a parking meter",
+      "Graffiti is on the wall next to the parking meter",
+      "Two rusty parking meters are displayed with graffiti in the background"
+    ],
+    "prediction":"A parking meter sitting next to a wall with graffiti on it",
+    "latency_sec":0.357164
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000458663.jpg",
+    "source":"COCO",
+    "references":[
+      "A kitchen and dining room with an ocean side view",
+      "A kitchen with a metallic stove top sitting under a window",
+      "A photo looking into a kitchen and dining room with many blue accents",
+      "A sink that has a stove and a sink",
+      "Modern kitchen with dinning area and all wood flooring"
+    ],
+    "prediction":"A kitchen with a sink and a stove in it",
+    "latency_sec":0.357164
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000140840.jpg",
+    "source":"COCO",
+    "references":[
+      "Large assortment of kites on large field at outdoor event",
+      "Many decorated kites, including Batman, are scattered around",
+      "Many kites with different shapes all laying on the ground",
+      "Several kites sit on the ground, with a few people in the background",
+      "Various kites near the ground in a field"
+    ],
+    "prediction":"A group of people flying kites in a field",
+    "latency_sec":0.357164
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000234607.jpg",
+    "source":"COCO",
+    "references":[
+      "A couple fighting each other over a wii remote control",
+      "A man and a woman playing a game",
+      "A man and a woman playing a game on the Nintendo Wii",
+      "A man and a women in an odd position holding Wii remotes",
+      "A man and woman playing a video game while holding hands over their heads"
+    ],
+    "prediction":"A man and a woman are playing a video game",
+    "latency_sec":0.3546110833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000022705.jpg",
+    "source":"COCO",
+    "references":[
+      "A woman in a short black dress is holding a champagne flute and standing in front of a refrigerator",
+      "A woman is standing and smiling as she holds a wine glass in front of a refrigerator",
+      "A woman standing in front of a refrigerator freezer in a black dress",
+      "A women holding a drink in front of the refrigerator",
+      "The woman in the dress is holding her drink"
+    ],
+    "prediction":"A woman in a black dress holding a glass of wine",
+    "latency_sec":0.3546110833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000416170.jpg",
+    "source":"COCO",
+    "references":[
+      "A black and white cat sitting by a window and looking outside",
+      "A cat is sitting in a window that has a dirty exterior",
+      "A cat perches itself near a window, looking outside",
+      "A cat sitting in behind a window looking out",
+      "An cat sits on the sill of a dilapidated window"
+    ],
+    "prediction":"A black and white cat sitting in front of a window",
+    "latency_sec":0.3546110833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000485895.jpg",
+    "source":"COCO",
+    "references":[
+      "A giraffe stands under a tree in a grassy place",
+      "A giraffe stands underneath a tree on grass",
+      "A giraffe stares into the camera while standing on green grass in front of a shade tree",
+      "A small giraffe stands in the grass near a road",
+      "The giraffe is standing in the shade of the tree"
+    ],
+    "prediction":"A giraffe standing next to a tree in a field",
+    "latency_sec":0.3546110833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000166277.jpg",
+    "source":"COCO",
+    "references":[
+      "A cat drinking ice water out of a glass",
+      "A cat drinking out of a glass on top of a table",
+      "A cat is drinking something from a glass",
+      "A cat stands on a table drinking water out of a glass",
+      "A grey colored cat that is drinking from a glass of water"
+    ],
+    "prediction":"A cat drinking water out of a glass on a table",
+    "latency_sec":0.3546110833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000521509.jpg",
+    "source":"COCO",
+    "references":[
+      "A girl sits in front of a mirror with a camera",
+      "A girl sits on the bed and photographs herself in the mirror with her tripod",
+      "A girl sitting on a bed is taking a self portrait",
+      "A lady in a bedroom with a tripod",
+      "Girl is setting up a camera to film herself in bed"
+    ],
+    "prediction":"A woman sitting on a bed in front of a camera",
+    "latency_sec":0.3546110833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000404923.jpg",
+    "source":"COCO",
+    "references":[
+      "A baseball player holding a baseball bat is getting filmed by a camera man",
+      "A man holding a baseball bat in ready position",
+      "A man that is standing up to swing a bat",
+      "A profession baseball player holding a bat",
+      "Baseball pitcher in the middle feel about to practice"
+    ],
+    "prediction":"A baseball player holding a bat on top of a field",
+    "latency_sec":0.38944415
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000390826.jpg",
+    "source":"COCO",
+    "references":[
+      "A panda bear that is standing in the grass",
+      "A panda bear walking on a field near a tree",
+      "A person holding an object in front of a panda bear",
+      "A person showing a baby panda bear its bottle",
+      "The panda bear likes to walk in the grass"
+    ],
+    "prediction":"A person is petting a panda bear in the grass",
+    "latency_sec":0.38944415
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000363188.jpg",
+    "source":"COCO",
+    "references":[
+      "A group of people walk down the street dressed as zombies",
+      "A group of people walking on a city street dressed up like zombies",
+      "A zombie apocalypse is happening on the street",
+      "Five young people are seen wearing zombie costumes",
+      "People dressed as zombies walking down the street"
+    ],
+    "prediction":"A group of people dressed as zombies walking down a street",
+    "latency_sec":0.38944415
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000400922.jpg",
+    "source":"COCO",
+    "references":[
+      "A bank sign that also has a clock attached to it",
+      "A key bank sign with a clock on a building",
+      "A photograph of Key Bank with a clock under the sign",
+      "A sign hanging of the side of a building on top of a clock",
+      "Clock showing 11:05 as time under Bank logo sign"
+    ],
+    "prediction":"A sign for a bank and a clock on the side of a building",
+    "latency_sec":0.38944415
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000297085.jpg",
+    "source":"COCO",
+    "references":[
+      "A cat is standing in front of a television",
+      "A cat sits in front of a large television",
+      "A cat sitting in front of a flat screen TV",
+      "The cat is setting in front of the TV",
+      "The cat sits directly in front of the television"
+    ],
+    "prediction":"A cat sitting on top of a table in front of a television",
+    "latency_sec":0.38944415
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000457559.jpg",
+    "source":"COCO",
+    "references":[
+      "A group of young men playing a game of soccer",
+      "A soccer game with players from both teams going after the ball and other players close behind",
+      "A soccer player preparing to kick a soccer ball as an opposing player runs along side",
+      "THERE ARE PEOPLE RUNNING IN THE GRASS PLAYING SOCCER",
+      "Young men avidly playing soccer on a green field"
+    ],
+    "prediction":"A group of men playing soccer on a field",
+    "latency_sec":0.38944415
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000250127.jpg",
+    "source":"COCO",
+    "references":[
+      "A woman that is holding an umbrella near a building",
+      "A young lady under an umbrella by a train",
+      "A young woman is waiting in the rain",
+      "The girl is standing under a clear umbrella",
+      "The young woman is standing in the rain under her umbrella"
+    ],
+    "prediction":"A woman standing next to a green train holding an umbrella",
+    "latency_sec":0.3632446333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000524108.jpg",
+    "source":"COCO",
+    "references":[
+      "A large number of chrome motorcycles parked together",
+      "A street with many motor bikes parked together",
+      "Motorycles parked and lined up beside each other",
+      "Several motorcycles are stacked together side by side",
+      "There is a group of motorcycles that are parked together"
+    ],
+    "prediction":"A row of motorcycles parked next to each other",
+    "latency_sec":0.3632446333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000569972.jpg",
+    "source":"COCO",
+    "references":[
+      "A man on a surf board stands in shallow water",
+      "A man that is standing in the water near a wind surfboard",
+      "A para sailor with his board with sail in the surf",
+      "A wake boarder setting up his raft in the ocean",
+      "The man in swim gear is dealing with his object"
+    ],
+    "prediction":"A man on a surf board in the ocean",
+    "latency_sec":0.3632446333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000417632.jpg",
+    "source":"COCO",
+    "references":[
+      "A man pouring white wine into a couple of wine glasses",
+      "A man pouring wine into the glasses of others",
+      "A man pouring wine into two other mens wine glasses",
+      "A man pours a drink of wine for two companions",
+      "Man in black blazer pouring wine in glasses"
+    ],
+    "prediction":"A man pouring a glass of wine for another man",
+    "latency_sec":0.3632446333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000371677.jpg",
+    "source":"COCO",
+    "references":[
+      "A computer desk has two monitors and other equipment on it",
+      "A couple of computer monitors sitting on top of a wooden desk",
+      "A desk with two computer monitors, two mice, a cup and a keyboard on it",
+      "This computer set up has two monitors and an ergonomic keyboard",
+      "Two computer screens that are sitting on a desk"
+    ],
+    "prediction":"A desk with two computer monitors and two keyboards",
+    "latency_sec":0.3632446333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000111179.jpg",
+    "source":"COCO",
+    "references":[
+      "A building top with a clock on it",
+      "A church steeple that has a clock on it",
+      "Clock tower on top of a building outside on a sunny day",
+      "Looking up at a clock tower with a weather vane",
+      "There is a tower clock that is in the middle of the city"
+    ],
+    "prediction":"A clock tower on top of a brick building",
+    "latency_sec":0.3632446333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000001761.jpg",
+    "source":"COCO",
+    "references":[
+      "A sky photo to jumbo jet airplanes over a bridge",
+      "Two airplanes flying in the sky above a black bridge",
+      "Two jets are flying over a bridge and some water",
+      "Two planes fly over a bridge in Sydney, Australia, with the Sydney Opera House in the background",
+      "Two planes flying in the sky over a bridge"
+    ],
+    "prediction":"Two airplanes flying over the Sydney Harbour Bridge",
+    "latency_sec":0.3871531667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000570539.jpg",
+    "source":"COCO",
+    "references":[
+      "A man looking out the window of a bus",
+      "A man sitting in a bus staring out the window",
+      "A man sitting on top of a bus over a billboard",
+      "An older man is sitting on the bus above a movie advertisement",
+      "THERE IS A MAN THAT IS LOOKING OUT OF THE WINDOW"
+    ],
+    "prediction":"A man in a hat sitting on a bus",
+    "latency_sec":0.3871531667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000480122.jpg",
+    "source":"COCO",
+    "references":[
+      "A bowl filled with bananas sitting on top of a table",
+      "A bowl of bananas sitting on the kitchen table",
+      "A bowl of fruit is placed on a table in a kitchen",
+      "Some bananas are in a bowl on a table",
+      "This is a wood table with bananas on it"
+    ],
+    "prediction":"A wooden table with a bowl of bananas on it",
+    "latency_sec":0.3871531667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000508312.jpg",
+    "source":"COCO",
+    "references":[
+      "A kitchen that has a double oven in the cabinets and a slay electric stove top in the counter",
+      "A stove that has a light above it",
+      "A stove top and an oven in a kitchen with wooden cabinets",
+      "Newly constructed kitchen missing a sink and refrigerator",
+      "This is a kitchen counter, cooktop and double range"
+    ],
+    "prediction":"A kitchen with a stove top oven and a double oven",
+    "latency_sec":0.3871531667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000044699.jpg",
+    "source":"COCO",
+    "references":[
+      "A group of animals grazing on a lush green field",
+      "A group of sheep standing on a mountain side",
+      "A herd of sheep standing on top of a hill",
+      "Several lamp are seen at the top of a treeless hill",
+      "Sheep grazing in grass in the mountains"
+    ],
+    "prediction":"A herd of sheep standing on top of a lush green hillside",
+    "latency_sec":0.3871531667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000484893.jpg",
+    "source":"COCO",
+    "references":[
+      "A couple of kids petting sheep inside of a corral",
+      "Children reach over a short barrier to pet small sheep",
+      "Little kids in a barn petting a sheep in a stall",
+      "Several sheep are in a pen as some kids stand next to it while one boy has his hand on one of the sheep's head",
+      "Two children petting sheep in a wooden pen with straw bedding"
+    ],
+    "prediction":"A young boy and girl petting a sheep in a pen",
+    "latency_sec":0.3871531667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000184762.jpg",
+    "source":"COCO",
+    "references":[
+      "A close up of an analog clock with roman numerals",
+      "A close up of the clock face of a grandfather clock",
+      "A gold clock with ornate iron hands keeps time on a large clock with roman numerals",
+      "A large wall clock with an upscale design and roman numerals",
+      "The clock inside the house has a large face"
+    ],
+    "prediction":"A close up of a clock with roman numerals",
+    "latency_sec":0.3632026667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000013597.jpg",
+    "source":"COCO",
+    "references":[
+      "A piece of a chocolate cake on a plate",
+      "A piece of chocolate cake on a plate",
+      "A piece of chocolate pie sitting on top of a plate",
+      "A slice of chocolate cake is on a small plate",
+      "A yellow and white plate with a piece of chocolate cake"
+    ],
+    "prediction":"A piece of chocolate cake sitting on top of a plate",
+    "latency_sec":0.3632026667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000430286.jpg",
+    "source":"COCO",
+    "references":[
+      "A sleep number bed with the comfort remotes",
+      "An unmade bed has three remote controls on top of it",
+      "Remote controls are arranged on a bare mattress",
+      "Three remotes sitting on top of a mattress",
+      "Two remotes on a mattress with an adjustable sleep number one in the middle"
+    ],
+    "prediction":"Three remotes sitting on top of a mattress",
+    "latency_sec":0.3632026667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000154339.jpg",
+    "source":"COCO",
+    "references":[
+      "A blurry image of a gauge on a pipe",
+      "A close shot of some type of machine, maybe in a factory",
+      "A couple of round gauges in a very dark place",
+      "Gauges attached to pipes displayed in dimly lit area",
+      "Two red pressure type valves with pipes nearby"
+    ],
+    "prediction":"A close up of a couple of gauges on a pipe",
+    "latency_sec":0.3632026667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000177065.jpg",
+    "source":"COCO",
+    "references":[
+      "A bunch of people are looking over a tennis volley net while a young boy wearing glasses is bouncing a tennis ball",
+      "A couplee of kids are playing on a tennis court",
+      "A man teaching young people how to play tennis",
+      "Children and an adult on a tennis court",
+      "The children are learning how to play tennis"
+    ],
+    "prediction":"A group of children playing tennis on a tennis court",
+    "latency_sec":0.3632026667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000344100.jpg",
+    "source":"COCO",
+    "references":[
+      "A half eaten sandwich sits on a table with a coffee near by",
+      "A half-eaten sandwich and coffee on a table with a camera",
+      "A table has a camera, cup, and a plate with a sandwich on it",
+      "A white plate on a table topped with a sandwich",
+      "Half eaten sandwich and a cup of coffee sitting on table in front of camera equipment"
+    ],
+    "prediction":"A sandwich on a plate next to a cup of coffee",
+    "latency_sec":0.3632026667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000275198.jpg",
+    "source":"COCO",
+    "references":[
+      "A family having lunch in their backyard in the rain",
+      "A family holding umbrellas at a backyard barbecue",
+      "A group of people around a metal table with umbrellas",
+      "A group of people holding umbrellas eating a meal outdoors",
+      "A woman standing next to a table covered with plates of mostly eaten food"
+    ],
+    "prediction":"A group of people sitting around a table with umbrellas",
+    "latency_sec":0.3803584667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000377588.jpg",
+    "source":"COCO",
+    "references":[
+      "A baseball game as seen through the safety netting behind the batter",
+      "A group of men during a baseball game with wall in the background",
+      "A guy sliding to a base in baseball",
+      "Pitcher in a baseball game tries to out a player attempting to steal base",
+      "Professional baseball players in the middle of a game"
+    ],
+    "prediction":"A baseball player standing on top of a baseball field",
+    "latency_sec":0.3803584667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000376625.jpg",
+    "source":"COCO",
+    "references":[
+      "A rail car that is next to a building",
+      "An old passenger trolley is on the street",
+      "The rail trolley is driving in front of other automobiles",
+      "The trolley car runs up and down the street on train rails",
+      "Trolly in the middle of the city next to people"
+    ],
+    "prediction":"A black and white photo of a trolley car",
+    "latency_sec":0.3803584667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000187362.jpg",
+    "source":"COCO",
+    "references":[
+      "A man and his surfboard survey a stormy sea",
+      "A man holding a surfboard on top of a sandy beach",
+      "A man stands on the beach holding his surfboard",
+      "A man with a surfboard is watching the waves",
+      "A surfer holding a surf board at the edge of the beach watching the surf"
+    ],
+    "prediction":"A man standing on a beach holding a surfboard",
+    "latency_sec":0.3803584667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000184791.jpg",
+    "source":"COCO",
+    "references":[
+      "A painting of a candlestick holder with a candle, several pieces of fruit and a vase, with a gold frame around the painting",
+      "A painting of a table with fruit on top of it",
+      "A painting of fruit and a candle with a vase",
+      "A painting that has a gold frame on it",
+      "Painting of oranges, a bowl, candle, and a pitcher"
+    ],
+    "prediction":"A painting of oranges and a candle on a table",
+    "latency_sec":0.3803584667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000189310.jpg",
+    "source":"COCO",
+    "references":[
+      "A chair by a window in a living room",
+      "A lime green room with older style furnishings and curtains",
+      "A living area with a red couch, mirror, window and painting",
+      "A living room with a large door way and a chair",
+      "A pastel green room with pictures mounted on the wall and a red chair near a large window"
+    ],
+    "prediction":"A living room with a chair and a painting on the wall",
+    "latency_sec":0.3803584667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000059044.jpg",
+    "source":"COCO",
+    "references":[
+      "A CROWD OF PEOPLE STANDING AROUND LOOKING AT THE TV",
+      "A group of people are standing around holding video game controllers",
+      "A group of people looking at some kind of show or exhibit",
+      "A group of young and older people standing around",
+      "A number of people in a room with a person playing nintendo wii"
+    ],
+    "prediction":"A group of people standing next to each other",
+    "latency_sec":0.3907672333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000518326.jpg",
+    "source":"COCO",
+    "references":[
+      "A man is working on some parade floats",
+      "A worker tends to large figures placed in oversized beds",
+      "Creepy large doll heads laying in giant oversized fake beds",
+      "Giant dolls sitting in giant beds next to a man wearing an orange safety vest",
+      "Three beds in a street with cartoon figures in the bed"
+    ],
+    "prediction":"A man standing next to a bed with a giant head on it",
+    "latency_sec":0.3907672333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000120420.jpg",
+    "source":"COCO",
+    "references":[
+      "A guy in a green shirt holding his cell phone to take a picture",
+      "A man holding a silver flip phone open in front of his face",
+      "A man in a green shirt is taking a picture with his cell phone",
+      "Individual is doing something at the moment that is intriguing",
+      "Man in a park taking a picture with his phone"
+    ],
+    "prediction":"A man holding a cell phone up to his face",
+    "latency_sec":0.3907672333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000363207.jpg",
+    "source":"COCO",
+    "references":[
+      "A just married coule feed each other cake while a photographer takes photos",
+      "A new husband and wife feeding each other wedding cake as a photographer takes pictures",
+      "A newly married couple sharing a piece of there wedding cake",
+      "A newly married couple standing next to a four layer wedding cake",
+      "The bride and groom stand behind a square, multi-layer wedding cake"
+    ],
+    "prediction":"A man taking a picture of a bride and groom cutting their wedding cake",
+    "latency_sec":0.3907672333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000570169.jpg",
+    "source":"COCO",
+    "references":[
+      "A brown teddy bear and some wooden block toys",
+      "A stuffed bear is sitting with a toy",
+      "A teddy bear holding a stick next to a block toy",
+      "A teddy bear playing with a child's block toy",
+      "Teddy bear holding a hammer in front of block set"
+    ],
+    "prediction":"A teddy bear sitting in front of a wooden toy",
+    "latency_sec":0.3907672333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000258541.jpg",
+    "source":"COCO",
+    "references":[
+      "A male with a beard and orange tie",
+      "A man dressed in a shirt and tie standing in a lobby",
+      "A man posing for the picture in a building",
+      "A man wearing a neck tie and a white shirt",
+      "Man in dress shirt and orange tie standing inside a building"
+    ],
+    "prediction":"A man in a white shirt and orange tie",
+    "latency_sec":0.3907672333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000548555.jpg",
+    "source":"COCO",
+    "references":[
+      "A chili dog on a homemade bun is worth the wait",
+      "A person holding a chili hot dog on a napkin",
+      "A plate with a hot dog covered in chili on it",
+      "There is a chili dog in the bun",
+      "There is a long hot dog that has toppings on it"
+    ],
+    "prediction":"A hand holding a chili dog on a plate",
+    "latency_sec":0.3595536333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000077396.jpg",
+    "source":"COCO",
+    "references":[
+      "A cat being lazy and a cat being nozy in a living room with tv and a laptop displaying the same things",
+      "A tabby cat and a black and white cat looking for trouble",
+      "One cat lying on the floor, and another with its front paws up on a stool",
+      "These two cats are playing in a room that has a large TV and a laptop computer",
+      "Two cats playing in a room with a laptop and television"
+    ],
+    "prediction":"Two cats playing with each other in front of a television",
+    "latency_sec":0.3595536333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000546829.jpg",
+    "source":"COCO",
+    "references":[
+      "A little white dog is standing on a bench",
+      "A small white dog on a wooden bench",
+      "A small white dog stands on a wooden bench",
+      "A white dog is sitting on a wooden bench",
+      "Cute white fluffy dog standing on an old wooden bench"
+    ],
+    "prediction":"A small white dog standing on a wooden bench",
+    "latency_sec":0.3595536333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000161642.jpg",
+    "source":"COCO",
+    "references":[
+      "A coo coo clock mounted to the side of a wall",
+      "A multi colored clock hangs on the wall",
+      "A very ornately decorated and brightly colored clock",
+      "A wall clock shaped like a birdhouse with tassels hanging from it",
+      "An image of clock that is on the wall"
+    ],
+    "prediction":"A clock that is hanging on a white wall",
+    "latency_sec":0.3595536333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000441442.jpg",
+    "source":"COCO",
+    "references":[
+      "A girl in full riding gear riding a brown horse",
+      "A man is riding a brown horse down a green field",
+      "A professional rider is riding a horse outside",
+      "A young girl rides her horse in the middle of a course",
+      "The person is riding a horse in the pen"
+    ],
+    "prediction":"A woman riding a brown horse in a field",
+    "latency_sec":0.3595536333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000269113.jpg",
+    "source":"COCO",
+    "references":[
+      "A pack of dogs are playing outside in the grass",
+      "Four dogs play outside in the grass with each other",
+      "Several dogs in a grassy field playing",
+      "Three dogs on a field of green grass",
+      "Three dogs playing outdoors during a sunny day in the grass"
+    ],
+    "prediction":"Three dogs playing in the grass on a sunny day",
+    "latency_sec":0.3595536333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000282912.jpg",
+    "source":"COCO",
+    "references":[
+      "A adult giraffe walking alone in a field",
+      "A close up of a giraffes neck and face",
+      "A giraffe is standing near a rock with green bushes in the background",
+      "A giraffe next to a stone fence staring off into the distance",
+      "A giraffe standing in a pen next to a tree trunk"
+    ],
+    "prediction":"A close up of a giraffe's head and neck",
+    "latency_sec":0.4508969667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000073153.jpg",
+    "source":"COCO",
+    "references":[
+      "A close up of bark on a tree with a young man on a cell phone in the background",
+      "A man standing with a cell phone by a tree",
+      "A person standing in a forest using a cell phone",
+      "A person talking on a phone with a tree in the foreground",
+      "The tree bark in the foreground is clear while the person in the background is blurry"
+    ],
+    "prediction":"A man standing next to a tree talking on a cell phone",
+    "latency_sec":0.4508969667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000504580.jpg",
+    "source":"COCO",
+    "references":[
+      "A couple giraffes staring in the same direction",
+      "A couple of giraffes looking at the camera with alert looks",
+      "Two giraffes during day in field of grasses",
+      "Two giraffes standing in high grass near each other",
+      "Two giraffes standing one behind the other among brush"
+    ],
+    "prediction":"Two giraffes standing in a field of tall grass",
+    "latency_sec":0.4508969667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000109313.jpg",
+    "source":"COCO",
+    "references":[
+      "A guy in a green shirt casually plays the Nintendo Wii",
+      "A man holding a Wii game controller while standing in a living room",
+      "A man holding a tv remote and wii controller",
+      "A man is playing Nintendo Wii in a living room",
+      "A man playing Wii in a dirty room"
+    ],
+    "prediction":"A man standing in a living room holding a Wii controller",
+    "latency_sec":0.4508969667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000308391.jpg",
+    "source":"COCO",
+    "references":[
+      "A a red and white sign outside of a fire department",
+      "A fire department with a sign out front",
+      "A joke is posted on the sign outside the fire department",
+      "A sign in front of a building near a flag pole",
+      "Sign of Arch Street Fire Department saying \"He who laughs last thinks slowest\""
+    ],
+    "prediction":"A sign in front of a fire station that reads \"He who laughs last thinks slowest\"",
+    "latency_sec":0.4508969667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000175364.jpg",
+    "source":"COCO",
+    "references":[
+      "A kitchen view of a table counter top and cabinets",
+      "A kitchen with black appliances and open cupboards sits empty",
+      "A kitchen with two stoves, an island, and appliances",
+      "A room showing a cooker and an oven",
+      "This is a kitchen with two stoves and a table"
+    ],
+    "prediction":"A kitchen with two ovens, a sink and a table",
+    "latency_sec":0.4508969667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000205401.jpg",
+    "source":"COCO",
+    "references":[
+      "A BIPLANE AND A SMALL BOAT OUT ON THE WATER",
+      "A plane floating on top of a lake surrounded by mountains",
+      "A seaplane parked on the shallow end of the sea as a man approaches",
+      "A small boat in water beside a sea airplane",
+      "Lake or river beach with plane in shallow water"
+    ],
+    "prediction":"A plane is sitting in the water near the shore",
+    "latency_sec":0.3728957333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000092939.jpg",
+    "source":"COCO",
+    "references":[
+      "A bride and groom are cutting their wedding cake",
+      "A bride and groom prepare to cut the wedding cake",
+      "A couple holding a knife and cutting their wedding cake together",
+      "A happy couple is cutting a decorated cake",
+      "A man and female standing side by side with a cake cutter in their hand"
+    ],
+    "prediction":"A man and a woman cutting a cake together",
+    "latency_sec":0.3728957333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000370900.jpg",
+    "source":"COCO",
+    "references":[
+      "A group of teddy bears with princess crowns on",
+      "A group of white teddy bears on a white table",
+      "A stuffed bear with others wearing crowns",
+      "Four small teddy bears with tiaras and bows",
+      "Four stuffed bears have crowns on their heads"
+    ],
+    "prediction":"Four white teddy bears with tiaras on their heads",
+    "latency_sec":0.3728957333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000189451.jpg",
+    "source":"COCO",
+    "references":[
+      "A mostly eaten chocolate cake with one slice left",
+      "A part of a cake on a plate with a knife and cake server next to it",
+      "A piece of cake and a knife on a plate",
+      "A piece of cake left on a plate",
+      "A wedge of chocolate cake leftover on a platter"
+    ],
+    "prediction":"A plate with a piece of chocolate cake on it",
+    "latency_sec":0.3728957333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000049269.jpg",
+    "source":"COCO",
+    "references":[
+      "A brown horse stands over a light colored dog",
+      "A dog and a horse stand together in a field",
+      "A horse and a dog positions for a picture outside",
+      "A horse and a dog stand in a meadow",
+      "A horse in a pasture of tall grass observing an energetic dog"
+    ],
+    "prediction":"A brown horse and a white dog in a field",
+    "latency_sec":0.3728957333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000119445.jpg",
+    "source":"COCO",
+    "references":[
+      "A baseball player swinging a bat at a ball",
+      "A baseball player swings his bat while a ball floats above his head towards the catcher and umpire",
+      "A batter misses a baseball while a empire tries to catch it",
+      "A group of men on a field playing baseball",
+      "There is a baseball player who swung for the ball"
+    ],
+    "prediction":"A baseball player swinging a bat at a ball",
+    "latency_sec":0.3728957333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000533145.jpg",
+    "source":"COCO",
+    "references":[
+      "A hand holding a Nintendo Wii game controller",
+      "A person holding a wii controller for video game",
+      "A person pointing a wii controller at a computer screen",
+      "A video game controller being pointed at a television",
+      "Someone holding a Wii remote towards a TV"
+    ],
+    "prediction":"A person holding a Nintendo Wii controller in front of a TV",
+    "latency_sec":0.3780591333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000326462.jpg",
+    "source":"COCO",
+    "references":[
+      "A person holding a donut with a napkin",
+      "A person holds a doughnut with sprinkles on it",
+      "A person is holding a doughnut with sprinkles",
+      "A red icing doughnut with sprinkles on top",
+      "Pink donut with white sprinkles on the top of it"
+    ],
+    "prediction":"A person holding a donut with sprinkles on it",
+    "latency_sec":0.3780591333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000334719.jpg",
+    "source":"COCO",
+    "references":[
+      "A family are playing frisbee on the beach",
+      "A family playing a game of frisbee on a wet sandy beach",
+      "A woman and kids on a beach with a large rocky area in background",
+      "Children & one adult flying a kite in an open area",
+      "People walking on sand next to a mountainous area"
+    ],
+    "prediction":"A group of people standing on top of a sandy beach",
+    "latency_sec":0.3780591333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000513041.jpg",
+    "source":"COCO",
+    "references":[
+      "A peeson at a table is eating a small pizza",
+      "A pizza on a wooden plate near glasses of wine",
+      "A pizza sitting on top of a round cutting board",
+      "These people are going to have pizza and wine",
+      "Two people some drinks some plates and a small pizza"
+    ],
+    "prediction":"A small pizza sitting on top of a table next to wine glasses",
+    "latency_sec":0.3780591333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000177935.jpg",
+    "source":"COCO",
+    "references":[
+      "A kitchen has a vintage gas range and yellow walls",
+      "A large white kitchen range with gold towels on the front",
+      "A white double kitchen stove with raised burners",
+      "A white stove in a very small kitchen",
+      "An old fashion double oven cook stove with a griddle"
+    ],
+    "prediction":"A white stove top oven sitting next to a refrigerator",
+    "latency_sec":0.3780591333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000528524.jpg",
+    "source":"COCO",
+    "references":[
+      "Some cattle are walking on a dirt trail",
+      "The brown cows walking along a path in the field",
+      "Two brown animals walking through a path in the woods",
+      "Two sheep walk in a line down a small pathway in the brush",
+      "Two shorn sheep walking between some bushes"
+    ],
+    "prediction":"A couple of sheep walking down a dirt road",
+    "latency_sec":0.3780591333
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000105912.jpg",
+    "source":"COCO",
+    "references":[
+      "A WOMAN IS STANDIG ON THE PAVEMENT LOOKING",
+      "A hydrant is shown on the side of the walkway",
+      "A red fire hydrant is on the brick sidewalk",
+      "A red fire hydrant on a red bricked sidewalk",
+      "A red fire hydrant sitting on a sidewalk"
+    ],
+    "prediction":"A red fire hydrant sitting on top of a sidewalk",
+    "latency_sec":0.3603515667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000227482.jpg",
+    "source":"COCO",
+    "references":[
+      "A male in a gray shirt grass and a white frisbee",
+      "A man leaning over as he reaches for a white frisbee",
+      "A smiling man catching a frisbee out of the air",
+      "A young man is catching or throwing a frisbee",
+      "A young man running towards a white Frisbee"
+    ],
+    "prediction":"A young man catching a white frisbee in a yard",
+    "latency_sec":0.3603515667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000295797.jpg",
+    "source":"COCO",
+    "references":[
+      "A rooftop next to a clock tower with a wind indicator on top",
+      "A tower of a gray and white building has a weather vane and two clocks",
+      "A weather vane atop a cathedral clock tower",
+      "The steeple had a clock and wind direction piece on top",
+      "The top of the clock tower with a weathervane"
+    ],
+    "prediction":"A clock tower with a compass on top of it",
+    "latency_sec":0.3603515667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000462756.jpg",
+    "source":"COCO",
+    "references":[
+      "A grey motorcycle on dirt road next to a building",
+      "A motorcycle is parked on a dirt road in front of an old farm truck selling produce",
+      "A motorcycle that is sitting in the dirt",
+      "Motorcycle sitting on a dirt road in front of a farm house advertising produce",
+      "There is a bike on a dirt road"
+    ],
+    "prediction":"A motorcycle parked on the side of a dirt road",
+    "latency_sec":0.3603515667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000241602.jpg",
+    "source":"COCO",
+    "references":[
+      "A bath room with a toilet and a bath tub",
+      "A bathroom with a spa tub, sink, toilet, yellow stripes on the floor, and flower decorations on the walls",
+      "A bathroom with a toilet and tub in it",
+      "A mirror that is hanging above a sink",
+      "Feminine ambience style restroom with wide open feel"
+    ],
+    "prediction":"A bathroom with a toilet, sink, tub and mirror",
+    "latency_sec":0.3603515667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000350002.jpg",
+    "source":"COCO",
+    "references":[
+      "A model in a blue and white dress sits for a photo",
+      "A woman in a dress and pale makeup sitting by a table",
+      "A woman poses in a dress next to a hair dryer",
+      "A woman with white makeup is in a salon",
+      "Woman in party dress sitting in beauty shop with hair dryer"
+    ],
+    "prediction":"A woman in a dress sitting next to a blow dryer",
+    "latency_sec":0.3603515667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000084431.jpg",
+    "source":"COCO",
+    "references":[
+      "A ham pizza with grated parmesan is on a plate in front of a TV",
+      "A piece of pizza sitting on a plate while a t.v. is on",
+      "A single slice of pizza with ham slices on it on a plate",
+      "A slice of pizza sitting on top of a white plate",
+      "A slice of pizza with toppings on a plate"
+    ],
+    "prediction":"A slice of pizza sitting on top of a plate",
+    "latency_sec":0.3648022167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000182162.jpg",
+    "source":"COCO",
+    "references":[
+      "A bouquet of Mylar balloons in a living room",
+      "A living room with a black couch, wood floor and bookcase",
+      "A living room with hard wood flooring and black furniture",
+      "A messy living room with various items and some celebratory balloons",
+      "Living room with a black couch, coffee table and bookcase visible"
+    ],
+    "prediction":"A living room with a black leather couch and a frog balloon",
+    "latency_sec":0.3648022167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000050896.jpg",
+    "source":"COCO",
+    "references":[
+      "A big bowl of oranges that is on the floor",
+      "A bowl filled with lots of oranges on a counter",
+      "A bowl that has some oranges in it",
+      "There is a big bowl of oranges on the counter",
+      "This is a clear bowl that is filled with oranges"
+    ],
+    "prediction":"A bowl of oranges sitting on top of a table",
+    "latency_sec":0.3648022167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000319184.jpg",
+    "source":"COCO",
+    "references":[
+      "Children playing and standing around in a green field",
+      "Some players are playing frisbee on a grass field",
+      "This is a picture of some friends playing frisbee in the park",
+      "Two people in an open field are playing with a frisbee",
+      "Two people playing a game of frisbee in a field"
+    ],
+    "prediction":"A group of people playing a game of frisbee",
+    "latency_sec":0.3648022167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000540928.jpg",
+    "source":"COCO",
+    "references":[
+      "A cat is walking past a chair",
+      "A cat that is standing on a wood floor",
+      "A cat walking on the wood floor beside a chair",
+      "A rocking chair with a cat walking past",
+      "There is a room with distinctive things in the picture"
+    ],
+    "prediction":"A cat walking on a wooden floor next to a chair",
+    "latency_sec":0.3648022167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000415748.jpg",
+    "source":"COCO",
+    "references":[
+      "A man in a white shirt is riding an elephant and some buildings",
+      "A man in colorful clothing riding a painted elephant",
+      "A man riding on the back of an elephant through a city street",
+      "An old decorated elephant and its colorful rider",
+      "Man riding on the back of a painted elephant"
+    ],
+    "prediction":"A man riding on the back of an elephant",
+    "latency_sec":0.3648022167
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000575815.jpg",
+    "source":"COCO",
+    "references":[
+      "A large pepperoni pizza on a cutting board",
+      "A pepperoni pizza laying on a white piece of parchment paper",
+      "A pepperoni pizza on a napkin on top of a wooden surface",
+      "A pepperoni pizza sitting on top of a wooden cutting board",
+      "A pizza with pepperoni served on a wooden tray"
+    ],
+    "prediction":"A pepperoni pizza sitting on top of a cutting board",
+    "latency_sec":0.3738140667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000327780.jpg",
+    "source":"COCO",
+    "references":[
+      "A close up of a piece of cake on a plate",
+      "A fork cutting a piece of cake on a plate",
+      "A fork cutting into a piece of cake",
+      "A piece of cake sitting on top of a blue and white paper plate",
+      "A piece of yellow cake with white frosting on a paper plate"
+    ],
+    "prediction":"A piece of cake on a plate with a fork",
+    "latency_sec":0.3738140667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000331799.jpg",
+    "source":"COCO",
+    "references":[
+      "A blond lady with a flowered shirt passes out watermelon",
+      "A woman standing in front of a box handing a woman a bag of food",
+      "A woman that is handing fruit to someone else",
+      "A woman wearing plastic gloves handing out fruit slices from behind a table",
+      "The woman is handing a package to another person"
+    ],
+    "prediction":"A woman handing someone a piece of watermelon",
+    "latency_sec":0.3738140667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000221155.jpg",
+    "source":"COCO",
+    "references":[
+      "A couple of animals walking around a farm",
+      "Black and white photo of cows near a windmill, house and shed",
+      "Black and white photograph of cow statues in yard",
+      "Two cow figures are standing in a yard",
+      "Two cows are drinking under a small windmill"
+    ],
+    "prediction":"A couple of animals that are standing in the grass",
+    "latency_sec":0.3738140667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000240023.jpg",
+    "source":"COCO",
+    "references":[
+      "A man wiping his brow while bouncing a tennis ball",
+      "A tennis player dribbling the ball with his tennis racket while wiping his face with his shirt",
+      "A tennis player using his shirt to dry his face during a tournament game",
+      "A tennis player with a blue shirt playing tennis",
+      "An athlete wiping sweat from his brow with his shirt"
+    ],
+    "prediction":"A man holding a tennis racquet on top of a tennis court",
+    "latency_sec":0.3738140667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000170595.jpg",
+    "source":"COCO",
+    "references":[
+      "A plate of Canadian bacon and eggs and pancakes on the table",
+      "A plate of food on a tray in a room",
+      "A plate with a peanut butter sandwich, ham, and tomatoes",
+      "The plate has bread, meat, eggs and tomatoes",
+      "There is some ham, bread, eggs and tomatoes on a plate"
+    ],
+    "prediction":"A white plate topped with ham, eggs and toast",
+    "latency_sec":0.3738140667
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000449579.jpg",
+    "source":"COCO",
+    "references":[
+      "A strong woman is playing tennis on a court",
+      "A woman holding a tennis racquet on a tennis court",
+      "A women who is about to swing at the ball while playing tennis",
+      "Woman in red shirt getting ready to hit tennis ball",
+      "Woman in red shirt holding up a tennis racket on a court"
+    ],
+    "prediction":"A woman in a red shirt and black skirt holding a tennis racquet on a tennis court",
+    "latency_sec":0.4476400833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000400044.jpg",
+    "source":"COCO",
+    "references":[
+      "A person jumping skis in the air with a building in the background",
+      "A person riding a snowboard into the air next to a tall building",
+      "A snowboarder grabs the board while performing a stunt in the air",
+      "An image of a man on skis' doing tricks",
+      "Someone who is on a snowboard midair doing a trick"
+    ],
+    "prediction":"A person on a snowboard in the air with a building in the background",
+    "latency_sec":0.4476400833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000361238.jpg",
+    "source":"COCO",
+    "references":[
+      "A pizza with a slice missing is sitting on a pizza stand",
+      "A very large pizza that is on some kind of pizza pan",
+      "A woman in a black jacket and a pizza",
+      "A woman sitting in front of a giant pizza",
+      "The girl with glasses is eating a slice of pizza"
+    ],
+    "prediction":"A woman sitting at a table with a pizza in front of her",
+    "latency_sec":0.4476400833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000549738.jpg",
+    "source":"COCO",
+    "references":[
+      "A huge dragon kite flown with a steeple in the background",
+      "A kite is flying in a clear sky",
+      "A large, colorful kite flown over an urban area",
+      "A photo of a kite is a town in the background",
+      "A picture of a very large kite flying in the air"
+    ],
+    "prediction":"A large colorful kite is flying in the air",
+    "latency_sec":0.4476400833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000347254.jpg",
+    "source":"COCO",
+    "references":[
+      "A chubby bearded man holding an orange beverage",
+      "A man in a reception hall holds a drink",
+      "A man in suit and tie is holding a drink",
+      "A thick man in a white suit and tie wearing a name badge",
+      "Bearded man in a suit about to enjoy an adult beverage"
+    ],
+    "prediction":"A man in a suit and tie holding a drink",
+    "latency_sec":0.4476400833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000438774.jpg",
+    "source":"COCO",
+    "references":[
+      "A coupe of people are standing around a small table",
+      "A group of people standing in a kitchen having conversation",
+      "A group of people that are standing in front of a island",
+      "A small party of people eats some pizza on a table",
+      "People with drinks standing around a kitchen island"
+    ],
+    "prediction":"A group of people standing in a kitchen next to a table with a cake on it",
+    "latency_sec":0.4476400833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000549674.jpg",
+    "source":"COCO",
+    "references":[
+      "A computer desk topped with a laptop computer with two monitors",
+      "A computer on a desk with two monitors",
+      "Computer with two screens showing both screens and the keyboard",
+      "Two computer monitors are turned on on a computer desk",
+      "Two computer monitors behind a keyboard and mouse"
+    ],
+    "prediction":"A desk with two computer monitors and a keyboard",
+    "latency_sec":0.3619128
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000460929.jpg",
+    "source":"COCO",
+    "references":[
+      "A bottle is next to a hotdog on foil",
+      "A hot dog and bubble up drink on a table",
+      "A hot dog on a bun sitting next to a bottle of bubble up",
+      "A hot dog with mustard and an unopened bottle of Bubble Up",
+      "A hot dog with mustard is next to a bottle of soda"
+    ],
+    "prediction":"A hot dog with mustard and a bottle of soda",
+    "latency_sec":0.3619128
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000477227.jpg",
+    "source":"COCO",
+    "references":[
+      "A river with several boats in it and a fence around the edge of it",
+      "Several fishing vessels docked at the docks in harbor",
+      "The boats are lined up at the dock on the water",
+      "The shore line of a city on water",
+      "There are a lot of boats on the river"
+    ],
+    "prediction":"A couple of boats that are sitting in the water",
+    "latency_sec":0.3619128
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000257566.jpg",
+    "source":"COCO",
+    "references":[
+      "A boat traveling down a narrow canal next to a forest",
+      "A gondola like boat crossing over a bridge",
+      "A narrow boat coming down a small water way next to a sidewalk",
+      "People going down a narrow area on a boat",
+      "People in a small boat traveling in water along a walkway"
+    ],
+    "prediction":"A narrow boat traveling down a narrow canal",
+    "latency_sec":0.3619128
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000011511.jpg",
+    "source":"COCO",
+    "references":[
+      "A metal statue of two women sits on a bench in a city street",
+      "A metal statue of two women sitting on a bench",
+      "A sculpture of two women stting on a bench with their purses on the ground while people standing in a line behind them",
+      "A statue of two people sitting on a bench",
+      "A statue of two women with purses sitting on a bench"
+    ],
+    "prediction":"A statue of two women sitting on a bench",
+    "latency_sec":0.3619128
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000472030.jpg",
+    "source":"COCO",
+    "references":[
+      "A bench in the middle of a lush, green forest",
+      "A jacket is draped on a bench in a dense forest",
+      "A lot of different size trees in the woods",
+      "A lush green forest filled with lots of trees",
+      "A park bench with a backpack on it in a forest of trees"
+    ],
+    "prediction":"A wooden bench sitting in the middle of a forest",
+    "latency_sec":0.3619128
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000292236.jpg",
+    "source":"COCO",
+    "references":[
+      "A couple of men standing next to train tracks",
+      "Several people standing at a train station while a train arrives",
+      "Several people waiting on the side of train tracks as a train with it;s lights on comes down the track",
+      "The backsides of people as they wait for a train coming in to the station",
+      "Two men wait for a train at dusk"
+    ],
+    "prediction":"A group of people standing next to a train track",
+    "latency_sec":0.3811234833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000240250.jpg",
+    "source":"COCO",
+    "references":[
+      "A woman holding a fork and reaching for a slice of pizza",
+      "A woman is eating pizza with a fork",
+      "A woman sitting at a table with two pizzas and a plate on it",
+      "A woman sitting down at a table with pizza",
+      "She happily downs another piece of their pizza"
+    ],
+    "prediction":"A woman sitting at a table with two plates of pizza",
+    "latency_sec":0.3811234833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000161032.jpg",
+    "source":"COCO",
+    "references":[
+      "A woman holding a red and white umbrella while standing in a cave",
+      "A woman in a sheer dress leans down while holding an umbrella",
+      "Lady bent over with red polka dot umbrella inside a brick building",
+      "Woman holding up an umbrella in a rundown building",
+      "Woman in high heels in a crumbling room"
+    ],
+    "prediction":"A woman with an umbrella standing in a doorway",
+    "latency_sec":0.3811234833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000172856.jpg",
+    "source":"COCO",
+    "references":[
+      "A faded stop sign with two street signs above, in a rural area",
+      "A leaning stop sign has a street sign on top",
+      "A stop sign and street signs near mountains",
+      "A stop sign and two brown and white street signs",
+      "A stop sign is leaning on a rusted pole near a phone pole"
+    ],
+    "prediction":"A stop sign with two street signs on top of it",
+    "latency_sec":0.3811234833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000362520.jpg",
+    "source":"COCO",
+    "references":[
+      "A man flying through the air on top of a skateboard",
+      "A person holding onto a skateboard during a jump",
+      "A skateboarder performing a trick wearing safety equipment",
+      "Small child and protective gear jumping on a skateboard",
+      "View of the bottom of a skateboard while the young rider is in mid air"
+    ],
+    "prediction":"A person on a skateboard doing a trick in the air",
+    "latency_sec":0.3811234833
+  },
+  {
+    "benchmark":"stage_1_coco",
+    "image_path":"data\/coco\/val2017\/000000468124.jpg",
+    "source":"COCO",
+    "references":[
+      "A Northumbria bus is parked in a field",
+      "A double decker bus sitting on a green field",
+      "A double-decker bus is parked in a large field",
+      "A double-decker bus turned in to a traveling showcase for a University",
+      "We see a double decker bus wit a compartment in the side"
+    ],
+    "prediction":"A double decker bus parked in a field with its doors open",
+    "latency_sec":0.3811234833
+  }
+]

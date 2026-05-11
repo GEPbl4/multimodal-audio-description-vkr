@@ -1,0 +1,6 @@
+audio_path,image_path,text
+artifacts\audio\05_final_system_evaluation\example_01.wav,data/processed/textcaps_images/val/3ad13328fbbd63be.jpg,"'Uaschedultr Tour 'Aapearance WITKASPECIAL GUEST gllleYS CLub ESEDEN TELAS Kaprse>uAnU the"" THUNDERBIRDS SYRIE MOSQUE"
+artifacts\audio\05_final_system_evaluation\example_02.wav,data/coco/val2017/000000191580.jpg,A plate of food on a table with a fork and knife.
+artifacts\audio\05_final_system_evaluation\example_03.wav,data/wizwiz/val/VizWiz_val_00001663.jpg,Ioto IrojufcTOM I 8349e8 trie Marondtdanauard Jn and Coinan Ha Mun Rov Eldrida &.
+artifacts\audio\05_final_system_evaluation\example_04.wav,data/coco/val2017/000000170099.jpg,A man in a tie standing in front of a couch.
+artifacts\audio\05_final_system_evaluation\example_05.wav,data/wizwiz/val/VizWiz_val_00002337.jpg,A yellow square cracker on a wooden surface with a black cord running across it.

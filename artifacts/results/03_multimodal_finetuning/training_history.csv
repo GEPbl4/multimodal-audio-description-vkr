@@ -1,0 +1,4 @@
+stage;stage_name;epoch;train_loss;val_loss;train_records;val_records;epoch_minutes
+Этап 1: COCO;stage_1_coco;1;1.648001422420144;1.6458988440831501;32000;3000;235.8633246833333
+Этап 2: COCO + VizWiz;stage_2_coco_vizwiz;1;1.795171971898526;1.9501771099567413;64000;4000;323.1481276783333
+Этап 3: COCO + VizWiz + TextCaps;stage_3_full;1;1.7535433328400056;1.9595248603224755;96000;4000;1850.9747907566668
